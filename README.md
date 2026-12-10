@@ -42,6 +42,36 @@ scripts/run_notebooks.sh figure_5
 scripts/run_notebooks.sh target_gene_selection
 ```
 
+### Supplementary RNA embedding comparison
+
+The two notebooks in `notebooks/SI/RNA_embeddings_comparison/` start from saved CROP-seq embeddings and compute gene KO and EBI protein complex mAP. One uses the original vectors and the other z-scores embedding features to non-targeting guides. Both run on CPU in the repository's locked Python environment.
+
+This revision uses a supplemental input bundle, `RNA_embeddings_comparison_inputs.zip`. To run from a fresh checkout, put the bundle in `data/` and run these commands from the repository root.
+
+```bash
+uv sync --locked
+unzip -q data/RNA_embeddings_comparison_inputs.zip -d data
+(cd data/figures/SI/RNA_embeddings_comparison && sha256sum -c SHA256SUMS)
+scripts/run_notebooks.sh SI/RNA_embeddings_comparison
+```
+
+The bundle contains `EBI_complexes_v1_old_gene_names.yaml` and nine NPZ files under `embeddings/`. The variants are `svaeplus`, `svaeplus_guide_latents`, `pca_cell`, `pca_pseudobulk`, `contrastivevi`, `contrastivevi_plus`, `cnmf`, `cnmf_single_cell`, and `pseudobulk`. Each NPZ supplies the gene-level matrix and labels in `pert_matrix` and `pert_names`. The guide-level variants also supply `guide_latents` and `guide_perts`. The fold-change cNMF variant contributes only to raw protein complex mAP.
+
+You can also build the bundle from those inputs.
+
+```bash
+uv run python scripts/package_rna_embedding_inputs.py \
+    --embeddings /path/to/embeddings \
+    --complexes /path/to/EBI_complexes_v1_old_gene_names.yaml \
+    --output data/RNA_embeddings_comparison_inputs.zip
+```
+
+The packager accepts `--reference-tables /path/to/tables` to include the original score tables for comparison. The revision bundle with those tables has SHA-256 `78f0988688b3ff95ffbb933f5c39a42bde7458e6ffa24716e3291512ad00125b`. Both notebooks compute their scores directly from the NPZ files.
+
+For a command-line run, use `uv run python scripts/plot_rna_embedding_violins.py`. It also accepts `--data-dir` and `--output-dir`. Both entry points write the PDFs, per-target scores for all candidates, and tables identifying the variants displayed in `output/SI/RNA_embeddings_comparison/`. Each violin shows observed mAP with a bar at the median.
+
+For HPC checkouts with a shared `data/` symlink, you can extract the bundle into project-local storage and point `--data-dir` (or `DATA_DIR` in the notebook) to the extracted `figures/SI/RNA_embeddings_comparison/` directory.
+
 ## Organization
 The structure of this repo is illustrated below.
 ```
