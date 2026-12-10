@@ -60,6 +60,10 @@ The structure of this repo is illustrated below.
 │   │   │   └── training_data_scaling.ipynb
 │   │   ├── panel_D_embedding_map/
 │   │   │   └── embedding_map_violin.ipynb
+│   │   ├── panel_phase_only_vs_reporter/
+│   │   │   └── phase_only_vs_reporter.ipynb
+│   │   ├── panel_phase_reporter_pairs/
+│   │   │   └── phase_reporter_pairs.ipynb
 │   │   └── panel_L-N_traversals/
 │   │       └── counterfactual_traversal_violins.ipynb
 │   ├── figure_4/

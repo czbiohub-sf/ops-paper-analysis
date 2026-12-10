@@ -1,0 +1,2681 @@
+Term,Overlap,Adjusted P-value
+Modified Amino Acid Biosynthetic Process (GO:0042398),1/1,0.63961166
+Mitochondrial RNA Metabolic Process (GO:0000959),2/2,0.63961166
+Mitochondrial Cytochrome C Oxidase Assembly (GO:0033617),2/2,0.63961166
+Regulation of Endothelial Cell Migration (GO:0010594),3/4,0.63961166
+Regulation of Endothelial Cell Chemotaxis to Fibroblast Growth Factor (GO:2000544),1/1,0.63961166
+Regulation of Endosome Size (GO:0051036),2/3,0.63961166
+Regulation of Endodeoxyribonuclease Activity (GO:0032071),1/1,0.63961166
+Positive Regulation of Brown Fat Cell Differentiation (GO:0090336),1/1,0.63961166
+Modulation by Symbiont of Entry Into Host (GO:0052372),1/1,0.63961166
+Mitochondrial Respiratory Chain Complex Assembly (GO:0033108),3/4,0.63961166
+Mitotic Recombination (GO:0006312),1/1,0.63961166
+Regulation of RNA Metabolic Process (GO:0051252),1/1,0.63961166
+Regulation of Protein Targeting to Mitochondrion (GO:1903214),2/3,0.63961166
+Regulation of Protein Polymerization (GO:0032271),2/3,0.63961166
+Regulation of Protein Localization to Membrane (GO:1905475),3/3,0.63961166
+Positive Regulation of Adenylate Cyclase Activity (GO:0045762),1/1,0.63961166
+Positive Regulation of Activated T Cell Proliferation (GO:0042104),1/1,0.63961166
+Positive Regulation of ATP-dependent Activity (GO:0032781),2/4,0.63961166
+Phospholipase C-activating G Protein-Coupled Receptor Signaling Pathway (GO:0007200),1/1,0.63961166
+Regulation of Small GTPase Mediated Signal Transduction (GO:0051056),4/6,0.63961166
+Regulation of Skeletal Muscle Cell Differentiation (GO:2001014),1/1,0.63961166
+Regulation of Secretion by Cell (GO:1903530),1/1,0.63961166
+"Regulation of Retrograde Protein Transport, ER to Cytosol (GO:1904152)",1/1,0.63961166
+Membrane Organization (GO:0061024),7/18,0.63961166
+Membrane Fusion (GO:0061025),2/3,0.63961166
+Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012),1/1,0.63961166
+Membrane Depolarization During Action Potential (GO:0086010),2/2,0.63961166
+Positive Regulation by Symbiont of Entry Into Host (GO:0075294),2/3,0.63961166
+Phosphatidylinositol Phosphate Biosynthetic Process (GO:0046854),1/1,0.63961166
+Regulation of Protein Localization to Centrosome (GO:1904779),1/1,0.63961166
+Regulation of Protein Localization to Cell Surface (GO:2000008),1/1,0.63961166
+Mitotic G2 DNA Damage Checkpoint Signaling (GO:0007095),1/1,0.63961166
+Mitochondrial tRNA Processing (GO:0090646),1/1,0.63961166
+Mitochondrial Transcription (GO:0006390),1/1,0.63961166
+Mitochondrial Respiratory Chain Complex III Assembly (GO:0034551),1/1,0.63961166
+Negative Regulation of Biosynthetic Process (GO:0009890),2/2,0.63961166
+Regulation of Heart Rate by Cardiac Conduction (GO:0086091),1/1,0.63961166
+Regulation of Heart Contraction (GO:0008016),2/4,0.63961166
+Regulation of Gluconeogenesis (GO:0006111),2/4,0.63961166
+Monocarboxylic Acid Biosynthetic Process (GO:0072330),1/1,0.63961166
+Oogenesis (GO:0048477),1/1,0.63961166
+Oligodendrocyte Development (GO:0014003),2/4,0.63961166
+Regulation of Lamellipodium Organization (GO:1902743),1/1,0.63961166
+Regulation of Isotype Switching (GO:0045191),1/1,0.63961166
+Regulation of Hematopoietic Progenitor Cell Differentiation (GO:1901532),1/1,0.63961166
+Negative Regulation of Apoptotic Signaling Pathway (GO:2001234),2/3,0.63961166
+Negative Regulation of Amide Metabolic Process (GO:0034249),1/1,0.63961166
+Negative Regulation of Alpha-Beta T Cell Differentiation (GO:0046639),2/3,0.63961166
+Regulation of Protein Localization to Cell Periphery (GO:1904375),2/3,0.63961166
+Regulation of Protein Localization (GO:0032880),3/7,0.63961166
+Regulation of Protein Depolymerization (GO:1901879),1/1,0.63961166
+Regulation of Potassium Ion Transmembrane Transporter Activity (GO:1901016),2/3,0.63961166
+Monocarboxylic Acid Catabolic Process (GO:0072329),1/1,0.63961166
+Platelet Aggregation (GO:0070527),3/5,0.63961166
+Plasminogen Activation (GO:0031639),1/1,0.63961166
+Plasma Membrane Bounded Cell Projection Organization (GO:0120036),4/10,0.63961166
+Pigment Granule Transport (GO:0051904),2/2,0.63961166
+Photoperiodism (GO:0009648),1/1,0.63961166
+N-terminal Protein Amino Acid Modification (GO:0031365),1/1,0.63961166
+Myeloid Dendritic Cell Activation (GO:0001773),1/1,0.63961166
+Monocyte Chemotaxis (GO:0002548),1/1,0.63961166
+Memory (GO:0007613),2/3,0.63961166
+Phosphatidylglycerol Biosynthetic Process (GO:0006655),1/1,0.63961166
+Phosphate-Containing Compound Metabolic Process (GO:0006796),2/4,0.63961166
+Phenol-Containing Compound Biosynthetic Process (GO:0046189),1/1,0.63961166
+Peptidyl-Proline Modification (GO:0018208),1/1,0.63961166
+Peptidyl-Methionine Modification (GO:0018206),1/1,0.63961166
+Regulation of Histamine Secretion by Mast Cell (GO:1903593),1/1,0.63961166
+Regulation of Hematopoietic Stem Cell Differentiation (GO:1902036),1/1,0.63961166
+Regulation of Cortisol Biosynthetic Process (GO:2000064),1/1,0.63961166
+L-amino Acid Metabolic Process (GO:0170033),1/1,0.63961166
+L-alpha-amino Acid Transmembrane Transport (GO:1902475),1/1,0.63961166
+Kinetochore Organization (GO:0051383),2/3,0.63961166
+Iron-Sulfur Cluster Assembly (GO:0016226),3/4,0.63961166
+Intrinsic Apoptotic Signaling Pathway in Response to DNA Damage (GO:0008630),1/1,0.63961166
+Regulation of Transcription Regulatory Region DNA Binding (GO:2000677),1/1,0.63961166
+Regulation of Toll-Like Receptor 9 Signaling Pathway (GO:0034163),1/1,0.63961166
+Regulation of Telomere Capping (GO:1904353),1/1,0.63961166
+L-amino Acid Transport (GO:0015807),1/1,0.63961166
+Regulation of Cilium Assembly (GO:1902017),1/1,0.63961166
+Positive Regulation of DNA-templated Transcription (GO:0045893),27/94,0.63961166
+Positive Regulation of DNA-templated DNA Replication (GO:2000105),1/1,0.63961166
+Lysosome Localization (GO:0032418),3/6,0.63961166
+Lymphatic Endothelial Cell Differentiation (GO:0060836),1/1,0.63961166
+Regulation of T Cell Differentiation (GO:0045580),2/4,0.63961166
+Regulation of Synapse Organization (GO:0050807),1/1,0.63961166
+Regulation of Synapse Assembly (GO:0051963),2/4,0.63961166
+Regulation of Type II Interferon Production (GO:0032649),3/6,0.63961166
+Positive Regulation of Cyclase Activity (GO:0031281),1/1,0.63961166
+acyl-CoA Metabolic Process (GO:0006637),1/1,0.63961166
+Regulation of T-Circle Formation (GO:1904429),1/1,0.63961166
+Interleukin-23-Mediated Signaling Pathway (GO:0038155),2/2,0.63961166
+Interleukin-12-Mediated Signaling Pathway (GO:0035722),2/2,0.63961166
+Interleukin-10-Mediated Signaling Pathway (GO:0140105),1/1,0.63961166
+Interferon-Mediated Signaling Pathway (GO:0140888),2/2,0.63961166
+Regulation of Vesicle Size (GO:0097494),2/4,0.63961166
+Regulation of Supramolecular Fiber Organization (GO:1902903),3/4,0.63961166
+Regulation of Trophoblast Cell Migration (GO:1901163),1/1,0.63961166
+Regulation of Transport (GO:0051049),2/4,0.63961166
+Regulation of Transmembrane Transport (GO:0034762),1/1,0.63961166
+Regulation of Translational Initiation in Response to Stress (GO:0043558),1/1,0.63961166
+Regulation of DNA-templated DNA Replication Initiation (GO:0030174),2/3,0.63961166
+Lipid Droplet Organization (GO:0034389),1/1,0.63961166
+Lipid Biosynthetic Process (GO:0008610),2/4,0.63961166
+Maintenance of DNA Repeat Elements (GO:0043570),1/1,0.63961166
+Regulation of DNA-templated DNA Replication (GO:0090329),2/4,0.63961166
+Positive Regulation of Cell Population Proliferation (GO:0008284),10/31,0.63961166
+Positive Regulation of Cell Cycle (GO:0045787),3/5,0.63961166
+Positive Regulation of Cell Adhesion (GO:0045785),3/4,0.63961166
+Positive Regulation of Catalytic Activity (GO:0043085),2/4,0.63961166
+Regulation of Extrinsic Apoptotic Signaling Pathway via Death Domain Receptors (GO:1902041),1/1,0.63961166
+Regulation of Establishment of Protein Localization (GO:0070201),1/1,0.63961166
+Regulation of Entry of Bacterium Into Host Cell (GO:2000535),1/1,0.63961166
+Melanin Biosynthetic Process (GO:0042438),1/1,0.63961166
+Positive Regulation of Blood Vessel Endothelial Cell Migration (GO:0043536),2/4,0.63961166
+Positive Regulation of Angiogenesis (GO:0045766),3/5,0.63961166
+Positive Regulation of Alpha-Beta T Cell Proliferation (GO:0046641),1/1,0.63961166
+Positive Regulation of Aggrephagy (GO:1905337),1/1,0.63961166
+Microtubule Bundle Formation (GO:0001578),2/3,0.63961166
+Metallo-Sulfur Cluster Assembly (GO:0031163),3/4,0.63961166
+Mesonephros Development (GO:0001823),1/1,0.63961166
+Regulation of Delayed Rectifier Potassium Channel Activity (GO:1902259),1/1,0.63961166
+Regulation of Substrate Adhesion-Dependent Cell Spreading (GO:1900024),2/4,0.63961166
+Positive Regulation of Cilium Assembly (GO:0045724),1/1,0.63961166
+Positive Regulation of Chemokine (C-X-C Motif) Ligand 2 Production (GO:2000343),1/1,0.63961166
+Positive Regulation of Cellular Response to Insulin Stimulus (GO:1900078),1/1,0.63961166
+Positive Regulation of Cellular Process (GO:0048522),14/40,0.63961166
+Positive Regulation of Cell-Substrate Adhesion (GO:0010811),3/5,0.63961166
+Regulation of Endocytic Recycling (GO:2001135),1/1,0.63961166
+Regulation of Dendritic Cell Differentiation (GO:2001198),1/1,0.63961166
+Regulation of Postsynapse Organization (GO:0099175),2/2,0.63961166
+Regulation of DNA-templated Transcription Initiation (GO:2000142),1/1,0.63961166
+Membrane Depolarization (GO:0051899),1/1,0.63961166
+Melanosome Transport (GO:0032402),2/2,0.63961166
+Melanosome Organization (GO:0032438),3/6,0.63961166
+Melanosome Localization (GO:0032400),2/2,0.63961166
+Melanosome Assembly (GO:1903232),2/4,0.63961166
+Melanin Metabolic Process (GO:0006582),1/1,0.63961166
+Regulation of Membrane Depolarization (GO:0003254),1/1,0.63961166
+Negative Regulation of Neuron Differentiation (GO:0045665),1/1,0.63961166
+Negative Regulation of Neuron Apoptotic Process (GO:0043524),2/2,0.63961166
+Negative Regulation of Transferase Activity (GO:0051348),1/1,0.63961166
+Negative Regulation of Transcription by RNA Polymerase II (GO:0000122),16/43,0.63961166
+Negative Regulation of Transcription by Competitive Promoter Binding (GO:0010944),2/2,0.63961166
+Negative Regulation of Transcription Regulatory Region DNA Binding (GO:2000678),2/2,0.63961166
+Negative Regulation of Telomere Maintenance via Telomerase (GO:0032211),2/4,0.63961166
+Regulation of Metaphase/Anaphase Transition of Cell Cycle (GO:1902099),2/3,0.63961166
+Negative Regulation of Notch Signaling Pathway (GO:0045746),2/4,0.63961166
+Regulation of Macrophage Differentiation (GO:0045649),1/1,0.63961166
+Regulation of MDA-5 Signaling Pathway (GO:0039533),1/1,0.63961166
+Regulation of Lysosome Size (GO:0062196),2/3,0.63961166
+Negative Regulation of RNA Biosynthetic Process (GO:1902679),12/27,0.63961166
+Negative Regulation of Purine Nucleotide Catabolic Process (GO:0033122),1/1,0.63961166
+Negative Regulation of Protein-Containing Complex Assembly (GO:0031333),4/8,0.63961166
+Negative Regulation of Protein Polyubiquitination (GO:1902915),1/1,0.63961166
+Negative Regulation of Protein Modification Process (GO:0031400),2/4,0.63961166
+Neural Crest Cell Development (GO:0014032),2/3,0.63961166
+Negative Regulation of Mitochondrial Membrane Permeability (GO:0035795),1/1,0.63961166
+Negative Regulation of MAPK Cascade (GO:0043409),2/4,0.63961166
+Negative Regulation of Hydrolase Activity (GO:0051346),2/3,0.63961166
+Negative Regulation of Growth (GO:0045926),2/3,0.63961166
+Negative Regulation of Glycolytic Process (GO:0045820),1/1,0.63961166
+Neuromuscular Process Controlling Balance (GO:0050885),2/2,0.63961166
+Neuromuscular Process (GO:0050905),1/1,0.63961166
+Neural Crest Cell Differentiation (GO:0014033),2/3,0.63961166
+Regulation of Monoatomic Ion Transport (GO:0043269),1/1,0.63961166
+Negative Regulation of miRNA Transcription (GO:1902894),1/1,0.63961166
+Negative Regulation of miRNA Metabolic Process (GO:2000629),1/1,0.63961166
+Negative Regulation of Viral Transcription (GO:0032897),1/1,0.63961166
+Negative Regulation of Viral Process (GO:0048525),2/3,0.63961166
+Negative Regulation of Phosphorylation (GO:0042326),3/6,0.63961166
+Negative Regulation of Oxidative Stress-Induced Intrinsic Apoptotic Signaling Pathway (GO:1902176),1/1,0.63961166
+Negative Regulation of Nucleobase-Containing Compound Metabolic Process (GO:0045934),1/1,0.63961166
+Anterograde Axonal Protein Transport (GO:0099641),1/1,0.63961166
+Protein Localization to Presynapse (GO:1905383),1/1,0.63961166
+Protein Localization to Microtubule Organizing Center (GO:1905508),1/1,0.63961166
+Protein Localization to Microtubule Cytoskeleton (GO:0072698),1/1,0.63961166
+Protein Localization to Microtubule (GO:0035372),1/1,0.63961166
+Protein Localization to Cilium (GO:0061512),1/1,0.63961166
+"Protein Localization to Chromosome, Telomeric Region (GO:0070198)",2/3,0.63961166
+Protein Localization to Centrosome (GO:0071539),1/1,0.63961166
+Protein Depolymerization (GO:0051261),2/3,0.63961166
+Protein Maturation (GO:0051604),6/9,0.63961166
+Actin Filament Bundle Organization (GO:0061572),1/1,0.63961166
+Actin Filament Depolymerization (GO:0030042),1/1,0.63961166
+Activation of Protein Kinase B Activity (GO:0032148),2/4,0.63961166
+Angiotensin Maturation (GO:0002003),1/1,0.63961166
+Protein Dephosphorylation (GO:0006470),3/7,0.63961166
+Protein Targeting to Vacuole (GO:0006623),2/4,0.63961166
+Negative Regulation of Regulated Secretory Pathway (GO:1903306),2/2,0.63961166
+Negative Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032435),2/4,0.63961166
+Regulation of Monoatomic Ion Transmembrane Transport (GO:0034765),1/1,0.63961166
+Regulation of Mitotic Metaphase/Anaphase Transition (GO:0030071),2/4,0.63961166
+Regulation of Mitotic Cytokinetic Process (GO:1903436),2/3,0.63961166
+Regulation of Mitotic Cell Cycle Phase Transition (GO:1901990),5/9,0.63961166
+Regulation of Mitophagy (GO:1901524),3/4,0.63961166
+Regulation of Mitochondrial Translation (GO:0070129),2/2,0.63961166
+Regulation of Mitochondrial Depolarization (GO:0051900),1/1,0.63961166
+Regulation of Microtubule Polymerization or Depolymerization (GO:0031110),3/6,0.63961166
+Negative Regulation of Mitotic Cell Cycle (GO:0045930),1/1,0.63961166
+Negative Regulation of Programmed Necrotic Cell Death (GO:0062099),1/1,0.63961166
+AV Node Cell Action Potential (GO:0086016),1/1,0.63961166
+Wnt Signaling Pathway (GO:0016055),1/1,0.63961166
+Vitamin Metabolic Process (GO:0006766),1/1,0.63961166
+Vesicle-Mediated Transport Between Endosomal Compartments (GO:0098927),2/4,0.63961166
+4-Hydroxyproline Metabolic Process (GO:0019471),1/1,0.63961166
+- Reg of Mt Outer Membrane Permeabilization Inv in Apoptotic Sgnlng Pway (GO:1901029),1/1,0.63961166
+Regulation of Oxidative Phosphorylation (GO:0002082),2/2,0.63961166
+Organelle Organization (GO:0006996),14/48,0.63961166
+Negative Regulation of DNA Recombination (GO:0045910),4/5,0.63961166
+Negative Regulation of DNA Biosynthetic Process (GO:2000279),2/4,0.63961166
+Negative Regulation of DNA Binding (GO:0043392),1/1,0.63961166
+Negative Regulation of Centrosome Duplication (GO:0010826),1/1,0.63961166
+Regulation of Plasma Membrane Bounded Cell Projection Assembly (GO:0120032),2/2,0.63961166
+Regulation of Peptide Hormone Secretion (GO:0090276),1/1,0.63961166
+Regulation of Oxidative Stress-Induced Intrinsic Apoptotic Signaling Pathway (GO:1902175),2/2,0.63961166
+Organic Cation Transport (GO:0015695),1/1,0.63961166
+Regulation of Organelle Assembly (GO:1902115),2/3,0.63961166
+Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001242),2/4,0.63961166
+Regulation of Intracellular Protein Transport (GO:0033157),2/3,0.63961166
+Regulation of Interleukin-17 Production (GO:0032660),2/2,0.63961166
+Nucleosome Organization (GO:0034728),5/7,0.63961166
+Nucleosome Assembly (GO:0006334),4/4,0.63961166
+Nuclear Body Organization (GO:0030575),1/1,0.63961166
+Negative Regulation of Cell Differentiation (GO:0045596),4/10,0.63961166
+Natural Killer Cell Mediated Cytotoxicity (GO:0042267),2/3,0.63961166
+Natural Killer Cell Degranulation (GO:0043320),1/1,0.63961166
+Natural Killer Cell Activation Involved in Immune Response (GO:0002323),1/1,0.63961166
+Regulation of Nitric-Oxide Synthase Activity (GO:0050999),1/1,0.63961166
+Regulation of Neurotransmitter Secretion (GO:0046928),1/1,0.63961166
+Regulation of Neuronal Synaptic Plasticity (GO:0048168),1/1,0.63961166
+Negative Regulation of Cell-Cell Adhesion Mediated by Cadherin (GO:2000048),1/1,0.63961166
+Negative Regulation of Cell Growth (GO:0030308),2/3,0.63961166
+Nitrogen Compound Transport (GO:0071705),3/7,0.63961166
+Negative Regulation of Cell Development (GO:0010721),1/1,0.63961166
+Negative Regulation of Cell Cycle (GO:0045786),4/6,0.63961166
+Negative Regulation of Carbohydrate Metabolic Process (GO:0045912),2/3,0.63961166
+Negative Regulation of Canonical Wnt Signaling Pathway (GO:0090090),1/1,0.63961166
+Peptidyl-Amino Acid Modification (GO:0018193),1/1,0.63961166
+Peptide Hormone Processing (GO:0016486),2/3,0.63961166
+Organic Hydroxy Compound Transport (GO:0015850),1/1,0.63961166
+Regulation of Natural Killer Cell Proliferation (GO:0032817),1/1,0.63961166
+Negative Regulation of Type II Interferon Production (GO:0032689),2/2,0.63961166
+Negative Regulation of Gluconeogenesis (GO:0045721),1/1,0.63961166
+"Negative Regulation of Gene Expression, Epigenetic (GO:0045814)",4/7,0.63961166
+Regulation of Neuron Apoptotic Process (GO:0043523),2/4,0.63961166
+Regulation of Neurogenesis (GO:0050767),1/1,0.63961166
+Regulation of Neuroblast Proliferation (GO:1902692),1/1,0.63961166
+Regulation of Neural Precursor Cell Proliferation (GO:2000177),1/1,0.63961166
+Regulation of Nervous System Development (GO:0051960),1/1,0.63961166
+Negative Regulation of Viral Life Cycle (GO:1903901),1/1,0.63961166
+Regulation of NK T Cell Proliferation (GO:0051140),2/2,0.63961166
+Regulation of Morphogenesis of an Epithelium (GO:1905330),1/1,0.63961166
+Negative Regulation of Extrinsic Apoptotic Signaling Pathway via Death Domain Receptors (GO:1902042),1/1,0.63961166
+Negative Regulation of Epithelial Cell Proliferation (GO:0050680),1/1,0.63961166
+Negative Regulation of Endothelial Cell Proliferation (GO:0001937),1/1,0.63961166
+Negative Regulation of Endothelial Cell Migration (GO:0010596),2/2,0.63961166
+Negative Regulation of Necroptotic Process (GO:0060546),1/1,0.63961166
+Neutrophil Activation Involved in Immune Response (GO:0002283),2/2,0.63961166
+Negative Regulation of ERK1 and ERK2 Cascade (GO:0070373),1/1,0.63961166
+Negative Regulation of Double-Strand Break Repair via Homologous Recombination (GO:2000042),3/3,0.63961166
+Negative Regulation of Double-Strand Break Repair (GO:2000780),4/6,0.63961166
+Negative Regulation of Defense Response to Virus (GO:0050687),1/1,0.63961166
+Negative Regulation of DNA-templated Transcription (GO:0045892),20/59,0.63961166
+Nicotinamide Nucleotide Metabolic Process (GO:0046496),1/1,0.63961166
+Neutrophil Mediated Immunity (GO:0002446),2/2,0.63961166
+Neutrophil Degranulation (GO:0043312),2/2,0.63961166
+Regulation of T-helper 17 Type Immune Response (GO:2000316),1/1,0.63961166
+Neutrophil Activation (GO:0042119),1/1,0.63961166
+Neurotransmitter Transport (GO:0006836),1/1,0.63961166
+Neurotransmitter Secretion (GO:0007269),1/1,0.63961166
+"Neurotransmitter Receptor Transport, Endosome to Plasma Membrane (GO:0099639)",1/1,0.63961166
+Neurotransmitter Receptor Transport to Postsynaptic Membrane (GO:0098969),1/1,0.63961166
+Neuron Projection Organization (GO:0106027),1/1,0.63961166
+Neuron Projection Maintenance (GO:1990535),1/1,0.63961166
+Cellular Response to Hypoxia (GO:0071456),3/7,0.63961166
+Cellular Response to Sterol (GO:0036315),1/1,0.63961166
+Cellular Response to Nitrogen Compound (GO:1901699),5/13,0.63961166
+Cellular Response to Muramyl Dipeptide (GO:0071225),1/1,0.63961166
+Cellular Response to Molecule of Bacterial Origin (GO:0071219),3/6,0.63961166
+Cellular Response to Lipopolysaccharide (GO:0071222),3/5,0.63961166
+Cellular Response to Lipid (GO:0071396),4/8,0.63961166
+Cellular Response to Interleukin-12 (GO:0071349),2/2,0.63961166
+Cellular Response to Increased Oxygen Levels (GO:0036295),1/1,0.63961166
+T-helper 1 Cell Differentiation (GO:0045063),1/1,0.63961166
+Cellular Response to Heat (GO:0034605),2/4,0.63961166
+Spliceosomal tri-snRNP Complex Assembly (GO:0000244),2/2,0.63961166
+Chromatin Organization (GO:0006325),14/27,0.63961166
+Chordate Embryonic Development (GO:0043009),2/4,0.63961166
+Ceramide Metabolic Process (GO:0006672),1/1,0.63961166
+Ceramide Biosynthetic Process (GO:0046513),1/1,0.63961166
+Cellular Response to Virus (GO:0098586),1/1,0.63961166
+Cellular Response to Type III Interferon (GO:0071358),1/1,0.63961166
+Regulation of ATPase-coupled Calcium Transmembrane Transporter Activity (GO:1901894),1/1,0.63961166
+Vacuolar Acidification (GO:0007035),2/4,0.63961166
+V(D)J Recombination (GO:0033151),1/1,0.63961166
+Ubiquinone Metabolic Process (GO:0006743),2/2,0.63961166
+Ubiquinone Biosynthetic Process (GO:0006744),2/2,0.63961166
+Positive Regulation of Viral Life Cycle (GO:1903902),2/3,0.63961166
+Positive Regulation of Viral Entry Into Host Cell (GO:0046598),2/3,0.63961166
+Positive Regulation of Vasculature Development (GO:1904018),3/6,0.63961166
+Positive Regulation of Trophoblast Cell Migration (GO:1901165),1/1,0.63961166
+Cellular Response to Type I Interferon (GO:0071357),2/2,0.63961166
+Reg of Mt Outer Membrane Permeabilization Inv in Apoptotic Sgnlng Pway (GO:1901028),1/1,0.63961166
+Receptor Guanylyl Cyclase Signaling Pathway (GO:0007168),1/1,0.63961166
+Positive Regulation of RNA Metabolic Process (GO:0051254),1/1,0.63961166
+Telomere Maintenance in Response to DNA Damage (GO:0043247),3/5,0.63961166
+Telomere Maintenance (GO:0000723),4/10,0.63961166
+T-helper Cell Differentiation (GO:0042093),1/1,0.63961166
+T-helper 1 Type Immune Response (GO:0042088),1/1,0.63961166
+DNA Conformation Change (GO:0071103),2/4,0.63961166
+Synaptic Vesicle Exocytosis (GO:0016079),1/1,0.63961166
+Synaptic Vesicle Cycle (GO:0099504),2/3,0.63961166
+Sympathetic Nervous System Development (GO:0048485),1/1,0.63961166
+Sympathetic Ganglion Development (GO:0061549),1/1,0.63961166
+Supramolecular Fiber Organization (GO:0097435),7/20,0.63961166
+Sulfur Compound Transport (GO:0072348),1/1,0.63961166
+Stem Cell Development (GO:0048864),2/3,0.63961166
+DNA Recombination (GO:0006310),3/7,0.63961166
+Synaptic Vesicle Transport Along Microtubule (GO:0099517),3/5,0.63961166
+Cytoskeleton Organization (GO:0007010),4/8,0.63961166
+Cytochrome Complex Assembly (GO:0017004),1/1,0.63961166
+Positive Regulation of RNA Biosynthetic Process (GO:1902680),15/47,0.63961166
+Positive Regulation of Protein Transport (GO:0051222),3/6,0.63961166
+Positive Regulation of Protein Targeting to Mitochondrion (GO:1903955),2/3,0.63961166
+Regulation of Autophagy of Mitochondrion (GO:1903146),2/3,0.63961166
+Positive Regulation of Cyclin-Dependent Protein Kinase Activity (GO:1904031),2/2,0.63961166
+Regulation of Aerobic Respiration (GO:1903715),3/3,0.63961166
+Positive Regulation of T-helper 17 Type Immune Response (GO:2000318),1/1,0.63961166
+Positive Regulation of T Cell Proliferation (GO:0042102),2/4,0.63961166
+Positive Regulation of Synapse Assembly (GO:0051965),1/1,0.63961166
+Positive Regulation of Substrate Adhesion-Dependent Cell Spreading (GO:1900026),2/3,0.63961166
+Positive Regulation of Reproductive Process (GO:2000243),1/1,0.63961166
+Positive Regulation of Receptor Signaling Pathway via STAT (GO:1904894),1/1,0.63961166
+Positive Regulation of Receptor Signaling Pathway via JAK-STAT (GO:0046427),1/1,0.63961166
+Positive Regulation of Reactive Oxygen Species Biosynthetic Process (GO:1903428),1/1,0.63961166
+Vacuolar Transport (GO:0007034),2/3,0.63961166
+Regulation of Activated T Cell Proliferation (GO:0046006),1/1,0.63961166
+Cyclic Nucleotide Biosynthetic Process (GO:0009190),1/1,0.63961166
+"Clathrin-Coated Vesicle Cargo Loading, AP-3-mediated (GO:0035654)",2/3,0.63961166
+Clathrin-Coated Vesicle Cargo Loading (GO:0035652),2/3,0.63961166
+Chromosome Organization (GO:0051276),3/3,0.63961166
+Chromatin Remodeling at Centromere (GO:0031055),1/1,0.63961166
+Chromatin Remodeling (GO:0006338),7/20,0.63961166
+Bile Acid Biosynthetic Process (GO:0006699),1/1,0.63961166
+Vascular Transport (GO:0010232),2/4,0.63961166
+mRNA Modification (GO:0016556),1/1,0.63961166
+mRNA Methylguanosine-Cap Decapping (GO:0110156),1/1,0.63961166
+cGMP Metabolic Process (GO:0046068),1/1,0.63961166
+cGMP Biosynthetic Process (GO:0006182),1/1,0.63961166
+"CD4-positive, Alpha-Beta T Cell Activation (GO:0035710)",1/1,0.63961166
+Branching Involved in Ureteric Bud Morphogenesis (GO:0001658),1/1,0.63961166
+Bile Acid Metabolic Process (GO:0008206),1/1,0.63961166
+Vesicle Fusion With Golgi Apparatus (GO:0048280),2/3,0.63961166
+Axo-Dendritic Protein Transport (GO:0099640),1/1,0.63961166
+tRNA Metabolic Process (GO:0006399),2/4,0.63961166
+tRNA Decay (GO:0016078),1/1,0.63961166
+Alanine Transport (GO:0032328),1/1,0.63961166
+Actin Filament Bundle Assembly (GO:0051017),1/1,0.63961166
+Quinone Biosynthetic Process (GO:1901663),2/2,0.63961166
+Pyruvate Metabolic Process (GO:0006090),1/1,0.63961166
+Attachment of GPI Anchor to Protein (GO:0016255),1/1,0.63961166
+Amino Acid Transport (GO:0006865),1/1,0.63961166
+Amino Acid Import Across Plasma Membrane (GO:0089718),1/1,0.63961166
+Alpha-Beta T Cell Differentiation (GO:0046632),1/1,0.63961166
+ADP Catabolic Process (GO:0046032),1/1,0.63961166
+tRNA 3'-End Processing (GO:0042780),1/1,0.63961166
+protein-DNA Complex Assembly (GO:0065004),4/4,0.63961166
+Auditory Receptor Cell Stereocilium Organization (GO:0060088),1/1,0.63961166
+Auditory Receptor Cell Morphogenesis (GO:0002093),1/1,0.63961166
+Pyridine Nucleotide Catabolic Process (GO:0019364),1/1,0.63961166
+Associative Learning (GO:0008306),1/1,0.63961166
+Negative Regulation of Telomere Capping (GO:1904354),1/1,0.63961166
+Negative Regulation of Stem Cell Differentiation (GO:2000737),1/1,0.63961166
+Negative Regulation of Smooth Muscle Cell Apoptotic Process (GO:0034392),1/1,0.63961166
+Negative Regulation of Small Molecule Metabolic Process (GO:0062014),2/2,0.63961166
+Anterograde Synaptic Vesicle Transport (GO:0048490),3/5,0.63961166
+Anterograde Axonal Transport (GO:0008089),4/6,0.63961166
+Cell Proliferation in Forebrain (GO:0021846),1/1,0.63961166
+Transport Along Microtubule (GO:0010970),2/4,0.63961166
+Transport Across Blood-Brain Barrier (GO:0150104),2/4,0.63961166
+Cellular Response to Corticosteroid Stimulus (GO:0071384),1/1,0.63961166
+Cellular Response to Copper Ion (GO:0071280),1/1,0.63961166
+Cellular Response to Cholesterol (GO:0071397),1/1,0.63961166
+Cellular Response to Cadmium Ion (GO:0071276),1/1,0.63961166
+Cellular Response to Arsenic-Containing Substance (GO:0071243),2/2,0.63961166
+Cellular Response to Alcohol (GO:0097306),2/4,0.63961166
+Type I Interferon-Mediated Signaling Pathway (GO:0060337),2/2,0.63961166
+Protein Processing (GO:0016485),3/7,0.63961166
+Proline Transport (GO:0015824),1/1,0.63961166
+Positive Regulation of rRNA Processing (GO:2000234),1/1,0.63961166
+Cellular Response to Granulocyte Macrophage Colony-Stimulating Factor Stimulus (GO:0097011),1/1,0.63961166
+Cellular Response to Glucocorticoid Stimulus (GO:0071385),1/1,0.63961166
+Cellular Response to Estrogen Stimulus (GO:0071391),1/1,0.63961166
+Cellular Response to Decreased Oxygen Levels (GO:0036294),3/7,0.63961166
+Calcium Ion Transmembrane Transport (GO:0070588),2/3,0.63961166
+Cardiolipin Metabolic Process (GO:0032048),1/1,0.63961166
+Cardiac Muscle Hypertrophy (GO:0003300),1/1,0.63961166
+Cardiac Muscle Cell Contraction (GO:0086003),2/3,0.63961166
+Cardiac Muscle Cell Action Potential Involved in Contraction (GO:0086002),2/3,0.63961166
+Cardiac Muscle Cell Action Potential (GO:0086001),2/3,0.63961166
+Cardiac Conduction (GO:0061337),1/1,0.63961166
+Canonical Wnt Signaling Pathway (GO:0060070),1/1,0.63961166
+Calcium-Ion Regulated Exocytosis (GO:0017156),1/1,0.63961166
+Regulation of Atrial Cardiac Muscle Cell Membrane Depolarization (GO:0060371),1/1,0.63961166
+Calcium Ion Import Into Cytosol (GO:1902656),1/1,0.63961166
+Calcium Ion Import Across Plasma Membrane (GO:0098703),1/1,0.63961166
+Calcium Ion Import (GO:0070509),1/1,0.63961166
+CENP-A Containing Chromatin Assembly (GO:0034080),1/1,0.63961166
+Radial Glial Cell Differentiation (GO:0060019),1/1,0.63961166
+Type III Interferon-Mediated Signaling Pathway (GO:0038196),1/1,0.63961166
+Type II Interferon-Mediated Signaling Pathway (GO:0060333),1/1,0.63961166
+GPI Anchored Protein Biosynthesis (GO:0180046),1/1,0.63961166
+Positive Regulation of Mononuclear Cell Migration (GO:0071677),2/3,0.63961166
+Positive Regulation of Insulin Receptor Signaling Pathway (GO:0046628),1/1,0.63961166
+Positive Regulation of Immunoglobulin Mediated Immune Response (GO:0002891),1/1,0.63961166
+Ganglion Development (GO:0061548),1/1,0.63961166
+Gamma-Aminobutyric Acid Signaling Pathway (GO:0007214),1/1,0.63961166
+Galactosylceramide Metabolic Process (GO:0006681),1/1,0.63961166
+Galactosylceramide Biosynthetic Process (GO:0006682),1/1,0.63961166
+Galactolipid Biosynthetic Process (GO:0019375),1/1,0.63961166
+Regulation of Centriole Replication (GO:0046599),1/1,0.63961166
+Respiratory Chain Complex IV Assembly (GO:0008535),2/2,0.63961166
+Respiratory Chain Complex III Assembly (GO:0017062),1/1,0.63961166
+Release of Cytochrome C From Mitochondria (GO:0001836),1/1,0.63961166
+Regulation of rRNA Processing (GO:2000232),2/2,0.63961166
+Regulation of miRNA Transcription (GO:1902893),2/3,0.63961166
+Regulation of Viral Transcription (GO:0046782),1/1,0.63961166
+Regulation of Viral Life Cycle (GO:1903900),1/1,0.63961166
+Regulation of Viral Entry Into Host Cell (GO:0046596),2/3,0.63961166
+Positive Regulation of Mitochondrial Translation (GO:0070131),1/1,0.63961166
+Regulation of Apoptotic Signaling Pathway (GO:2001233),3/4,0.63961166
+Positive Regulation of Neurogenesis (GO:0050769),1/1,0.63961166
+Female Gonad Development (GO:0008585),1/1,0.63961166
+Female Gamete Generation (GO:0007292),1/1,0.63961166
+Fatty Acid Catabolic Process (GO:0009062),1/1,0.63961166
+Ethanol Metabolic Process (GO:0006067),1/1,0.63961166
+Ethanol Catabolic Process (GO:0006068),1/1,0.63961166
+Regulation of Cell Cycle (GO:0051726),12/31,0.63961166
+Gonad Development (GO:0008406),2/3,0.63961166
+Positive Regulation of Microtubule Polymerization or Depolymerization (GO:0031112),2/4,0.63961166
+Positive Regulation of Microtubule Polymerization (GO:0031116),2/3,0.63961166
+Positive Regulation of Macrophage Differentiation (GO:0045651),1/1,0.63961166
+Positive Regulation of Macromolecule Biosynthetic Process (GO:0010557),8/23,0.63961166
+Positive Regulation of Lyase Activity (GO:0051349),1/1,0.63961166
+Positive Regulation of Leukocyte Differentiation (GO:1902107),1/1,0.63961166
+Regulation of Chemokine (C-X-C Motif) Ligand 2 Production (GO:2000341),1/1,0.63961166
+Positive Regulation of Endothelial Cell Migration (GO:0010595),3/5,0.63961166
+Homotypic Cell-Cell Adhesion (GO:0034109),3/5,0.63961166
+Histone mRNA Catabolic Process (GO:0071044),1/1,0.63961166
+Hexose Biosynthetic Process (GO:0019319),1/1,0.63961166
+Heterochromatin Formation (GO:0031507),2/4,0.63961166
+Hair Cell Differentiation (GO:0035315),1/1,0.63961166
+Positive Regulation of Homotypic Cell-Cell Adhesion (GO:0034112),1/1,0.63961166
+Positive Regulation of Fat Cell Differentiation (GO:0045600),1/1,0.63961166
+Positive Regulation of Establishment of Protein Localization to Mitochondrion (GO:1903749),2/4,0.63961166
+Inner Ear Receptor Cell Stereocilium Organization (GO:0060122),1/1,0.63961166
+Regulation of DNA Damage Checkpoint (GO:2000001),4/6,0.63961166
+Regulation of DNA Binding (GO:0051101),1/1,0.63961166
+Regulation of Cytosolic Calcium Ion Concentration (GO:0051480),2/3,0.63961166
+Regulation of Cyclin-Dependent Protein Serine/Threonine Kinase Activity (GO:0000079),4/7,0.63961166
+Granulocyte Activation (GO:0036230),1/1,0.63961166
+Positive Regulation of DNA Binding (GO:0043388),1/1,0.63961166
+Positive Regulation of Cyclin-Dependent Protein Serine/Threonine Kinase Activity (GO:0045737),2/2,0.63961166
+Regulation of Cellular Respiration (GO:0043457),1/1,0.63961166
+Golgi to Vacuole Transport (GO:0006896),2/3,0.63961166
+Golgi to Plasma Membrane Transport (GO:0006893),3/7,0.63961166
+Golgi to Plasma Membrane Protein Transport (GO:0043001),2/4,0.63961166
+Glycosylceramide Biosynthetic Process (GO:0046476),1/1,0.63961166
+Glycolytic Process (GO:0006096),1/1,0.63961166
+Gluconeogenesis (GO:0006094),1/1,0.63961166
+Glucan Catabolic Process (GO:0009251),1/1,0.63961166
+Regulation of Cellular Response to Transforming Growth Factor Beta Stimulus (GO:1903844),1/1,0.63961166
+Positive Regulation of Neutrophil Migration (GO:1902624),1/1,0.63961166
+Regulation of Cellular Component Size (GO:0032535),3/7,0.63961166
+Regulation of Cell-Cell Adhesion Mediated by Cadherin (GO:2000047),1/1,0.63961166
+Positive Regulation of Isotype Switching (GO:0045830),1/1,0.63961166
+Positive Regulation of Intracellular Transport (GO:0032388),2/4,0.63961166
+Positive Regulation of Intracellular Protein Transport (GO:0090316),3/7,0.63961166
+Positive Regulation of Interleukin-17 Production (GO:0032740),2/2,0.63961166
+Inorganic Cation Import Across Plasma Membrane (GO:0098659),1/1,0.63961166
+Sensory Perception of Mechanical Stimulus (GO:0050954),2/3,0.63961166
+Signal Release From Synapse (GO:0099643),1/1,0.63961166
+Short-Chain Fatty Acid Catabolic Process (GO:0019626),1/1,0.63961166
+Sex-Chromosome Dosage Compensation (GO:0007549),1/1,0.63961166
+DNA Replication-Dependent Chromatin Assembly (GO:0006335),1/1,0.63961166
+Development of Primary Female Sexual Characteristics (GO:0046545),1/1,0.63961166
+Detection of Mechanical Stimulus Involved in Sensory Perception of Sound (GO:0050910),1/1,0.63961166
+Serine Transport (GO:0032329),1/1,0.63961166
+Sensory Perception of Sound (GO:0007605),3/4,0.63961166
+Somatic Recombination of Immunoglobulin Gene Segments (GO:0016447),1/1,0.63961166
+Sensory Perception (GO:0007600),2/3,0.63961166
+Secondary Metabolite Biosynthetic Process (GO:0044550),1/1,0.63961166
+Regulation of Cell Adhesion (GO:0030155),3/5,0.63961166
+Regulation of Cardiac Muscle Cell Membrane Repolarization (GO:0099623),1/1,0.63961166
+Regulation of Cardiac Conduction (GO:1903779),1/1,0.63961166
+Regulation of Canonical Wnt Signaling Pathway (GO:0060828),3/5,0.63961166
+Positive Regulation of Nitric-Oxide Synthase Activity (GO:0051000),1/1,0.63961166
+SCF-dependent Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0031146),3/6,0.63961166
+Regulation of Apoptotic Process (GO:0042981),15/52,0.63961166
+Regulation of Apoptotic Cell Clearance (GO:2000425),1/1,0.63961166
+Regulation of Angiotensin Levels in Blood (GO:0002002),1/1,0.63961166
+Regulation of Angiogenesis (GO:0045765),4/8,0.63961166
+Regulation of Anatomical Structure Morphogenesis (GO:0022603),2/4,0.63961166
+Regulation of Aldosterone Biosynthetic Process (GO:0032347),1/1,0.63961166
+Positive Regulation of Protein Polymerization (GO:0032273),2/4,0.63961166
+Positive Regulation of Protein Localization to Cell Surface (GO:2000010),1/1,0.63961166
+Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158),2/3,0.63961166
+SA Node Cell Action Potential (GO:0086015),1/1,0.63961166
+Detection of Mechanical Stimulus Involved in Sensory Perception (GO:0050974),1/1,0.63961166
+Dephosphorylation (GO:0016311),4/8,0.63961166
+Delamination (GO:0060232),1/1,0.63961166
+Deadenylation-Dependent Decapping of Nuclear-Transcribed mRNA (GO:0000290),1/1,0.63961166
+DNA-templated Transcription (GO:0006351),12/32,0.63961166
+DNA Topological Change (GO:0006265),1/1,0.63961166
+Establishment of Melanosome Localization (GO:0032401),2/2,0.63961166
+ERBB2 Signaling Pathway (GO:0038128),1/1,0.63961166
+"Regulation of CD4-positive, Alpha-Beta T Cell Differentiation (GO:0043370)",2/3,0.63961166
+Dopaminergic Neuron Axon Guidance (GO:0036514),1/1,0.63961166
+Positive Regulation of Mitotic Cytokinetic Process (GO:1903438),2/3,0.63961166
+Regulation of Cell Motility (GO:2000145),2/4,0.63961166
+Regulation of Cell Growth (GO:0001558),7/17,0.63961166
+Regulation of Cell Differentiation (GO:0045595),5/12,0.63961166
+Regulation of Cell Cycle G2/M Phase Transition (GO:1902749),1/1,0.63961166
+Double-Strand Break Repair via Break-Induced Replication (GO:0000727),2/4,0.63961166
+Equilibrioception (GO:0050957),1/1,0.63961166
+Entrainment of Circadian Clock by Photoperiod (GO:0043153),1/1,0.63961166
+Response to Increased Oxygen Levels (GO:0036296),1/1,0.63961166
+Response to Hexose (GO:0009746),3/6,0.63961166
+Response to Granulocyte Macrophage Colony-Stimulating Factor (GO:0097012),1/1,0.63961166
+Response to Estrogen (GO:0043627),1/1,0.63961166
+Response to Copper Ion (GO:0046688),1/1,0.63961166
+Positive Regulation of Natural Killer Cell Proliferation (GO:0032819),1/1,0.63961166
+Regulation of Brown Fat Cell Differentiation (GO:0090335),1/1,0.63961166
+Regulation of Blood Vessel Endothelial Cell Migration (GO:0043535),2/4,0.63961166
+Positive Regulation of Protein Serine/Threonine Kinase Activity (GO:0071902),3/5,0.63961166
+Positive Regulation of Neuroblast Proliferation (GO:0002052),1/1,0.63961166
+Positive Regulation of Neural Precursor Cell Proliferation (GO:2000179),1/1,0.63961166
+Positive Regulation of Nervous System Development (GO:0051962),1/1,0.63961166
+Ectoderm Development (GO:0007398),1/1,0.63961166
+Positive Regulation of Natural Killer Cell Activation (GO:0032816),1/1,0.63961166
+Positive Regulation of NK T Cell Proliferation (GO:0051142),1/1,0.63961166
+Positive Regulation of NK T Cell Activation (GO:0051135),1/1,0.63961166
+Response to Cadmium Ion (GO:0046686),1/1,0.63961166
+Response to Testosterone (GO:0033574),1/1,0.63961166
+Response to Muramyl Dipeptide (GO:0032495),1/1,0.63961166
+Response to Lipopolysaccharide (GO:0032496),3/7,0.63961166
+Embryo Development Ending in Birth or Egg Hatching (GO:0009792),1/1,0.63961166
+Positive Regulation of Protein Localization (GO:1903829),4/11,0.65764474
+Neuron Development (GO:0048666),4/11,0.65764474
+Actin Filament Organization (GO:0007015),4/11,0.65764474
+Negative Regulation of Cellular Process (GO:0048523),9/30,0.68039322
+Positive Regulation of Lymphocyte Migration (GO:2000403),1/2,0.68556649
+Response to Gamma Radiation (GO:0010332),1/2,0.68556649
+Positive Regulation of Programmed Cell Death (GO:0043068),5/16,0.68556649
+Positive Regulation of Pattern Recognition Receptor Signaling Pathway (GO:0062208),1/2,0.68556649
+Positive Regulation of Ossification (GO:0045778),1/2,0.68556649
+Positive Regulation of Neuron Projection Development (GO:0010976),1/2,0.68556649
+Positive Regulation of Neuron Differentiation (GO:0045666),2/5,0.68556649
+Estrogen Receptor Signaling Pathway (GO:0030520),1/2,0.68556649
+Establishment of Vesicle Localization (GO:0051650),1/2,0.68556649
+Establishment of Protein Localization to Plasma Membrane (GO:0061951),2/5,0.68556649
+Regulation of Cell Cycle G1/S Phase Transition (GO:1902806),3/9,0.68556649
+Positive Regulation of Lymphocyte Proliferation (GO:0050671),1/2,0.68556649
+Response to Glucocorticoid (GO:0051384),1/2,0.68556649
+Positive Regulation of Lymphocyte Differentiation (GO:0045621),1/2,0.68556649
+Positive Regulation of Leukocyte Chemotaxis (GO:0002690),2/5,0.68556649
+Regulation of Centrosome Duplication (GO:0010824),2/6,0.68556649
+Positive Regulation of Myeloid Cell Differentiation (GO:0045639),1/2,0.68556649
+Positive Regulation of Multicellular Organismal Process (GO:0051240),6/22,0.68556649
+Positive Regulation of Monocyte Chemotaxis (GO:0090026),1/2,0.68556649
+Positive Regulation of Monoatomic Ion Transport (GO:0043270),1/2,0.68556649
+Positive Regulation of Mitotic Cytokinesis (GO:1903490),2/5,0.68556649
+Regulation of Cell Morphogenesis (GO:0022604),1/2,0.68556649
+Regulation of Cell Fate Specification (GO:0042659),1/2,0.68556649
+Regulation of Cellular Senescence (GO:2000772),1/2,0.68556649
+Double-Strand Break Repair (GO:0006302),5/18,0.68556649
+Retinoic Acid Receptor Signaling Pathway (GO:0048384),1/2,0.68556649
+Retinoic Acid Metabolic Process (GO:0042573),1/2,0.68556649
+Response to Unfolded Protein (GO:0006986),2/5,0.68556649
+Response to Peptide Hormone (GO:0043434),3/10,0.68556649
+Response to Lead Ion (GO:0010288),1/2,0.68556649
+Response to Ionizing Radiation (GO:0010212),2/6,0.68556649
+Energy Derivation by Oxidation of Organic Compounds (GO:0015980),1/2,0.68556649
+Endosome to Pigment Granule Transport (GO:0043485),1/2,0.68556649
+Endosome to Melanosome Transport (GO:0035646),1/2,0.68556649
+Endosomal Lumen Acidification (GO:0048388),1/2,0.68556649
+Early Endosome to Late Endosome Transport (GO:0045022),1/2,0.68556649
+Positive Regulation of Leukocyte Adhesion to Vascular Endothelial Cell (GO:1904996),1/2,0.68556649
+Dosage Compensation by Inactivation of X Chromosome (GO:0009048),1/2,0.68556649
+Development of Primary Male Sexual Characteristics (GO:0046546),1/2,0.68556649
+Regulation of Cell Fate Commitment (GO:0010453),1/2,0.68556649
+Regulation of Cell Division (GO:0051302),3/8,0.68556649
+Regulation of Cell Cycle Phase Transition (GO:1901987),1/2,0.68556649
+Epigenetic Regulation of Gene Expression (GO:0040029),2/6,0.68556649
+Epigenetic Programming of Gene Expression (GO:0043045),1/2,0.68556649
+Epigenetic Programming in the Zygotic Pronuclei (GO:0044725),1/2,0.68556649
+Response to Interleukin-1 (GO:0070555),1/2,0.68556649
+Response to Hydroxyurea (GO:0072710),1/2,0.68556649
+Response to Glucose (GO:0009749),3/9,0.68556649
+Intracellular Iron Ion Homeostasis (GO:0006879),1/2,0.68556649
+Golgi Lumen Acidification (GO:0061795),1/2,0.68556649
+Glycoprotein Catabolic Process (GO:0006516),1/2,0.68556649
+Glycolytic Process Through Glucose-6-Phosphate (GO:0061620),1/2,0.68556649
+Glutamine Transport (GO:0006868),1/2,0.68556649
+Glucose Metabolic Process (GO:0006006),1/2,0.68556649
+Glucose Catabolic Process to Pyruvate (GO:0061718),1/2,0.68556649
+Positive Regulation of DNA Repair (GO:0045739),4/12,0.68556649
+Positive Regulation of D-glucose Transmembrane Transport (GO:0010828),1/2,0.68556649
+Positive Regulation of D-glucose Import (GO:0046326),1/2,0.68556649
+Positive Regulation of Cytoplasmic Translational Initiation (GO:1904690),1/2,0.68556649
+Intracellular pH Reduction (GO:0051452),2/5,0.68556649
+Golgi Organization (GO:0007030),7/24,0.68556649
+Intracellular Calcium Ion Homeostasis (GO:0006874),2/6,0.68556649
+Insulin Processing (GO:0030070),1/2,0.68556649
+Inositol Metabolic Process (GO:0006020),1/2,0.68556649
+Inorganic Cation Transmembrane Transport (GO:0098662),5/15,0.68556649
+Regulation of Vesicle-Mediated Transport (GO:0060627),3/8,0.68556649
+Regulation of Vasculature Development (GO:1901342),1/2,0.68556649
+Regulation of Type I Interferon-Mediated Signaling Pathway (GO:0060338),1/2,0.68556649
+Regulation of Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway (GO:0090092),1/2,0.68556649
+Heterophilic Cell-Cell Adhesion via Plasma Membrane Cell Adhesion Molecules (GO:0007157),1/2,0.68556649
+Growth Hormone Receptor Signaling Pathway via JAK-STAT (GO:0060397),1/2,0.68556649
+Regulation of Stem Cell Differentiation (GO:2000736),2/5,0.68556649
+Facultative Heterochromatin Formation (GO:0140718),1/2,0.68556649
+Positive Regulation of JNK Cascade (GO:0046330),1/2,0.68556649
+Positive Regulation of Interleukin-10 Production (GO:0032733),1/2,0.68556649
+Positive Regulation of Interleukin-1 Production (GO:0032732),1/2,0.68556649
+Positive Regulation of Immunoglobulin Production (GO:0002639),1/2,0.68556649
+Glial Cell Development (GO:0021782),2/6,0.68556649
+"Regulation of mRNA Splicing, via Spliceosome (GO:0048024)",4/14,0.68556649
+Regulation of acetyl-CoA Biosynthetic Process From Pyruvate (GO:0010510),1/2,0.68556649
+Regulation of Wnt Signaling Pathway (GO:0030111),2/5,0.68556649
+G1/S Transition of Mitotic Cell Cycle (GO:0000082),3/8,0.68556649
+Formation of Translation Preinitiation Complex (GO:0001731),1/2,0.68556649
+Fat-Soluble Vitamin Catabolic Process (GO:0042363),1/2,0.68556649
+Response to Cholesterol (GO:0070723),1/2,0.68556649
+Extracellular Matrix Disassembly (GO:0022617),1/2,0.68556649
+Extracellular Exosome Biogenesis (GO:0097734),1/2,0.68556649
+Granulocyte Chemotaxis (GO:0071621),1/2,0.68556649
+Positive Regulation of Growth (GO:0045927),3/8,0.68556649
+Positive Regulation of Glucose Metabolic Process (GO:0010907),1/2,0.68556649
+Positive Regulation of Gene Expression (GO:0010628),9/33,0.68556649
+Positive Regulation of Erythrocyte Differentiation (GO:0045648),1/2,0.68556649
+Positive Regulation of Endothelial Cell Proliferation (GO:0001938),2/5,0.68556649
+Regulation of DNA Biosynthetic Process (GO:2000278),1/2,0.68556649
+Regulation of D-glucose Import (GO:0046324),1/2,0.68556649
+Regulation of Cytoskeleton Organization (GO:0051493),4/14,0.68556649
+Rac Protein Signal Transduction (GO:0016601),1/2,0.68556649
+Regulation of Microtubule Polymerization (GO:0031113),3/9,0.68556649
+Negative Regulation of Proteasomal Protein Catabolic Process (GO:1901799),2/5,0.68556649
+Negative Regulation of Phosphate Metabolic Process (GO:0045936),1/2,0.68556649
+Negative Regulation of Phagocytosis (GO:0050765),1/2,0.68556649
+Positive Regulation of miRNA Metabolic Process (GO:2000630),1/2,0.68556649
+Positive Regulation of Vascular Endothelial Growth Factor Production (GO:0010575),1/2,0.68556649
+Positive Regulation of Vascular Endothelial Cell Proliferation (GO:1905564),1/2,0.68556649
+Positive Regulation of Vascular Associated Smooth Muscle Cell Proliferation (GO:1904707),1/2,0.68556649
+Positive Regulation of Transcription by RNA Polymerase II (GO:0045944),17/62,0.68556649
+Regulation of Actin Filament Polymerization (GO:0030833),1/2,0.68556649
+Regulation of Actin Cytoskeleton Organization (GO:0032956),3/10,0.68556649
+Regulation of Mitochondrial Transcription (GO:1903108),1/2,0.68556649
+Cellular Response to Cytokine Stimulus (GO:0071345),4/12,0.68556649
+Cellular Component Disassembly (GO:0022411),1/2,0.68556649
+Cellular Component Assembly (GO:0022607),4/13,0.68556649
+Cell Cycle G1/S Phase Transition (GO:0044843),3/8,0.68556649
+Protein N-linked Glycosylation via Asparagine (GO:0018279),2/6,0.68556649
+Protein N-linked Glycosylation (GO:0006487),2/6,0.68556649
+Primary Alcohol Catabolic Process (GO:0034310),1/2,0.68556649
+Postreplication Repair (GO:0006301),1/2,0.68556649
+Positive Regulation of miRNA Transcription (GO:1902895),1/2,0.68556649
+"RNA Splicing, via Transesterification Reactions (GO:0000375)",2/5,0.68556649
+Positive Regulation of T Cell Activation (GO:0050870),2/6,0.68556649
+acetyl-CoA Biosynthetic Process (GO:0006085),1/2,0.68556649
++ Reg of Adaptive Imm Resp Based on Som Recomb of Imm Rcptrs Built Frm IgSF Domains (GO:0002824),1/2,0.68556649
+Adenine Nucleotide Transport (GO:0051503),1/2,0.68556649
+Antigen Receptor-Mediated Signaling Pathway (GO:0050851),2/6,0.68556649
+Axonal Transport (GO:0098930),3/8,0.68556649
+Barbed-End Actin Filament Capping (GO:0051016),1/2,0.68556649
+Vesicle Coating (GO:0006901),3/9,0.68556649
+Protein Histidyl Modification to Diphthamide (GO:0017183),1/2,0.68556649
+Protein K6-linked Ubiquitination (GO:0085020),1/2,0.68556649
+Protein Localization to Lysosome (GO:0061462),2/5,0.68556649
+"Wnt Signaling Pathway, Planar Cell Polarity Pathway (GO:0060071)",1/2,0.68556649
+Zymogen Activation (GO:0031638),1/2,0.68556649
+Positive Regulation of Supramolecular Fiber Organization (GO:1902905),2/5,0.68556649
+acetyl-CoA Metabolic Process (GO:0006084),1/2,0.68556649
+acyl-CoA Biosynthetic Process (GO:0071616),1/2,0.68556649
+Negative Regulation of Stress-Activated Protein Kinase Signaling Cascade (GO:0070303),1/2,0.68556649
+Negative Regulation of Stress-Activated MAPK Cascade (GO:0032873),1/2,0.68556649
+Negative Regulation of Small GTPase Mediated Signal Transduction (GO:0051058),1/2,0.68556649
+Negative Regulation of Retinoic Acid Receptor Signaling Pathway (GO:0048387),1/2,0.68556649
+Negative Regulation of Reactive Oxygen Species Metabolic Process (GO:2000378),1/2,0.68556649
+Negative Regulation of RNA Splicing (GO:0033119),1/2,0.68556649
+Negative Regulation of Protein Serine/Threonine Kinase Activity (GO:0071901),1/2,0.68556649
+Negative Regulation of Protein Localization (GO:1903828),1/2,0.68556649
+Regulation of Mitotic Cell Cycle (GO:0007346),3/9,0.68556649
+Rho Protein Signal Transduction (GO:0007266),1/2,0.68556649
+Synaptic Vesicle Budding From Presynaptic Endocytic Zone Membrane (GO:0016185),1/2,0.68556649
+Substrate Adhesion-Dependent Cell Spreading (GO:0034446),1/2,0.68556649
+Chloride Transport (GO:0006821),1/2,0.68556649
+Chloride Transmembrane Transport (GO:1902476),1/2,0.68556649
+Centromere Complex Assembly (GO:0034508),1/2,0.68556649
+Cellular Response to Xenobiotic Stimulus (GO:0071466),1/2,0.68556649
+Secretory Granule Organization (GO:0033363),2/5,0.68556649
+Regulation of Actin Filament-Based Process (GO:0032970),3/9,0.68556649
+Regulation of Calcium Ion Transport (GO:0051924),1/2,0.68556649
+"Regulation of CD8-positive, Alpha-Beta T Cell Differentiation (GO:0043376)",1/2,0.68556649
+Positive Regulation of Protein Localization to Membrane (GO:1905477),2/5,0.68556649
+Synaptic Vesicle Recycling (GO:0036465),2/5,0.68556649
+Dendritic Cell Migration (GO:0036336),1/2,0.68556649
+Dendritic Cell Chemotaxis (GO:0002407),1/2,0.68556649
+DNA-templated Transcription Initiation (GO:0006352),5/16,0.68556649
+DNA Strand Resection Involved in Replication Fork Processing (GO:0110025),1/2,0.68556649
+Spindle Assembly Checkpoint Signaling (GO:0071173),1/2,0.68556649
+Sodium Ion Transport (GO:0006814),1/2,0.68556649
+Sodium Ion Transmembrane Transport (GO:0035725),1/2,0.68556649
+Small GTPase-mediated Signal Transduction (GO:0007264),2/6,0.68556649
+Signal Transduction by P53 Class Mediator (GO:0072331),1/2,0.68556649
+Signal Peptide Processing (GO:0006465),1/2,0.68556649
+Positive Regulation of Myoblast Differentiation (GO:0045663),1/2,0.68556649
+Cellular Response to Gamma Radiation (GO:0071480),1/2,0.68556649
+Positive Regulation of Stem Cell Population Maintenance (GO:1902459),2/5,0.68556649
+Positive Regulation of Sprouting Angiogenesis (GO:1903672),1/2,0.68556649
+Positive Regulation of Smooth Muscle Cell Proliferation (GO:0048661),1/2,0.68556649
+Positive Regulation of RNA Splicing (GO:0033120),2/6,0.68556649
+Transcription by RNA Polymerase III (GO:0006383),3/9,0.68556649
+Telomeric Loop Disassembly (GO:0090657),1/2,0.68556649
+Telomeric D-loop Disassembly (GO:0061820),1/2,0.68556649
+TORC2 Signaling (GO:0038203),1/2,0.68556649
+Cellular Response to Oxygen Levels (GO:0071453),1/2,0.68556649
+Cellular Response to Ionizing Radiation (GO:0071479),2/6,0.68556649
+Cellular Response to Hydroxyurea (GO:0072711),1/2,0.68556649
+Positive Regulation of Cold-Induced Thermogenesis (GO:0120162),3/9,0.68556649
+Proton Transmembrane Transport (GO:1902600),2/6,0.68556649
+Short-Chain Fatty Acid Metabolic Process (GO:0046459),1/2,0.68556649
+"DNA Damage Response, Signal Transduction by P53 Class Mediator (GO:0030330)",1/2,0.68556649
+Cytoplasmic Microtubule Organization (GO:0031122),3/8,0.68556649
+Cytokine-Mediated Signaling Pathway (GO:0019221),3/10,0.68556649
+Regulation of Aggrephagy (GO:1905335),1/2,0.68556649
+Regulation of Adenylate Cyclase Activity (GO:0045761),1/2,0.68556649
+Cortical Cytoskeleton Organization (GO:0030865),1/2,0.68556649
+Constitutive Heterochromatin Formation (GO:0140719),1/2,0.68556649
+T Cell Receptor Signaling Pathway (GO:0050852),2/6,0.68556649
+Negative Regulation of mRNA Processing (GO:0050686),1/2,0.68556649
+Negative Regulation of DNA Metabolic Process (GO:0051053),2/5,0.68556649
+Negative Regulation of Cytokine Production (GO:0001818),2/5,0.68556649
+Negative Regulation of Cyclin-Dependent Protein Serine/Threonine Kinase Activity (GO:0045736),1/2,0.68556649
+Negative Regulation of Cyclin-Dependent Protein Kinase Activity (GO:1904030),1/2,0.68556649
+Negative Regulation of Chromosome Organization (GO:2001251),1/2,0.68556649
+Negative Regulation of Cellular Senescence (GO:2000773),1/2,0.68556649
+Regulation of Intracellular Signal Transduction (GO:1902531),7/23,0.68556649
+Negative Regulation of Insulin Secretion (GO:0046676),1/2,0.68556649
+Neurogenesis (GO:0022008),2/5,0.68556649
+Nervous System Development (GO:0007399),7/26,0.68556649
+"Negative Regulation of mRNA Splicing, via Spliceosome (GO:0048025)",1/2,0.68556649
+Negative Regulation of DNA-binding Transcription Factor Activity (GO:0043433),2/5,0.68556649
+Negative Regulation of Type I Interferon-Mediated Signaling Pathway (GO:0060339),1/2,0.68556649
+Negative Regulation of Gene Expression via Chromosomal CpG Island Methylation (GO:0044027),1/2,0.68556649
+Negative Regulation of GTPase Activity (GO:0034260),1/2,0.68556649
+Negative Regulation of Fatty Acid Metabolic Process (GO:0045922),1/2,0.68556649
+Negative Regulation of Fatty Acid Biosynthetic Process (GO:0045717),1/2,0.68556649
+Regulation of Neuron Differentiation (GO:0045664),2/5,0.68556649
+Regulation of Myotube Differentiation (GO:0010830),1/2,0.68556649
+Regulation of Myoblast Differentiation (GO:0045661),1/2,0.68556649
+Regulation of Myelination (GO:0031641),1/2,0.68556649
+Regulation of Monocyte Chemotaxis (GO:0090025),1/2,0.68556649
+Negative Regulation of Extrinsic Apoptotic Signaling Pathway (GO:2001237),1/2,0.68556649
+"Negative Regulation of CD8-positive, Alpha-Beta T Cell Activation (GO:2001186)",1/2,0.68556649
+Regulation of Interleukin-10 Production (GO:0032653),1/2,0.68556649
+Regulation of Interleukin-1 Production (GO:0032652),1/2,0.68556649
+Regulation of Integrin Activation (GO:0033623),1/2,0.68556649
+Nucleotide-Sugar Biosynthetic Process (GO:0009226),1/2,0.68556649
+Nucleosome Disassembly (GO:0006337),1/2,0.68556649
+Nucleolar Chromatin Organization (GO:1990700),1/2,0.68556649
+Non-Canonical Wnt Signaling Pathway (GO:0035567),1/2,0.68556649
+Regulation of Nucleotide-Excision Repair (GO:2000819),1/2,0.68556649
+Regulation of Nuclear Cell Cycle DNA Replication (GO:0033262),1/2,0.68556649
+Regulation of Notch Signaling Pathway (GO:0008593),2/5,0.68556649
+Negative Regulation of Cellular Component Organization (GO:0051129),2/6,0.68556649
+Negative Regulation of Organelle Organization (GO:0010639),1/2,0.68556649
+Regulation of G2/M Transition of Mitotic Cell Cycle (GO:0010389),2/5,0.68556649
+Peptidyl-Histidine Modification (GO:0018202),1/2,0.68556649
+Organelle Transport Along Microtubule (GO:0072384),2/5,0.68556649
+Negative Regulation of Execution Phase of Apoptosis (GO:1900118),1/2,0.68556649
+Negative Regulation of Epithelial Cell Migration (GO:0010633),1/2,0.68556649
+Negative Regulation of Developmental Process (GO:0051093),2/6,0.68556649
+Neutrophil Migration (GO:1990266),1/2,0.68556649
+Neutrophil Chemotaxis (GO:0030593),1/2,0.68556649
+Neutral Amino Acid Transport (GO:0015804),1/2,0.68556649
+Neuropeptide Signaling Pathway (GO:0007218),1/2,0.68556649
+Neuron Projection Development (GO:0031175),4/12,0.68556649
+RNA Destabilization (GO:0050779),1/2,0.68556649
+Autophagosome Maturation (GO:0097352),3/10,0.68556649
+Astral Microtubule Organization (GO:0030953),1/2,0.68556649
+Apoptotic Mitochondrial Changes (GO:0008637),1/2,0.68556649
+Apoptotic Cell Clearance (GO:0043277),1/2,0.68556649
+Activation of Protein Kinase Activity (GO:0032147),3/9,0.68556649
+Regulation of Lysosomal Lumen pH (GO:0035751),1/2,0.68556649
+Regulation of Lymphocyte Differentiation (GO:0045619),1/2,0.68556649
+Negative Regulation of Striated Muscle Cell Differentiation (GO:0051154),1/2,0.68556649
+Negative Regulation of T Cell Activation (GO:0050868),1/2,0.68556649
+"Positive Regulation of mRNA Splicing, via Spliceosome (GO:0048026)",1/2,0.68556649
+Positive Regulation of Wnt Signaling Pathway (GO:0030177),2/5,0.68556649
+Autophagosome Membrane Docking (GO:0016240),1/2,0.68556649
+Purine Ribonucleotide Transport (GO:0015868),1/2,0.68556649
+Cell Chemotaxis (GO:0060326),1/2,0.68556649
+Cardioblast Differentiation (GO:0010002),1/2,0.68556649
+Cardiac Muscle Cell Myoblast Differentiation (GO:0060379),1/2,0.68556649
+Carboxylic Acid Transport (GO:0046942),1/2,0.68556649
+Carbohydrate Derivative Catabolic Process (GO:1901136),1/2,0.68556649
+Carbohydrate Catabolic Process (GO:0016052),1/2,0.68556649
+Canonical Glycolysis (GO:0061621),1/2,0.68556649
+Calcium Ion-Regulated Exocytosis of Neurotransmitter (GO:0048791),1/2,0.68556649
+Calcium Ion Transport (GO:0006816),2/6,0.68556649
+COPII-coated Vesicle Budding (GO:0090114),3/10,0.68556649
+Negative Regulation of Metabolic Process (GO:0009892),1/2,0.68556649
+Negative Regulation of Organelle Assembly (GO:1902116),1/2,0.68556649
+Negative Regulation of Transcription Elongation by RNA Polymerase II (GO:0034244),1/2,0.68556649
+Negative Regulation of Telomere Maintenance via Telomere Lengthening (GO:1904357),2/6,0.68556649
+Regulation of Mesenchymal Stem Cell Differentiation (GO:2000739),1/2,0.68556649
+Regulation of Meiotic Cell Cycle (GO:0051445),1/2,0.68556649
+Regulation of Macroautophagy (GO:0016241),5/16,0.68556649
+Regulation of MAP Kinase Activity (GO:0043405),1/2,0.68556649
+Negative Regulation of Neurogenesis (GO:0050768),1/2,0.68556649
+Negative Regulation of Nervous System Development (GO:0051961),1/2,0.68556649
+Negative Regulation of Myotube Differentiation (GO:0010832),1/2,0.68556649
+Negative Regulation of Mitotic Metaphase/Anaphase Transition (GO:0045841),1/2,0.68556649
+Regulation of Interleukin-12 Production (GO:0032655),2/5,0.68556649
+Negative Regulation of Lymphocyte Activation (GO:0051250),1/2,0.68556649
+Negative Regulation of Leukocyte Cell-Cell Adhesion (GO:1903038),1/2,0.68556649
+Negative Regulation of Kinase Activity (GO:0033673),2/5,0.68556649
+Negative Regulation of Peptide Hormone Secretion (GO:0090278),1/2,0.68556649
+Anterior/Posterior Pattern Specification (GO:0009952),1/2,0.68556649
+5S Class rRNA Transcription by RNA Polymerase III (GO:0042791),1/2,0.68556649
+rRNA Transcription (GO:0009303),2/5,0.68556649
+rDNA Heterochromatin Formation (GO:0000183),1/2,0.68556649
+post-Golgi Vesicle-Mediated Transport (GO:0006892),3/8,0.68556649
+tRNA Transcription (GO:0009304),2/6,0.68556649
+Microtubule Polymerization or Depolymerization (GO:0031109),1/2,0.68556649
+Lysosomal Lumen Acidification (GO:0007042),1/2,0.68556649
+Regulation of T Cell Proliferation (GO:0042129),1/2,0.68556649
+Regulation of T Cell Migration (GO:2000404),1/2,0.68556649
+Regulation of T Cell Mediated Immunity (GO:0002709),1/2,0.68556649
+Regulation of T Cell Activation (GO:0050863),2/6,0.68556649
+"Regulation of Synaptic Transmission, Glutamatergic (GO:0051966)",1/2,0.68556649
+Positive Regulation of Biosynthetic Process (GO:0009891),2/5,0.68556649
+Positive Regulation of Biomineral Tissue Development (GO:0070169),1/2,0.68556649
+Positive Regulation of B Cell Activation (GO:0050871),1/2,0.68556649
+Positive Regulation of Autophagy (GO:0010508),3/8,0.68556649
+Midbody Abscission (GO:0061952),3/9,0.68556649
+MAPK Cascade (GO:0000165),2/5,0.68556649
+Microtubule Depolymerization (GO:0007019),1/2,0.68556649
+Metaphase Chromosome Alignment (GO:0051310),5/16,0.68556649
+Regulation of Spindle Organization (GO:0090224),1/2,0.68556649
+Regulation of Signal Transduction (GO:0009966),2/6,0.68556649
+Regulation of Retinoic Acid Receptor Signaling Pathway (GO:0048385),1/2,0.68556649
+Regulation of Response to Stress (GO:0080134),1/2,0.68556649
+Regulation of Receptor-Mediated Endocytosis (GO:0048259),1/2,0.68556649
+Regulation of Reactive Oxygen Species Biosynthetic Process (GO:1903426),1/2,0.68556649
+Regulation of RNA Polymerase II Regulatory Region Sequence-Specific DNA Binding (GO:1903025),1/2,0.68556649
+Male Gonad Development (GO:0008584),1/2,0.68556649
+Regulation of Protein Localization to Plasma Membrane (GO:1903076),3/8,0.68556649
+Regulation of Chromosome Organization (GO:0033044),2/5,0.68556649
+Positive Regulation of Cell Projection Organization (GO:0031346),1/2,0.68556649
+Regulation of ERK1 and ERK2 Cascade (GO:0070372),3/8,0.68556649
+Regulation of Double-Strand Break Repair via Nonhomologous End Joining (GO:2001032),2/5,0.68556649
+Regulation of Double-Strand Break Repair via Homologous Recombination (GO:0010569),4/13,0.68556649
+Regulation of Defense Response to Virus (GO:0050688),1/2,0.68556649
+Regulation of Sprouting Angiogenesis (GO:1903670),1/2,0.68556649
+Learning (GO:0007612),1/2,0.68556649
+Kinetochore Assembly (GO:0051382),1/2,0.68556649
+Regulation of Translation in Response to Stress (GO:0043555),1/2,0.68556649
+Regulation of Trans-Synaptic Signaling (GO:0099177),1/2,0.68556649
+Regulation of Cold-Induced Thermogenesis (GO:0120161),3/10,0.68556649
+Polyol Metabolic Process (GO:0019751),1/2,0.68556649
+Positive Regulation of Double-Strand Break Repair via Nonhomologous End Joining (GO:2001034),1/2,0.68556649
+Positive Regulation of Developmental Process (GO:0051094),4/12,0.68556649
+Maintenance of Protein Localization in Organelle (GO:0072595),1/2,0.68556649
+Positive Regulation of Cell Migration (GO:0030335),5/18,0.68556649
+Positive Regulation of Cell Growth (GO:0030307),3/8,0.68556649
+Positive Regulation of Cell Division (GO:0051781),2/6,0.68556649
+Positive Regulation of Cell Differentiation (GO:0045597),4/13,0.68556649
+Positive Regulation of Calcium Ion Transport (GO:0051928),1/2,0.68556649
+Regulation of Execution Phase of Apoptosis (GO:1900117),1/2,0.68556649
+Regulation of Epithelial Cell Migration (GO:0010632),2/6,0.68556649
+Regulation of Endothelial Cell Proliferation (GO:0001936),2/5,0.68556649
+"Negative Regulation of CD4-positive, Alpha-Beta T Cell Activation (GO:2000515)",1/2,0.68556649
+Monoatomic Cation Transmembrane Transport (GO:0098655),5/15,0.68556649
+Monoatomic Anion Transmembrane Transport (GO:0098656),1/2,0.68556649
+Mitotic Spindle Checkpoint Signaling (GO:0071174),1/2,0.68556649
+Mitotic Spindle Assembly Checkpoint Signaling (GO:0007094),1/2,0.68556649
+Mitotic Metaphase Chromosome Alignment (GO:0007080),5/17,0.68556649
+Regulation of RIG-I Signaling Pathway (GO:0039535),1/2,0.68556649
+Regulation of Protein Secretion (GO:0050708),2/6,0.68556649
+Organelle Fusion (GO:0048284),1/2,0.68556649
+Organelle Assembly (GO:0070925),7/24,0.68556649
+Oligodendrocyte Differentiation (GO:0048709),2/5,0.68556649
+Nucleus Organization (GO:0006997),4/12,0.68556649
+Regulation of Gene Expression (GO:0010468),18/69,0.68556649
+Negative Regulation of Blood Vessel Endothelial Cell Migration (GO:0043537),1/2,0.68556649
+Negative Regulation of BMP Signaling Pathway (GO:0030514),1/2,0.68556649
+Negative Regulation of Apoptotic Process (GO:0043066),8/30,0.68556649
+Negative Regulation of Alpha-Beta T Cell Proliferation (GO:0046642),1/2,0.68556649
+Negative Regulation of Alcohol Biosynthetic Process (GO:1902931),1/2,0.68556649
+Negative Regulation of Actin Filament Polymerization (GO:0030837),1/2,0.68556649
+Negative Regulation of ATP Metabolic Process (GO:1903579),1/2,0.68556649
+Negative Regulation by Host of Viral Transcription (GO:0043922),1/2,0.68556649
+Regulation of Programmed Cell Death (GO:0043067),5/15,0.68556649
+Regulation of Platelet Aggregation (GO:0090330),1/2,0.68556649
+Natural Killer Cell Mediated Immunity (GO:0002228),1/2,0.68556649
+"Positive Regulation of CD4-positive, Alpha-Beta T Cell Differentiation (GO:0043372)",1/2,0.68556649
+Platelet Dense Granule Organization (GO:0060155),2/5,0.68556649
+Pigment Biosynthetic Process (GO:0046148),2/5,0.68556649
+Phosphatidylserine Metabolic Process (GO:0006658),1/2,0.68556649
+Mitotic Cytokinetic Process (GO:1902410),3/10,0.68556649
+Mitotic Cytokinesis (GO:0000281),4/14,0.68556649
+Mitochondrion-Endoplasmic Reticulum Membrane Tethering (GO:1990456),1/2,0.68556649
+Mitochondrial Gene Expression (GO:0140053),3/8,0.68556649
+"Mitochondrial Electron Transport, Cytochrome C to Oxygen (GO:0006123)",1/2,0.68556649
+Mitochondrial DNA Replication (GO:0006264),1/2,0.68556649
+Mismatch Repair (GO:0006298),1/2,0.68556649
+Actin Filament Capping (GO:0051693),1/2,0.68556649
+"Positive Regulation of CD4-positive, Alpha-Beta T Cell Activation (GO:2000516)",1/2,0.68556649
+Positive Regulation of Bone Mineralization (GO:0030501),1/2,0.68556649
+NADH Metabolic Process (GO:0006734),1/2,0.68556649
+Myelination (GO:0042552),2/5,0.68556649
+Muscle Contraction (GO:0006936),1/2,0.68556649
+Monosaccharide Transmembrane Transport (GO:0015749),1/2,0.68556649
+Phosphatidylinositol Biosynthetic Process (GO:0006661),2/5,0.68556649
+Regulation of Insulin Secretion (GO:0050796),2/5,0.68556649
+Regulation of Hormone Secretion (GO:0046883),1/2,0.68556649
+Regulation of Glycolytic Process (GO:0006110),2/6,0.68556649
+Phosphorylation (GO:0016310),5/19,0.75049976
+Aerobic Electron Transport Chain (GO:0019646),1/3,0.75352422
+Adult Locomotory Behavior (GO:0008344),1/3,0.75352422
+Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway (GO:0007188),1/3,0.75352422
+Antibacterial Humoral Response (GO:0019731),1/3,0.75352422
+Autophagosome Assembly (GO:0000045),1/3,0.75352422
+Actin Polymerization or Depolymerization (GO:0008154),1/3,0.75352422
+Autophagosome Organization (GO:1905037),1/3,0.75352422
+Protein Deacylation (GO:0035601),1/3,0.75352422
+Protein Deacetylation (GO:0006476),1/3,0.75352422
+Protein Catabolic Process (GO:0030163),2/7,0.75352422
+Protein Autoubiquitination (GO:0051865),2/7,0.75352422
+Protection From Non-Homologous End Joining at Telomere (GO:0031848),1/3,0.75352422
+Protein Sumoylation (GO:0016925),1/3,0.75352422
+Protein Targeting to Lysosome (GO:0006622),1/3,0.75352422
+protein-DNA Complex Disassembly (GO:0032986),1/3,0.75352422
+Body Fluid Secretion (GO:0007589),1/3,0.75352422
+COPII Vesicle Coating (GO:0048208),2/7,0.75352422
+Axon Guidance (GO:0007411),1/3,0.75352422
+Axon Development (GO:0061564),1/3,0.75352422
+"Vesicle Targeting, Rough ER to cis-Golgi (GO:0048207)",2/7,0.75352422
+in Utero Embryonic Development (GO:0001701),1/3,0.75352422
+Cellular Respiration (GO:0045333),1/3,0.75352422
+Cell Junction Organization (GO:0034330),1/3,0.75352422
+Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667),1/3,0.75352422
+Presynaptic Endocytosis (GO:0140238),1/3,0.75352422
+Protein Phosphorylation (GO:0006468),6/24,0.75352422
+Calcium Ion Transmembrane Import Into Cytosol (GO:0097553),1/3,0.75352422
+COPII-coated Vesicle Cargo Loading (GO:0090110),1/3,0.75352422
+Cellular Response to Oxygen-Containing Compound (GO:1901701),4/16,0.75352422
+Cellular Response to Oxidative Stress (GO:0034599),2/7,0.75352422
+Positive Regulation of mRNA Processing (GO:0050685),1/3,0.75352422
+Purine Ribonucleotide Biosynthetic Process (GO:0009152),2/7,0.75352422
+Ras Protein Signal Transduction (GO:0007265),1/3,0.75352422
+Positive Regulation of T Cell Migration (GO:2000406),1/3,0.75352422
+Positive Regulation of Response to Stimulus (GO:0048584),2/7,0.75352422
+Synapse Organization (GO:0050808),1/3,0.75352422
+Cellular Response to Ketone (GO:1901655),1/3,0.75352422
+Cellular Response to Glucose Starvation (GO:0042149),1/3,0.75352422
+Translesion Synthesis (GO:0019985),1/3,0.75352422
+Cellular Response to Fibroblast Growth Factor Stimulus (GO:0044344),1/3,0.75352422
+Positive Regulation of Viral Genome Replication (GO:0045070),1/3,0.75352422
+Positive Regulation of Telomere Maintenance in Response to DNA Damage (GO:1904507),1/3,0.75352422
+Cytoskeleton-Dependent Cytokinesis (GO:0061640),4/15,0.75352422
+DNA Geometric Change (GO:0032392),1/3,0.75352422
+Cellular Response to Tumor Necrosis Factor (GO:0071356),1/3,0.75352422
+DNA Repair (GO:0006281),6/25,0.75352422
+Transcription by RNA Polymerase II (GO:0006366),9/37,0.75352422
+Cellular Response to Type II Interferon (GO:0071346),1/3,0.75352422
+D-glucose Transmembrane Transport (GO:1904659),1/3,0.75352422
+DNA Damage Response (GO:0006974),8/33,0.75352422
+Regulation of Cardiac Muscle Contraction (GO:0055117),1/3,0.75352422
+Positive Regulation of Protein Phosphorylation (GO:0001934),3/11,0.75352422
+Regulation of Cation Channel Activity (GO:2001257),1/3,0.75352422
+Regulation of Autophagy (GO:0010506),7/28,0.75352422
+Positive Regulation of Protein Sumoylation (GO:0033235),1/3,0.75352422
+Regulation of Bone Mineralization (GO:0030500),1/3,0.75352422
+SNARE Complex Assembly (GO:0035493),1/3,0.75352422
+ESCRT Complex Disassembly (GO:1904896),1/3,0.75352422
+Embryonic Organ Development (GO:0048568),1/3,0.75352422
+ESCRT III Complex Disassembly (GO:1904903),1/3,0.75352422
+Endonuc Clvg in ITS1 to Sep SSU-rRNA Fm 5.8S rRNA and LSU-rRNA Fm Tricist rRNA Trnscpt (GO:0000447),1/3,0.75352422
+DNA Strand Elongation (GO:0022616),1/3,0.75352422
+Sphingolipid Biosynthetic Process (GO:0030148),1/3,0.75352422
+Sphingolipid Metabolic Process (GO:0006665),1/3,0.75352422
+Positive Regulation of ERK1 and ERK2 Cascade (GO:0070374),2/7,0.75352422
+Regulation of Reactive Oxygen Species Metabolic Process (GO:2000377),2/7,0.75352422
+Membrane Lipid Biosynthetic Process (GO:0046467),1/3,0.75352422
+Lipoprotein Transport (GO:0042953),1/3,0.75352422
+Lipoprotein Localization (GO:0044872),1/3,0.75352422
+Positive Regulation of Interleukin-8 Production (GO:0032757),1/3,0.75352422
+Regulation of Cell-Cell Adhesion (GO:0022407),1/3,0.75352422
+Insulin Metabolic Process (GO:1901142),1/3,0.75352422
+Regulation of Cell Cycle Checkpoint (GO:1901976),1/3,0.75352422
+Positive Regulation of MAP Kinase Activity (GO:0043406),1/3,0.75352422
+Regulation of Vascular Endothelial Cell Proliferation (GO:1905562),1/3,0.75352422
+Regulation of Vascular Associated Smooth Muscle Cell Proliferation (GO:1904705),1/3,0.75352422
+Regulation of Cellular Response to Heat (GO:1900034),1/3,0.75352422
+Regulation of Stress-Activated MAPK Cascade (GO:0032872),1/3,0.75352422
+Regulation of mRNA Stability (GO:0043488),1/3,0.75352422
+Retrograde Axonal Transport (GO:0008090),1/3,0.75352422
+Gliogenesis (GO:0042063),1/3,0.75352422
+GTP Metabolic Process (GO:0046039),1/3,0.75352422
+Fibroblast Growth Factor Receptor Signaling Pathway (GO:0008543),1/3,0.75352422
+G2/M Transition of Mitotic Cell Cycle (GO:0000086),1/3,0.75352422
+Inorganic Anion Transmembrane Transport (GO:0098661),1/3,0.75352422
+Growth Hormone Receptor Signaling Pathway (GO:0060396),1/3,0.75352422
+Hexose Transmembrane Transport (GO:0008645),1/3,0.75352422
+Homologous Recombination (GO:0035825),1/3,0.75352422
+Glycoprotein Metabolic Process (GO:0009100),1/3,0.75352422
+Regulation of Vascular Endothelial Growth Factor Production (GO:0010574),1/3,0.75352422
+Regulation of Telomere Maintenance in Response to DNA Damage (GO:1904505),1/3,0.75352422
+Intracellular Signaling Cassette (GO:0141124),3/11,0.75352422
+Positive Regulation of Mitotic Cell Cycle (GO:0045931),1/3,0.75352422
+Positive Regulation of Monooxygenase Activity (GO:0032770),1/3,0.75352422
+Positive Regulation of Myeloid Leukocyte Differentiation (GO:0002763),1/3,0.75352422
+Positive Regulation of Organelle Organization (GO:0010638),1/3,0.75352422
+Positive Regulation of G2/M Transition of Mitotic Cell Cycle (GO:0010971),1/3,0.75352422
+Lactation (GO:0007595),1/3,0.75352422
+Regulation of Striated Muscle Contraction (GO:0006942),1/3,0.75352422
+Regulation of T Cell Mediated Immune Response to Tumor Cell (GO:0002840),1/3,0.75352422
+Positive Regulation of Catabolic Process (GO:0009896),5/20,0.75352422
+Positive Regulation of Cell Cycle G2/M Phase Transition (GO:1902751),1/3,0.75352422
+Regulation of G Protein-Coupled Receptor Signaling Pathway (GO:0008277),1/3,0.75352422
+Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263),1/3,0.75352422
+Regulation of DNA Strand Elongation (GO:0060382),1/3,0.75352422
+Regulation of Protein Binding (GO:0043393),1/3,0.75352422
+Negative Regulation of Angiogenesis (GO:0016525),1/3,0.75352422
+Negative Regulation of Blood Vessel Morphogenesis (GO:2000181),1/3,0.75352422
+Negative Regulation of Cell-Cell Adhesion (GO:0022408),1/3,0.75352422
+Negative Regulation of Cellular Response to Growth Factor Stimulus (GO:0090288),1/3,0.75352422
+Positive Regulation of Cell Junction Assembly (GO:1901890),1/3,0.75352422
+Regulation of DNA Recombination (GO:0000018),1/3,0.75352422
+NLS-bearing Protein Import Into Nucleus (GO:0006607),1/3,0.75352422
+Mitotic G2/M Transition Checkpoint (GO:0044818),1/3,0.75352422
+Positive Regulation of Chemokine Production (GO:0032722),1/3,0.75352422
+Regulation of Potassium Ion Transmembrane Transport (GO:1901379),1/3,0.75352422
+Positive Regulation of Cytokine Production (GO:0001819),4/15,0.75352422
+Positive Regulation of DNA Metabolic Process (GO:0051054),4/15,0.75352422
+Regulation of Chromosome Segregation (GO:0051983),1/3,0.75352422
+Regulation of Potassium Ion Transport (GO:0043266),1/3,0.75352422
+Regulation of Clathrin-Dependent Endocytosis (GO:2000369),1/3,0.75352422
+Mitochondrial ATP Synthesis Coupled Electron Transport (GO:0042775),1/3,0.75352422
+Mitochondrial DNA Metabolic Process (GO:0032042),1/3,0.75352422
+Mitochondrial Translation (GO:0032543),2/7,0.75352422
+Mitotic Cell Cycle Phase Transition (GO:0044772),4/15,0.75352422
+Macromolecule Methylation (GO:0043414),1/3,0.75352422
+Mammary Gland Development (GO:0030879),1/3,0.75352422
+Membrane Fission (GO:0090148),3/11,0.75352422
+Negative Regulation of Intracellular Steroid Hormone Receptor Signaling Pathway (GO:0033144),1/3,0.75352422
+Negative Regulation of Signal Transduction (GO:0009968),3/11,0.75352422
+Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719),1/3,0.75352422
+Negative Regulation of Double-Strand Break Repair via Nonhomologous End Joining (GO:2001033),1/3,0.75352422
+"Negative Regulation of DNA-templated Transcription, Elongation (GO:0032785)",1/3,0.75352422
+Negative Regulation of Cytoskeleton Organization (GO:0051494),1/3,0.75352422
+Negative Regulation of Cytoplasmic Pattern Recognition Receptor Signaling Pathway (GO:0039532),1/3,0.75352422
+Positive Regulation of Calcium Ion Transmembrane Transporter Activity (GO:1901021),1/3,0.75352422
+Positive Regulation of Calcium Ion Transmembrane Transport (GO:1904427),1/3,0.75352422
+Positive Regulation of Binding (GO:0051099),1/3,0.75352422
+Positive Regulation of Apoptotic Process (GO:0043065),5/20,0.75352422
+Positive Regulation of Alpha-Beta T Cell Differentiation (GO:0046638),1/3,0.75352422
+Regulation of Monoatomic Ion Transmembrane Transporter Activity (GO:0032412),1/3,0.75352422
+Regulation of Monoatomic Cation Transmembrane Transport (GO:1904062),1/3,0.75352422
+Negative Regulation of Macromolecule Biosynthetic Process (GO:0010558),3/11,0.75352422
+Negative Regulation of Macroautophagy (GO:0016242),2/7,0.75352422
+Regulation of Interleukin-8 Production (GO:0032677),1/3,0.75352422
+Negative Regulation of Ubiquitin Protein Ligase Activity (GO:1904667),1/3,0.75352422
+Negative Regulation of Response to Biotic Stimulus (GO:0002832),1/3,0.75352422
+Nuclear Receptor-Mediated Steroid Hormone Signaling Pathway (GO:0030518),1/3,0.75352422
+Nuclear Receptor-Mediated Signaling Pathway (GO:0141193),1/3,0.75352422
+Negative Regulation of Wnt Signaling Pathway (GO:0030178),1/3,0.75352422
+Negative Regulation of Ubiquitin-Protein Transferase Activity (GO:0051444),1/3,0.75352422
+Negative Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000059),2/7,0.75352422
+Regulation of Kinase Activity (GO:0043549),1/3,0.75352422
+Regulation of G0 to G1 Transition (GO:0070316),1/3,0.75352422
+Regulation of Microtubule Depolymerization (GO:0031114),1/3,0.75352422
+Regulation of Erythrocyte Differentiation (GO:0045646),1/3,0.75352422
+Regulation of Fatty Acid Biosynthetic Process (GO:0042304),1/3,0.75352422
+Regulation of Exocytosis (GO:0017157),1/3,0.75352422
+Regulation of Necroptotic Process (GO:0060544),1/3,0.75352422
+Inflammatory Response (GO:0006954),3/12,0.75764298
+Regulation of Cellular Component Organization (GO:0051128),3/12,0.75764298
+Positive Regulation of Protein Catabolic Process (GO:0045732),3/12,0.75764298
+Regulation of Cytokinesis (GO:0032465),3/12,0.75764298
+Positive Regulation of DNA-binding Transcription Factor Activity (GO:0051091),3/12,0.75764298
+Protein Modification Process (GO:0036211),11/47,0.75764298
+Positive Regulation of Signal Transduction (GO:0009967),3/12,0.75764298
+Positive Regulation of Telomere Maintenance (GO:0032206),3/12,0.75764298
+Positive Regulation of Translation (GO:0045727),3/12,0.75764298
+Regulation of G1/S Transition of Mitotic Cell Cycle (GO:2000045),3/12,0.75764298
+Regulation of Cell Population Proliferation (GO:0042127),12/52,0.7827905
+Regulation of Telomere Maintenance (GO:0032204),2/8,0.7854485
+Signal Transduction in Response to DNA Damage (GO:0042770),2/8,0.7854485
+Regulation of Stem Cell Population Maintenance (GO:2000036),2/8,0.7854485
+Lipid Metabolic Process (GO:0006629),2/8,0.7854485
+Cellular Response to Unfolded Protein (GO:0034620),2/8,0.7854485
+Telomere Organization (GO:0032200),2/8,0.7854485
+Proteasomal Protein Catabolic Process (GO:0010498),6/26,0.7854485
+Cellular Response to Chemical Stress (GO:0062197),2/8,0.7854485
+"mRNA Cis Splicing, via Spliceosome (GO:0045292)",2/8,0.7854485
+Protein Autophosphorylation (GO:0046777),2/8,0.7854485
+Response to Calcium Ion (GO:0051592),2/8,0.7854485
+Replication Fork Processing (GO:0031297),2/8,0.7854485
+Glycerophospholipid Biosynthetic Process (GO:0046474),2/8,0.7854485
+Positive Regulation of Protein Kinase Activity (GO:0045860),2/8,0.7854485
+ERAD Pathway (GO:0036503),2/8,0.7854485
+Spliceosomal snRNP Assembly (GO:0000387),2/8,0.7854485
+Post-Translational Protein Modification (GO:0043687),2/8,0.7854485
+Post-Transcriptional Regulation of Gene Expression (GO:0010608),2/8,0.7854485
+Central Nervous System Development (GO:0007417),4/17,0.7854485
+DNA Replication Initiation (GO:0006270),2/8,0.7854485
+Metal Ion Transport (GO:0030001),2/8,0.7854485
+Neuron Differentiation (GO:0030182),2/8,0.7854485
+Protein Localization to Plasma Membrane (GO:0072659),2/8,0.7854485
+Protein Localization to Cell Periphery (GO:1990778),2/8,0.7854485
+Activation of GTPase Activity (GO:0090630),1/4,0.78872415
++ Reg of Phosphatidylinositol 3-Kinase/Prot Kinase B Signal Transduction (GO:0051897),2/9,0.78872415
+Action Potential (GO:0001508),1/4,0.78872415
+Protein Localization to Chromosome (GO:0034502),2/9,0.78872415
+Amide Biosynthetic Process (GO:0043604),1/4,0.78872415
+ATP Metabolic Process (GO:0046034),1/4,0.78872415
+sno(s)RNA 3'-End Processing (GO:0031126),1/4,0.78872415
+Anterograde Trans-Synaptic Signaling (GO:0098916),1/4,0.78872415
+tRNA Aminoacylation for Protein Translation (GO:0006418),1/4,0.78872415
+Regulation of JNK Cascade (GO:0046328),1/4,0.78872415
+Regulation of Lamellipodium Assembly (GO:0010591),1/4,0.78872415
+P-body Assembly (GO:0033962),1/4,0.78872415
+Regulation of Inflammatory Response (GO:0050727),2/9,0.78872415
+Bicellular Tight Junction Assembly (GO:0070830),1/4,0.78872415
+B Cell Differentiation (GO:0030183),1/4,0.78872415
+tRNA Processing (GO:0008033),1/4,0.78872415
+Regulation of Insulin Receptor Signaling Pathway (GO:0046626),1/4,0.78872415
+Negative Regulation of Intrinsic Apoptotic Signaling Pathway (GO:2001243),1/4,0.78872415
+intra-Golgi Vesicle-Mediated Transport (GO:0006891),3/13,0.78872415
+mRNA Splice Site Recognition (GO:0006376),1/4,0.78872415
+rRNA Catabolic Process (GO:0016075),1/4,0.78872415
+Phosphatidylinositol 3-Kinase/Protein Kinase B Signal Transduction (GO:0043491),1/4,0.78872415
+Negative Regulation of PERK-mediated Unfolded Protein Response (GO:1903898),1/4,0.78872415
+Regulation of Microtubule Cytoskeleton Organization (GO:0070507),1/4,0.78872415
+Regulation of Macromolecule Biosynthetic Process (GO:0010556),2/9,0.78872415
+Regulation of Metabolic Process (GO:0019222),1/4,0.78872415
+Negative Regulation of Protein Polymerization (GO:0032272),1/4,0.78872415
+Negative Regulation of Protein Secretion (GO:0050709),1/4,0.78872415
+Negative Regulation of Protein Phosphorylation (GO:0001933),2/9,0.78872415
+Negative Regulation of Protein Kinase Activity (GO:0006469),1/4,0.78872415
+Negative Regulation of Protein Catabolic Process (GO:0042177),1/4,0.78872415
+Nuclear mRNA Surveillance (GO:0071028),1/4,0.78872415
+Regulation of Mitotic Spindle Organization (GO:0060236),2/9,0.78872415
+Negative Regulation of Lipid Biosynthetic Process (GO:0051055),1/4,0.78872415
+Negative Regulation of Innate Immune Response (GO:0045824),1/4,0.78872415
+Regulation of RNA Biosynthetic Process (GO:2001141),4/18,0.78872415
+Positive Regulation of Cholesterol Metabolic Process (GO:0090205),1/4,0.78872415
+Positive Regulation of Cholesterol Biosynthetic Process (GO:0045542),1/4,0.78872415
+Myoblast Differentiation (GO:0045445),1/4,0.78872415
+Multivesicular Body Organization (GO:0036257),2/9,0.78872415
+Positive Regulation of Cytoskeleton Organization (GO:0051495),1/4,0.78872415
+Positive Regulation of Double-Strand Break Repair (GO:2000781),3/13,0.78872415
+Regulation of Release of Sequestered Calcium Ion Into Cytosol (GO:0051279),1/4,0.78872415
+Mitotic Cell Cycle Checkpoint Signaling (GO:0007093),1/4,0.78872415
+Mitotic DNA Replication (GO:1902969),1/4,0.78872415
+Cellular Response to Metal Ion (GO:0071248),1/4,0.78872415
+Purine Ribonucleoside Triphosphate Biosynthetic Process (GO:0009206),1/4,0.78872415
+Positive Regulation of DNA Recombination (GO:0045911),2/9,0.78872415
+Positive Regulation of mRNA Catabolic Process (GO:0061014),1/4,0.78872415
+Cell Cycle G2/M Phase Transition (GO:0044839),1/4,0.78872415
+Cell Junction Assembly (GO:0034329),1/4,0.78872415
+Transcription-Coupled Nucleotide-Excision Repair (GO:0006283),1/4,0.78872415
+Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032434),2/9,0.78872415
+Regulation of Protein Kinase Activity (GO:0045859),2/9,0.78872415
+Regulation of Neuron Projection Development (GO:0010975),1/4,0.78872415
+RNA Catabolic Process (GO:0006401),3/13,0.78872415
+Negative Regulation of Cytokine-Mediated Signaling Pathway (GO:0001960),1/4,0.78872415
+Negative Regulation of Defense Response (GO:0031348),1/4,0.78872415
+Regulation of PERK-mediated Unfolded Protein Response (GO:1903897),1/4,0.78872415
+Regulation of Peptidyl-Serine Phosphorylation (GO:0033135),1/4,0.78872415
+Regulation of Endocytosis (GO:0030100),1/4,0.78872415
+Positive Regulation of Alcohol Biosynthetic Process (GO:1902932),1/4,0.78872415
+Porphyrin-Containing Compound Biosynthetic Process (GO:0006779),1/4,0.78872415
+Phosphatidylinositol Metabolic Process (GO:0046488),1/4,0.78872415
+Regulation of Protein Localization to Nucleus (GO:1900180),1/4,0.78872415
+Mitotic DNA Damage Checkpoint Signaling (GO:0044773),1/4,0.78872415
+Cellular Response to Radiation (GO:0071478),1/4,0.78872415
+Regulation of Protein Sumoylation (GO:0033233),1/4,0.78872415
+Multivesicular Body Assembly (GO:0036258),2/9,0.78872415
+Modulation of Chemical Synaptic Transmission (GO:0050804),1/4,0.78872415
+Positive Regulation of MAPK Cascade (GO:0043410),3/13,0.78872415
+DNA Metabolic Process (GO:0006259),8/36,0.78872415
+Regulation of Translational Initiation (GO:0006446),2/9,0.78872415
+Heme Biosynthetic Process (GO:0006783),1/4,0.78872415
+Positive Regulation of Release of Sequestered Calcium Ion Into Cytosol (GO:0051281),1/4,0.78872415
+Positive Regulation of Secretion by Cell (GO:1903532),1/4,0.78872415
+Defense Response to Gram-negative Bacterium (GO:0050829),1/4,0.78872415
+Positive Regulation of Reactive Oxygen Species Metabolic Process (GO:2000379),1/4,0.78872415
+Endomembrane System Organization (GO:0010256),5/23,0.78872415
+Regulation of BMP Signaling Pathway (GO:0030510),1/4,0.78872415
+Double-Strand Break Repair via Homologous Recombination (GO:0000724),4/18,0.78872415
+Double-Strand Break Repair via Nonhomologous End Joining (GO:0006303),1/4,0.78872415
+DNA Strand Elongation Involved in DNA Replication (GO:0006271),1/4,0.78872415
+Protein Deubiquitination (GO:0016579),1/4,0.78872415
+Positive Regulation of Sterol Biosynthetic Process (GO:0106120),1/4,0.78872415
+Regulation of Viral Genome Replication (GO:0045069),1/4,0.78872415
+Establishment of Protein Localization to Membrane (GO:0090150),1/4,0.78872415
+Epithelial Cell Differentiation (GO:0030855),1/4,0.78872415
+Response to Light Stimulus (GO:0009416),1/4,0.78872415
+Response to Tumor Necrosis Factor (GO:0034612),1/4,0.78872415
+"Retrograde Protein Transport, ER to Cytosol (GO:0030970)",1/4,0.78872415
+"Retrograde Transport, Endosome to Golgi (GO:0042147)",2/9,0.78872415
+Endosome Organization (GO:0007032),1/4,0.78872415
+Endoplasmic Reticulum to Cytosol Transport (GO:1903513),1/4,0.78872415
+Positive Regulation of Protein Localization to Plasma Membrane (GO:1903078),1/4,0.78872415
+DNA-templated DNA Replication (GO:0006261),3/13,0.78872415
+Positive Regulation of T Cell Differentiation (GO:0045582),1/4,0.78872415
+Regulation of Cholesterol Biosynthetic Process (GO:0045540),1/4,0.78872415
+Cytoplasmic Translational Initiation (GO:0002183),3/13,0.78872415
+Synaptic Vesicle Endocytosis (GO:0048488),1/4,0.78872415
+Positive Regulation of Macroautophagy (GO:0016239),1/4,0.78872415
+Positive Regulation of Metabolic Process (GO:0009893),3/13,0.78872415
+Telomere Capping (GO:0016233),1/4,0.78872415
+Tight Junction Assembly (GO:0120192),1/4,0.78872415
+Positive Regulation of Epithelial Cell Proliferation (GO:0050679),1/4,0.78872415
+Positive Regulation of Establishment of Protein Localization (GO:1904951),1/4,0.78872415
+Histone mRNA Metabolic Process (GO:0008334),1/4,0.78872415
+Heme Metabolic Process (GO:0042168),1/4,0.78872415
+Positive Regulation of Peptidyl-Serine Phosphorylation (GO:0033138),1/4,0.78872415
+Positive Regulation of Phosphorylation (GO:0042327),1/4,0.78872415
+Insulin Receptor Signaling Pathway (GO:0008286),1/4,0.78872415
+Regulation of Ubiquitin Protein Ligase Activity (GO:1904666),1/4,0.78872415
+Regulated Exocytosis (GO:0045055),1/4,0.78872415
+Positive Regulation of Type II Interferon Production (GO:0032729),1/4,0.78872415
+Positive Regulation of Kinase Activity (GO:0033674),1/4,0.78872415
+Protein-Containing Complex Disassembly (GO:0032984),2/9,0.78872415
+Long-Term Synaptic Potentiation (GO:0060291),1/4,0.78872415
+Regulation of Telomere Maintenance via Telomerase (GO:0032210),2/9,0.78872415
+Regulation of Receptor Signaling Pathway via JAK-STAT (GO:0046425),1/4,0.78872415
+Lymphocyte Differentiation (GO:0030098),1/4,0.78872415
+Lysosomal Transport (GO:0007041),3/13,0.78872415
+Regulation of RNA Splicing (GO:0043484),4/18,0.78872415
+Positive Regulation of Interleukin-12 Production (GO:0032735),1/4,0.78872415
+Cellular Response to Topologically Incorrect Protein (GO:0035967),1/4,0.78872415
+Regulation of MAPK Cascade (GO:0043408),3/14,0.8008162
+Regulation of DNA Metabolic Process (GO:0051052),3/14,0.8008162
+Regulation of Cellular Response to Stress (GO:0080135),4/19,0.81385522
+Regulation of DNA Repair (GO:0006282),4/19,0.81385522
+Proteasome-Mediated Ubiquitin-Dependent Protein Catabolic Process (GO:0043161),5/24,0.82718674
+Negative Regulation of Gene Expression (GO:0010629),6/29,0.83920352
+Negative Regulation of Programmed Cell Death (GO:0043069),6/29,0.83920352
+Regulation of Cell Cycle Process (GO:0010564),3/15,0.84233101
+"Retrograde Transport, Vesicle Recycling Within Golgi (GO:0000301)",1/5,0.84233101
+Regulation of Cellular Localization (GO:0060341),1/5,0.84233101
+Regulation of Telomere Maintenance via Telomere Lengthening (GO:1904356),1/5,0.84233101
+Transcription Elongation by RNA Polymerase II (GO:0006368),1/5,0.84233101
+Protein Exit From Endoplasmic Reticulum (GO:0032527),1/5,0.84233101
+Protein Ubiquitination (GO:0016567),5/25,0.84233101
+Response to UV (GO:0009411),2/10,0.84233101
+Extracellular Matrix Organization (GO:0030198),2/10,0.84233101
+Epithelium Development (GO:0060429),1/5,0.84233101
+Positive Regulation of Synaptic Transmission (GO:0050806),1/5,0.84233101
+Regulation of mRNA Processing (GO:0050684),1/5,0.84233101
+Negative Regulation of TOR Signaling (GO:0032007),1/5,0.84233101
+Cellular Response to Hormone Stimulus (GO:0032870),1/5,0.84233101
+Cell Surface Receptor Signaling Pathway via STAT (GO:0097696),1/5,0.84233101
+Primary miRNA Processing (GO:0031053),1/5,0.84233101
+Wound Healing (GO:0042060),2/10,0.84233101
+Negative Regulation of Endoplasmic Reticulum Unfolded Protein Response (GO:1900102),1/5,0.84233101
+Positive Regulation of Protein Modification Process (GO:0031401),1/5,0.84233101
+Endoplasmic Reticulum to Golgi Vesicle-Mediated Transport (GO:0006888),5/25,0.84233101
+Enzyme-Linked Receptor Protein Signaling Pathway (GO:0007167),1/5,0.84233101
+Regulation of Translation (GO:0006417),5/25,0.84233101
+Positive Regulation of Viral Process (GO:0048524),1/5,0.84233101
+Regulation of Cell-Substrate Adhesion (GO:0010810),1/5,0.84233101
+Regulation of Double-Strand Break Repair (GO:2000779),2/10,0.84233101
+Regulation of Protein Catabolic Process (GO:0042176),3/15,0.84233101
+Cell-Cell Adhesion via Plasma-Membrane Adhesion Molecules (GO:0098742),1/5,0.84233101
+Cellular Response to Insulin Stimulus (GO:0032869),2/10,0.84233101
+Positive Regulation of Chromosome Organization (GO:2001252),2/10,0.84233101
+mRNA Destabilization (GO:0061157),1/5,0.84233101
+Negative Regulation of G2/M Transition of Mitotic Cell Cycle (GO:0010972),1/5,0.84233101
+Peptidyl-Lysine Modification (GO:0018205),1/5,0.84233101
+Positive Regulation of Cell Motility (GO:2000147),2/10,0.84233101
+Regulation of Osteoblast Differentiation (GO:0045667),1/5,0.84233101
+Cell Surface Receptor Signaling Pathway via JAK-STAT (GO:0007259),1/5,0.84233101
+Negative Regulation of TORC1 Signaling (GO:1904262),1/5,0.84233101
+Negative Regulation of Response to External Stimulus (GO:0032102),1/5,0.84233101
+Phagocytosis (GO:0006909),1/5,0.84233101
+Negative Regulation of Telomere Maintenance (GO:0032205),1/5,0.84233101
+tRNA Transcription by RNA Polymerase III (GO:0042797),1/5,0.84233101
+Apical Junction Assembly (GO:0043297),1/5,0.84233101
+Regulation of Intracellular Transport (GO:0032386),1/5,0.84233101
+"Nuclear-Transcribed mRNA Catabolic Process, Deadenylation-Dependent Decay (GO:0000288)",1/5,0.84233101
+Neuron Projection Morphogenesis (GO:0048812),1/5,0.84233101
+Regulation of TOR Signaling (GO:0032006),2/10,0.84233101
+RNA Modification (GO:0009451),1/5,0.84233101
+Regulation of Centrosome Cycle (GO:0046605),1/5,0.84233101
+Positive Regulation of Leukocyte Cell-Cell Adhesion (GO:1903039),1/5,0.84233101
+Regulation of Protein Phosphorylation (GO:0001932),2/10,0.84233101
+Protein Stabilization (GO:0050821),7/35,0.85355777
+Response to Endoplasmic Reticulum Stress (GO:0034976),4/21,0.86887381
+Membraneless Organelle Assembly (GO:0140694),4/21,0.86887381
+Cytosolic Transport (GO:0016482),2/11,0.87370218
+Negative Regulation of Cell Migration (GO:0030336),2/11,0.87370218
+Protein-Containing Complex Organization (GO:0043933),2/11,0.87370218
+Recombinational Repair (GO:0000725),2/11,0.87370218
+Negative Regulation of Protein Metabolic Process (GO:0051248),2/11,0.87370218
+Nuclear RNA Surveillance (GO:0071027),1/6,0.87808857
+Autophagy of Mitochondrion (GO:0000422),1/6,0.87808857
+tRNA Modification (GO:0006400),1/6,0.87808857
+Regulation of Interleukin-6 Production (GO:0032675),1/6,0.87808857
+ERBB Signaling Pathway (GO:0038127),1/6,0.87808857
+"Regulation of Alternative mRNA Splicing, via Spliceosome (GO:0000381)",1/6,0.87808857
+Multivesicular Body-Lysosome Fusion (GO:0061763),1/6,0.87808857
+Vacuole Fusion (GO:0097576),1/6,0.87808857
+Mitotic Sister Chromatid Segregation (GO:0000070),5/27,0.87808857
+Regulation of Protein Localization to Cajal Body (GO:1904869),1/6,0.87808857
+Positive Regulation of Cytokinesis (GO:0032467),1/6,0.87808857
+Negative Regulation of Cell Cycle Process (GO:0010948),1/6,0.87808857
+Regulation of Multicellular Organismal Development (GO:2000026),1/6,0.87808857
+Plasma Membrane Bounded Cell Projection Assembly (GO:0120031),1/6,0.87808857
+RNA Methylation (GO:0001510),1/6,0.87808857
+tRNA Wobble Base Modification (GO:0002097),1/6,0.87808857
+B Cell Activation (GO:0042113),1/6,0.87808857
+Vesicle Fusion With Vacuole (GO:0051469),1/6,0.87808857
+Vesicle Organization (GO:0016050),1/6,0.87808857
+Cellular Response to Amino Acid Starvation (GO:0034198),1/6,0.87808857
+- Reg of Transmembrane Receptor Prot Serine/Threonine Kinase Sgnlng Pway (GO:0090101),1/6,0.87808857
+tRNA Wobble Uridine Modification (GO:0002098),1/6,0.87808857
+Organic Anion Transport (GO:0015711),1/6,0.87808857
+Positive Regulation of Protein Secretion (GO:0050714),1/6,0.87808857
+Positive Regulation of Protein Localization to Cajal Body (GO:1904871),1/6,0.87808857
+Regulation of Cell Size (GO:0008361),1/6,0.87808857
+DNA-templated Transcription Elongation (GO:0006354),1/6,0.87808857
+Generation of Neurons (GO:0048699),1/6,0.87808857
+Late Endosome to Vacuole Transport via Multivesicular Body Sorting Pathway (GO:0032511),1/6,0.87808857
+Regulation of Transforming Growth Factor Beta Receptor Signaling Pathway (GO:0017015),1/6,0.87808857
+Regulation of Protein Serine/Threonine Kinase Activity (GO:0071900),1/6,0.87808857
+Positive Regulation of Epithelial Cell Migration (GO:0010634),1/6,0.87808857
+Cilium Assembly (GO:0060271),1/6,0.87808857
+Positive Regulation of Interleukin-6 Production (GO:0032755),1/6,0.87808857
+Response to Amino Acid Starvation (GO:1990928),1/6,0.87808857
+Positive Regulation of Protein Localization to Cell Periphery (GO:1904377),1/6,0.87808857
+Positive Regulation of Protein Ubiquitination (GO:0031398),1/6,0.87808857
+Sensory Perception of Light Stimulus (GO:0050953),1/6,0.87808857
+Positive Regulation of Protein Modification by Small Protein Conjugation or Removal (GO:1903322),1/6,0.87808857
+Endosome to Lysosome Transport via Multivesicular Body Sorting Pathway (GO:0032510),1/6,0.87808857
+Endosome Transport via Multivesicular Body Sorting Pathway (GO:0032509),1/6,0.87808857
+Defense Response to Gram-positive Bacterium (GO:0050830),1/6,0.87808857
+Epidermal Cell Differentiation (GO:0009913),1/6,0.87808857
+External Encapsulating Structure Organization (GO:0045229),1/6,0.87808857
+Proteolysis (GO:0006508),2/12,0.88900773
+Negative Regulation of Multicellular Organismal Process (GO:0051241),2/12,0.88900773
+Response to Insulin (GO:0032868),2/12,0.88900773
+Regulation of Protein Metabolic Process (GO:0051246),2/12,0.88900773
+Positive Regulation of Intracellular Signal Transduction (GO:1902533),10/52,0.89088178
+Apoptotic Process (GO:0006915),2/13,0.89655784
+Antimicrobial Humoral Response (GO:0019730),1/7,0.89655784
+Endoplasmic Reticulum Unfolded Protein Response (GO:0030968),1/7,0.89655784
+Protein Localization to Membrane (GO:0072657),2/13,0.89655784
+Endonucleolytic Clvg of Tricistronic rRNA Trnscpt (GO:0000479),1/7,0.89655784
+Endocytic Recycling (GO:0032456),1/7,0.89655784
+Negative Regulation of Supramolecular Fiber Organization (GO:1902904),1/7,0.89655784
+Negative Regulation of Intracellular Signal Transduction (GO:1902532),2/13,0.89655784
+Nuclear Membrane Reassembly (GO:0031468),1/7,0.89655784
+miRNA Processing (GO:0035196),1/7,0.89655784
+mRNA Transcription by RNA Polymerase II (GO:0042789),1/7,0.89655784
+Plasma Membrane Repair (GO:0001778),1/7,0.89655784
+Regulation of Epithelial to Mesenchymal Transition (GO:0010717),1/7,0.89655784
+Regulation of Phosphatidylinositol 3-Kinase/Protein Kinase B Signal Transduction (GO:0051896),2/13,0.89655784
+Axonogenesis (GO:0007409),1/7,0.89655784
+Regulation of GTPase Activity (GO:0043087),1/7,0.89655784
+Brain Development (GO:0007420),1/7,0.89655784
+Response to Cytokine (GO:0034097),1/7,0.89655784
+mRNA Transcription (GO:0009299),1/7,0.89655784
+Regulation of Mitotic Spindle Assembly (GO:1901673),1/7,0.89655784
+Positive Regulation of Tumor Necrosis Factor Superfamily Cytokine Production (GO:1903557),1/7,0.89655784
+Positive Regulation of Tumor Necrosis Factor Production (GO:0032760),1/7,0.89655784
+Late Endosome to Lysosome Transport (GO:1902774),1/7,0.89655784
+Regulation of Cell Migration (GO:0030334),3/18,0.89655784
+Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800),1/7,0.89655784
+Positive Regulation of NF-kappaB Transcription Factor Activity (GO:0051092),1/7,0.89655784
+Intrinsic Apoptotic Signaling Pathway (GO:0097193),1/7,0.89655784
+Regulation of Tumor Necrosis Factor Production (GO:0032680),1/7,0.89655784
+Cellular Response to Starvation (GO:0009267),2/13,0.89655784
+Positive Regulation of Protein Localization to Nucleus (GO:1900182),2/13,0.89655784
+DNA-templated DNA Replication Maintenance of Fidelity (GO:0045005),1/7,0.89655784
+Extracellular Structure Organization (GO:0043062),1/7,0.89655784
+Chemical Synaptic Transmission (GO:0007268),1/7,0.89655784
+Cellular Response to UV (GO:0034644),1/7,0.89655784
+Positive Regulation of Canonical NF-kappaB Signal Transduction (GO:0043123),3/18,0.89655784
+Cilium Organization (GO:0044782),1/7,0.89655784
+Negative Regulation of Cell Population Proliferation (GO:0008285),3/18,0.89655784
+Regulation of Primary Metabolic Process (GO:0080090),2/13,0.89655784
+Regulation of Embryonic Development (GO:0045995),1/7,0.89655784
+Positive Regulation of GTPase Activity (GO:0043547),1/7,0.89655784
+Lysosomal Membrane Organization (GO:0097212),1/7,0.89655784
+Ubiquitin-Dependent Protein Catabolic Process (GO:0006511),6/34,0.89655784
+Cellular Response to Light Stimulus (GO:0071482),1/7,0.89655784
+Cellular Response to Peptide Hormone Stimulus (GO:0071375),1/7,0.89655784
+Positive Regulation of Inflammatory Response (GO:0050729),1/7,0.89655784
+Maturation of 5.8S rRNA Frm Tricistronic rRNA Trnscpt (GO:0000466),1/7,0.89655784
+Transcription Initiation at RNA Polymerase II Promoter (GO:0006367),3/19,0.90771339
+Positive Regulation of Protein Metabolic Process (GO:0051247),3/19,0.90771339
+Macroautophagy (GO:0016236),3/19,0.90771339
+Positive Regulation of Cell Cycle Process (GO:0090068),2/14,0.91607033
+Regulation of Organelle Organization (GO:0033043),1/8,0.91607033
+mRNA Catabolic Process (GO:0006402),1/8,0.91607033
+Establishment of Protein Localization to Endoplasmic Reticulum (GO:0072599),1/8,0.91607033
+Positive Regulation of Mitotic Cell Cycle Phase Transition (GO:1901992),1/8,0.91607033
+Establishment of Protein Localization to Organelle (GO:0072594),1/8,0.91607033
+Circulatory System Development (GO:0072359),1/8,0.91607033
+Regulation of Catabolic Process (GO:0009894),1/8,0.91607033
+Protein Transport (GO:0015031),7/41,0.91607033
+Ribosome Disassembly (GO:0032790),1/8,0.91607033
+Negative Regulation of Translation (GO:0017148),1/8,0.91607033
+Nuclear-Transcribed mRNA Catabolic Process (GO:0000956),2/14,0.91607033
+Positive Regulation of Proteolysis Involved in Protein Catabolic Process (GO:1903052),1/8,0.91607033
+Nuclear Membrane Organization (GO:0071763),1/8,0.91607033
+Plasma Membrane Organization (GO:0007009),1/8,0.91607033
+Protein Glycosylation (GO:0006486),2/14,0.91607033
+Positive Regulation of Double-Strand Break Repair via Homologous Recombination (GO:1905168),1/8,0.91607033
+Membrane Assembly (GO:0071709),1/8,0.91607033
+Regulation of Cytokine Production (GO:0001817),1/8,0.91607033
+Microtubule Cytoskeleton Organization Involved in Mitosis (GO:1902850),1/8,0.91607033
+Regulation of Spindle Assembly (GO:0090169),1/8,0.91607033
+Regulation of DNA Replication (GO:0006275),1/8,0.91607033
+Regulation of Proteasomal Protein Catabolic Process (GO:0061136),1/8,0.91607033
+Intracellular Monoatomic Cation Homeostasis (GO:0030003),1/8,0.91607033
+Ub-dep Prot Cat Proc via Multivsiclr Bdy Sorting Pway (GO:0043162),1/8,0.91607033
+Positive Regulation of Defense Response (GO:0031349),1/8,0.91607033
+RNA Splicing (GO:0008380),3/21,0.93596048
+Defense Response to Bacterium (GO:0042742),1/9,0.93899628
+Positive Regulation of TOR Signaling (GO:0032008),1/9,0.93899628
+Positive Regulation of Response to External Stimulus (GO:0032103),1/9,0.93899628
+Heart Development (GO:0007507),1/9,0.93899628
+Nucleotide-Excision Repair (GO:0006289),1/9,0.93899628
+TOR Signaling (GO:0031929),1/9,0.93899628
+RNA 3'-End Processing (GO:0031123),1/9,0.93899628
+Protein Import Into Nucleus (GO:0006606),1/9,0.93899628
+Protein-Containing Complex Assembly (GO:0065003),6/38,0.94005447
+Protein Localization (GO:0008104),6/38,0.94005447
+Sodium Channel Complex (GO:0034706),1/2,0.9456267
+Tertiary Granule (GO:0070820),4/16,0.9456267
+TRAPPIII Protein Complex (GO:1990072),1/3,0.9456267
+TRAPPII Protein Complex (GO:1990071),1/2,0.9456267
+TORC2 Complex (GO:0031932),2/3,0.9456267
+TORC1 Complex (GO:0031931),1/3,0.9456267
+Synaptic Vesicle Membrane (GO:0030672),1/2,0.9456267
+Spliceosomal tri-snRNP Complex (GO:0097526),3/13,0.9456267
+cullin-RING Ubiquitin Ligase Complex (GO:0031461),6/15,0.9456267
+U2-type Prespliceosome (GO:0071004),1/3,0.9456267
+Transport Vesicle Membrane (GO:0030658),4/8,0.9456267
+Transcription Factor TFIIIC Complex (GO:0000127),1/2,0.9456267
+Transcription Factor TFIIH Holo Complex (GO:0005675),2/2,0.9456267
+trans-Golgi Network (GO:0005802),5/17,0.9456267
+npBAF Complex (GO:0071564),1/2,0.9456267
+nBAF Complex (GO:0071565),1/2,0.9456267
+Autophagosome Membrane (GO:0000421),2/9,0.9456267
+Axon (GO:0030424),3/6,0.9456267
+Autolysosome (GO:0044754),1/3,0.9456267
+Autophagosome (GO:0005776),4/11,0.9456267
+Cytoplasmic Side of Lysosomal Membrane (GO:0098574),2/3,0.9456267
+Bicellular Tight Junction (GO:0005923),1/4,0.9456267
+BLOC-1 Complex (GO:0031083),1/2,0.9456267
+Cul4-RING E3 Ubiquitin Ligase Complex (GO:0080008),1/3,0.9456267
+Condensed Chromosome (GO:0000793),2/9,0.9456267
+Cul3-RING Ubiquitin Ligase Complex (GO:0031463),2/2,0.9456267
+Cytoskeleton (GO:0005856),10/42,0.9456267
+Insulin-Responsive Compartment (GO:0032593),1/2,0.9456267
+Cyclin-Dependent Protein Kinase Holoenzyme Complex (GO:0000307),3/7,0.9456267
+Early Endosome (GO:0005769),5/23,0.9456267
+ER to Golgi Transport Vesicle Membrane (GO:0012507),4/9,0.9456267
+Dendrite (GO:0030425),2/9,0.9456267
+Calcium Channel Complex (GO:0034704),1/4,0.9456267
+Cation Channel Complex (GO:0034703),1/3,0.9456267
+Cation-Transporting ATPase Complex (GO:0090533),2/3,0.9456267
+Cell-Cell Junction (GO:0005911),3/12,0.9456267
+Extrinsic Component of Cytoplasmic Side of Plasma Membrane (GO:0031234),1/2,0.9456267
+Exocytic Vesicle Membrane (GO:0099501),1/2,0.9456267
+Clathrin-Coated Vesicle (GO:0030136),2/9,0.9456267
+Ficolin-1-Rich Granule (GO:0101002),5/23,0.9456267
+Coated Vesicle Membrane (GO:0030662),3/7,0.9456267
+Coated Vesicle (GO:0030135),3/11,0.9456267
+Clathrin-Sculpted Gamma-Aminobutyric Acid Transport Vesicle (GO:0061200),1/1,0.9456267
+Clathrin-Sculpted Gamma-Aminobutyric Acid Transport Vesicle Membrane (GO:0061202),1/1,0.9456267
+Collagen-Containing Extracellular Matrix (GO:0062023),2/6,0.9456267
+Brahma Complex (GO:0035060),1/2,0.9456267
+CMG Complex (GO:0071162),2/5,0.9456267
+COPII-coated ER to Golgi Transport Vesicle (GO:0030134),4/11,0.9456267
+Anaphase-Promoting Complex (GO:0005680),1/3,0.9456267
+Asymmetric Synapse (GO:0032279),2/5,0.9456267
+Aggresome (GO:0016235),1/4,0.9456267
+Adherens Junction (GO:0005912),1/4,0.9456267
+AP-3 Adaptor Complex (GO:0030123),2/3,0.9456267
+Chromosome (GO:0005694),5/21,0.9456267
+9+0 Non-Motile Cilium (GO:0097731),1/2,0.9456267
+Cytoplasmic Vesicle Lumen (GO:0060205),3/10,0.9456267
+COPII Vesicle Coat (GO:0030127),2/3,0.9456267
+Actin-Based Cell Projection (GO:0098858),1/2,0.9456267
+90S Preribosome (GO:0030686),1/3,0.9456267
+Vacuolar Proton-Transporting V-type ATPase Complex (GO:0016471),2/4,0.9456267
+U5 snRNP (GO:0005682),3/7,0.9456267
+"Vacuolar Proton-Transporting V-type ATPase, V0 Domain (GO:0000220)",1/1,0.9456267
+Voltage-Gated Calcium Channel Complex (GO:0005891),1/2,0.9456267
+U4/U6 X U5 tri-snRNP Complex (GO:0046540),3/13,0.9456267
+Platelet Alpha Granule Lumen (GO:0031093),2/2,0.9456267
+Postsynaptic Density (GO:0014069),2/6,0.9456267
+Potassium Channel Complex (GO:0034705),1/3,0.9456267
+Tertiary Granule Membrane (GO:0070821),2/9,0.9456267
+Transcription Factor TFIID Complex (GO:0005669),2/8,0.9456267
+Tight Junction (GO:0070160),1/4,0.9456267
+"Proton-Transporting V-type ATPase, V0 Domain (GO:0033179)",1/1,0.9456267
+Transcription Factor TFIIH Core Complex (GO:0000439),2/2,0.9456267
+Recycling Endosome (GO:0055037),4/8,0.9456267
+Recycling Endosome Membrane (GO:0055038),2/4,0.9456267
+RNA N6-methyladenosine Methyltransferase Complex (GO:0036396),1/1,0.9456267
+RSC-type Complex (GO:0016586),1/2,0.9456267
+SCF Ubiquitin Ligase Complex (GO:0019005),2/5,0.9456267
+Secretory Granule Lumen (GO:0034774),6/20,0.9456267
+Secondary Lysosome (GO:0005767),1/3,0.9456267
+SWI/SNF Complex (GO:0016514),1/3,0.9456267
+Voltage-Gated Potassium Channel Complex (GO:0008076),1/3,0.9456267
+Zymogen Granule (GO:0042588),1/3,0.9456267
+Zymogen Granule Membrane (GO:0042589),1/3,0.9456267
+Secretory Granule Membrane (GO:0030667),6/27,0.9456267
+Serine/Threonine Protein Kinase Complex (GO:1902554),4/10,0.9456267
+Vesicle Membrane (GO:0012506),2/5,0.9456267
+Set1C/COMPASS Complex (GO:0048188),1/1,0.9456267
+Shelterin Complex (GO:0070187),1/3,0.9456267
+Myofibril (GO:0030016),1/2,0.9456267
+Neuron Projection (GO:0043005),5/18,0.9456267
+NuA4 Histone Acetyltransferase Complex (GO:0035267),1/4,0.9456267
+Nuclear Chromosome (GO:0000228),4/18,0.9456267
+Oligosaccharyltransferase Complex B (GO:0160227),1/3,0.9456267
+Phagocytic Vesicle Membrane (GO:0030670),2/3,0.9456267
+Phagocytic Vesicle (GO:0045335),3/7,0.9456267
+Platelet Alpha Granule (GO:0031091),3/5,0.9456267
+Microbody Membrane (GO:0031903),1/4,0.9456267
+Protein Kinase Complex (GO:1902911),1/3,0.9456267
+Prespliceosome (GO:0071010),1/3,0.9456267
+"Preribosome, Small Subunit Precursor (GO:0030688)",1/4,0.9456267
+Mitochondrial Ribosome (GO:0005761),2/4,0.9456267
+Mitochondrial Outer Membrane (GO:0005741),3/13,0.9456267
+Mitochondrial Membrane (GO:0031966),12/44,0.9456267
+Proton-Transporting V-type ATPase Complex (GO:0033176),2/3,0.9456267
+Monoatomic Ion Channel Complex (GO:0034702),1/1,0.9456267
+Peroxisomal Membrane (GO:0005778),1/4,0.9456267
+Nuclear Membrane (GO:0031965),2/8,0.9456267
+Nuclear Stress Granule (GO:0097165),1/2,0.9456267
+Oligosaccharyltransferase Complex A (GO:0160226),1/3,0.9456267
+Intracellular Organelle Lumen (GO:0070013),16/60,0.9456267
+Late Endosome (GO:0005770),5/22,0.9456267
+Kinetochore Microtubule (GO:0005828),2/9,0.9456267
+Golgi Membrane (GO:0000139),9/41,0.9456267
+H4/H2A Histone Acetyltransferase Complex (GO:0043189),1/4,0.9456267
+INO80-type Complex (GO:0097346),1/4,0.9456267
+Ino80 Complex (GO:0031011),1/3,0.9456267
+GABA-A Receptor Complex (GO:1902711),1/1,0.9456267
+Filopodium (GO:0030175),1/2,0.9456267
+GBAF Complex (GO:0140288),1/3,0.9456267
+Glutamatergic Synapse (GO:0098978),3/6,0.9456267
+Mitochondrial Matrix (GO:0005759),11/34,0.9456267
+Ficolin-1-Rich Granule Membrane (GO:0101003),2/9,0.9456267
+Mitochondrial Intermembrane Space (GO:0005758),3/6,0.9456267
+Mitochondrial Inner Membrane (GO:0005743),9/31,0.9456267
+Endoplasmic Reticulum Membrane (GO:0005789),18/79,0.9456267
+Microtubule Cytoskeleton (GO:0015630),8/36,0.9456267
+Endoplasmic Reticulum Lumen (GO:0005788),3/12,0.9456267
+Early Endosome Membrane (GO:0031901),2/6,0.9456267
+trans-Golgi Network Membrane (GO:0032588),3/11,0.9456267
+Vacuolar Membrane (GO:0005774),5/12,0.9456267
+Vesicle Coat (GO:0030120),2/8,0.9456267
+Vesicle (GO:0031982),6/18,0.9456267
+Mitotic Spindle Organization (GO:0007052),2/16,0.94563917
+Regulation of Canonical NF-kappaB Signal Transduction (GO:0043122),3/22,0.94563917
+Late Endosome Membrane (GO:0031902),3/14,0.94730609
+Ficolin-1-Rich Granule Lumen (GO:1904813),3/14,0.94730609
+Protein Localization to Organelle (GO:0033365),1/10,0.95364585
+DNA Replication (GO:0006260),1/10,0.95364585
+Negative Regulation of Autophagy (GO:0010507),1/10,0.95364585
+Maturation of SSU-rRNA Frm Tricistronic rRNA Trnscpt (GO:0000462),1/10,0.95364585
+Protein Modification by Small Protein Removal (GO:0070646),1/10,0.95364585
+Regulation of TORC1 Signaling (GO:1903432),1/10,0.95364585
+Regulation of Protein-Containing Complex Assembly (GO:0043254),1/10,0.95364585
+rRNA Metabolic Process (GO:0016072),3/23,0.95501072
+Spindle Assembly (GO:0051225),2/17,0.95527823
+Cell Surface Receptor Protein Tyrosine Kinase Signaling Pathway (GO:0007169),2/17,0.95527823
+Spliceosomal snRNP Complex (GO:0097525),4/19,0.95712424
+Organelle Disassembly (GO:1903008),1/11,0.96459433
+Proteolysis Involved in Protein Catabolic Process (GO:0051603),1/11,0.96459433
+Protein Polyubiquitination (GO:0000209),1/11,0.96459433
+mRNA Metabolic Process (GO:0016071),2/18,0.96459433
+Protein Localization to Nucleus (GO:0034504),1/11,0.96459433
+Protein Targeting to ER (GO:0045047),1/11,0.96459433
+Protein Modification by Small Protein Conjugation (GO:0032446),5/37,0.97363873
+Mitotic Spindle Assembly (GO:0090307),1/12,0.974287
+Ribosome Assembly (GO:0042255),1/12,0.974287
+Regulation of Transcription Elongation by RNA Polymerase II (GO:0034243),1/12,0.974287
+Modification-Dependent Protein Catabolic Process (GO:0019941),2/20,0.98056647
+Peroxisome (GO:0005777),1/5,0.98080177
+Multivesicular Body (GO:0005771),2/10,0.98080177
+Actin Filament (GO:0005884),1/5,0.98080177
+Lysosomal Membrane (GO:0005765),9/43,0.98080177
+Apical Junction Complex (GO:0043296),1/5,0.98080177
+Intermediate Filament (GO:0005882),1/5,0.98080177
+Endosome Membrane (GO:0010008),7/34,0.98080177
+Receptor-Mediated Endocytosis (GO:0006898),1/13,0.98112968
+Cytoplasmic Translation (GO:0002181),5/39,0.98112968
+Maturation of SSU-rRNA (GO:0030490),1/13,0.98112968
+Negative Regulation of Catabolic Process (GO:0009895),1/13,0.98112968
+RNA Biosynthetic Process (GO:0032774),2/21,0.98412849
+"RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)",5/40,0.98478053
+Protein Targeting (GO:0006605),1/14,0.98524094
+Spliceosomal Complex Assembly (GO:0000245),1/14,0.98524094
+Ribosomal Small Subunit Biogenesis (GO:0042274),3/29,0.98822057
+mRNA Processing (GO:0006397),6/49,0.99304634
+Cytoplasmic Vesicle Membrane (GO:0030659),8/42,0.99362429
+Actin Cytoskeleton (GO:0015629),3/16,0.99362429
+Amphisome Membrane (GO:1904930),1/6,0.99362429
+Amphisome (GO:0044753),1/6,0.99362429
+Golgi Lumen (GO:0005796),1/6,0.99362429
+Polymeric Cytoskeletal Fiber (GO:0099513),5/26,0.99362429
+Lytic Vacuole Membrane (GO:0098852),7/36,0.99362429
+Endocytic Vesicle Membrane (GO:0030666),4/22,0.99362429
+Bounding Membrane of Organelle (GO:0098588),15/75,0.99362429
+Condensed Nuclear Chromosome (GO:0000794),1/6,0.99362429
+Azurophil Granule Lumen (GO:0035578),1/6,0.99362429
+Cytoplasmic Stress Granule (GO:0010494),1/10,0.99506333
+Clathrin-Coated Endocytic Vesicle (GO:0045334),1/10,0.99506333
+Spindle Microtubule (GO:0005876),3/18,0.99506333
+Cytoplasmic Side of Plasma Membrane (GO:0009898),2/12,0.99506333
+Clathrin-Coated Endocytic Vesicle Membrane (GO:0030669),1/10,0.99506333
+Intermediate Filament Cytoskeleton (GO:0045111),1/7,0.99506333
+Precatalytic Spliceosome (GO:0071011),2/16,0.99506333
+Azurophil Granule (GO:0042582),1/9,0.99506333
+Spindle (GO:0005819),4/25,0.99506333
+U2-type Precatalytic Spliceosome (GO:0071005),2/16,0.99506333
+U1 snRNP (GO:0005685),1/7,0.99506333
+U2-type Spliceosomal Complex (GO:0005684),4/26,0.99506333
+Cell-Substrate Junction (GO:0030055),8/47,0.99506333
+Vacuolar Lumen (GO:0005775),1/9,0.99506333
+Lytic Vacuole (GO:0000323),3/18,0.99506333
+Membrane Raft (GO:0045121),1/9,0.99506333
+Multivesicular Body Membrane (GO:0032585),1/7,0.99506333
+Focal Adhesion (GO:0005925),8/46,0.99506333
+Lysosome (GO:0005764),9/48,0.99506333
+P-body (GO:0000932),1/9,0.99506333
+Microtubule (GO:0005874),4/24,0.99506333
+Clathrin-Coated Vesicle Membrane (GO:0030665),1/10,0.99506333
+Specific Granule (GO:0042581),1/9,0.99506333
+Nuclear Lumen (GO:0031981),18/100,0.99506333
+Mitotic Spindle (GO:0072686),2/18,0.99519792
+Nucleolus (GO:0005730),18/102,0.99519792
+U2-type Catalytic Step 2 Spliceosome (GO:0071007),1/11,0.99519792
+"mRNA Splicing, via Spliceosome (GO:0000398)",5/46,0.99784539
+protein-RNA Complex Assembly (GO:0022618),3/33,0.99784539
+Large Ribosomal Subunit (GO:0015934),1/17,0.99798254
+Cilium (GO:0005929),1/19,0.99798254
+Cytosolic Small Ribosomal Subunit (GO:0022627),1/15,0.99798254
+Intracellular Membraneless Organelle (GO:0043232),26/148,0.99798254
+Cytosolic Large Ribosomal Subunit (GO:0022625),1/17,0.99798254
+Small-Subunit Processome (GO:0032040),1/23,0.99798254
+Small Ribosomal Subunit (GO:0015935),1/15,0.99798254
+Endocytic Vesicle (GO:0030139),1/18,0.99798254
+Ribosome (GO:0005840),1/14,0.99798254
+rRNA Processing (GO:0006364),2/30,0.99913488
+Macromolecule Biosynthetic Process (GO:0009059),3/43,0.99913488
+Protein Metabolic Process (GO:0019538),7/62,0.99913488
+Translation (GO:0006412),4/44,0.99913488
+RNA Processing (GO:0006396),6/61,0.99913488
+Ribonucleoprotein Complex Biogenesis (GO:0022613),3/36,0.99913488
+Intracellular Protein Transport (GO:0006886),3/41,0.99913488
+Gene Expression (GO:0010467),8/68,0.99913488
+Ribosome Biogenesis (GO:0042254),3/43,0.99913488
+YERSINIA INFECTION,1/13,0.99948792
+WNT SIGNALING PATHWAY,2/8,0.99948792
+VIRAL LIFE CYCLE - HIV-1,3/12,0.99948792
+VIRAL CARCINOGENESIS,4/24,0.99948792
+VIBRIO CHOLERAE INFECTION,2/7,0.99948792
+SALIVARY SECRETION,1/5,0.99948792
+RNA DEGRADATION,2/16,0.99948792
+RIBOSOME BIOGENESIS IN EUKARYOTES,3/23,0.99948792
+RIBOSOME,4/38,0.99948792
+RHEUMATOID ARTHRITIS,2/5,0.99948792
+RETROGRADE ENDOCANNABINOID SIGNALING,2/7,0.99948792
+RETINOL METABOLISM,1/3,0.99948792
+RENIN-ANGIOTENSIN SYSTEM,1/1,0.99948792
+RENIN SECRETION,1/5,0.99948792
+RENAL CELL CARCINOMA,3/12,0.99948792
+RELAXIN SIGNALING PATHWAY,1/6,0.99948792
+TOLL-LIKE RECEPTOR SIGNALING PATHWAY,1/7,0.99948792
+TIGHT JUNCTION,1/10,0.99948792
+THYROID HORMONE SYNTHESIS,1/3,0.99948792
+THYROID HORMONE SIGNALING PATHWAY,3/12,0.99948792
+THYROID CANCER,2/4,0.99948792
+PROTEOGLYCANS IN CANCER,3/15,0.99948792
+PROTEIN PROCESSING IN ENDOPLASMIC RETICULUM,5/25,0.99948792
+PROTEIN EXPORT,1/13,0.99948792
+PROTEIN DIGESTION AND ABSORPTION,2/4,0.99948792
+PROSTATE CANCER,1/8,0.99948792
+PROPANOATE METABOLISM,2/2,0.99948792
+PROLACTIN SIGNALING PATHWAY,1/6,0.99948792
+PROGESTERONE-MEDIATED OOCYTE MATURATION,2/6,0.99948792
+PRION DISEASE,3/23,0.99948792
+PORPHYRIN METABOLISM,1/6,0.99948792
+PLATELET ACTIVATION,1/6,0.99948792
+SPHINGOLIPID METABOLISM,1/5,0.99948792
+SNARE INTERACTIONS IN VESICULAR TRANSPORT,4/7,0.99948792
+SIGNALING PATHWAYS REGULATING PLURIPOTENCY OF STEM CELLS,3/5,0.99948792
+SEROTONERGIC SYNAPSE,3/9,0.99948792
+SALMONELLA INFECTION,4/31,0.99948792
+PATHWAYS OF NEURODEGENERATION - MULTIPLE DISEASES,6/40,0.99948792
+PATHWAYS IN CANCER,7/33,0.99948792
+PATHOGENIC ESCHERICHIA COLI INFECTION,1/16,0.99948792
+PARKINSON DISEASE,1/28,0.99948792
+PANCREATIC SECRETION,2/5,0.99948792
+PANCREATIC CANCER,1/4,0.99948792
+P53 SIGNALING PATHWAY,1/6,0.99948792
+OXYTOCIN SIGNALING PATHWAY,4/11,0.99948792
+OXIDATIVE PHOSPHORYLATION,4/11,0.99948792
+OTHER TYPES OF O-GLYCAN BIOSYNTHESIS,1/3,0.99948792
+OSTEOCLAST DIFFERENTIATION,1/10,0.99948792
+REGULATION OF ACTIN CYTOSKELETON,3/15,0.99948792
+RAS SIGNALING PATHWAY,3/13,0.99948792
+RAP1 SIGNALING PATHWAY,2/12,0.99948792
+PYRUVATE METABOLISM,1/2,0.99948792
+PURINE METABOLISM,2/7,0.99948792
+NICOTINE ADDICTION,1/2,0.99948792
+NF-KAPPA B SIGNALING PATHWAY,1/6,0.99948792
+NEUTROPHIL EXTRACELLULAR TRAP FORMATION,3/9,0.99948792
+NEUROTROPHIN SIGNALING PATHWAY,1/9,0.99948792
+NEUROACTIVE LIGAND-RECEPTOR INTERACTION,4/10,0.99948792
+NEUROACTIVE LIGAND SIGNALING,1/6,0.99948792
+NECROPTOSIS,4/19,0.99948792
+NATURAL KILLER CELL MEDIATED CYTOTOXICITY,1/4,0.99948792
+N-GLYCAN BIOSYNTHESIS,3/6,0.99948792
+MTOR SIGNALING PATHWAY,6/24,0.99948792
+MRNA SURVEILLANCE PATHWAY,1/12,0.99948792
+PI3K-AKT SIGNALING PATHWAY,4/22,0.99948792
+PHOSPHOLIPASE D SIGNALING PATHWAY,1/11,0.99948792
+PHOSPHATIDYLINOSITOL SIGNALING SYSTEM,1/9,0.99948792
+PHAGOSOME,2/19,0.99948792
+PD-L1 EXPRESSION AND PD-1 CHECKPOINT PATHWAY IN CANCER,2/9,0.99948792
+MELANOMA,2/6,0.99948792
+MELANOGENESIS,2/6,0.99948792
+MEASLES,2/10,0.99948792
+MAPK SIGNALING PATHWAY,4/19,0.99948792
+MANNOSE TYPE O-GLYCAN BIOSYNTHESIS,1/1,0.99948792
+LYSOSOME,5/12,0.99948792
+LYSINE DEGRADATION,2/3,0.99948792
+LONGEVITY REGULATING PATHWAY - MULTIPLE SPECIES,1/3,0.99948792
+LONGEVITY REGULATING PATHWAY,1/5,0.99948792
+LONG-TERM POTENTIATION,2/7,0.99948792
+LONG-TERM DEPRESSION,1/6,0.99948792
+OOCYTE MEIOSIS,2/14,0.99948792
+NUCLEOTIDE EXCISION REPAIR,2/17,0.99948792
+NON-SMALL CELL LUNG CANCER,1/6,0.99948792
+NON-ALCOHOLIC FATTY LIVER DISEASE,1/9,0.99948792
+NOD-LIKE RECEPTOR SIGNALING PATHWAY,1/7,0.99948792
+INSULIN SIGNALING PATHWAY,3/17,0.99948792
+INSULIN SECRETION,2/3,0.99948792
+INSULIN RESISTANCE,1/7,0.99948792
+INOSITOL PHOSPHATE METABOLISM,1/5,0.99948792
+INFLUENZA A,2/13,0.99948792
+INFLAMMATORY MEDIATOR REGULATION OF TRP CHANNELS,1/5,0.99948792
+HYPERTROPHIC CARDIOMYOPATHY,1/3,0.99948792
+HUNTINGTON DISEASE,4/37,0.99948792
+HUMAN T-CELL LEUKEMIA VIRUS 1 INFECTION,3/17,0.99948792
+HUMAN PAPILLOMAVIRUS INFECTION,7/28,0.99948792
+HUMAN IMMUNODEFICIENCY VIRUS 1 INFECTION,1/21,0.99948792
+MOTOR PROTEINS,2/16,0.99948792
+MORPHINE ADDICTION,1/3,0.99948792
+MITOPHAGY - ANIMAL,2/14,0.99948792
+MISMATCH REPAIR,1/2,0.99948792
+MICRORNAS IN CANCER,6/19,0.99948792
+HERPES SIMPLEX VIRUS 1 INFECTION,4/21,0.99948792
+HEPATOCELLULAR CARCINOMA,3/9,0.99948792
+HEPATITIS C,2/15,0.99948792
+HEPATITIS B,2/14,0.99948792
+"GROWTH HORMONE SYNTHESIS, SECRETION AND ACTION",2/10,0.99948792
+GNRH SIGNALING PATHWAY,2/9,0.99948792
+GNRH SECRETION,3/6,0.99948792
+GLYOXYLATE AND DICARBOXYLATE METABOLISM,2/2,0.99948792
+GLYCOSYLPHOSPHATIDYLINOSITOL (GPI)-ANCHOR BIOSYNTHESIS,1/1,0.99948792
+GLYCOSPHINGOLIPID BIOSYNTHESIS - LACTO AND NEOLACTO SERIES,1/2,0.99948792
+GLYCOSAMINOGLYCAN BIOSYNTHESIS - KERATAN SULFATE,1/2,0.99948792
+LIPID AND ATHEROSCLEROSIS,1/22,0.99948792
+LEGIONELLOSIS,1/5,0.99948792
+KAPOSI SARCOMA-ASSOCIATED HERPESVIRUS INFECTION,2/17,0.99948792
+JAK-STAT SIGNALING PATHWAY,1/9,0.99948792
+INTEGRIN SIGNALING,1/7,0.99948792
+GASTRIC CANCER,3/9,0.99948792
+GAP JUNCTION,1/7,0.99948792
+GALACTOSE METABOLISM,1/2,0.99948792
+GABAERGIC SYNAPSE,3/5,0.99948792
+FOXO SIGNALING PATHWAY,1/8,0.99948792
+FOCAL ADHESION,2/12,0.99948792
+FERROPTOSIS,1/5,0.99948792
+FC EPSILON RI SIGNALING PATHWAY,1/6,0.99948792
+FANCONI ANEMIA PATHWAY,2/7,0.99948792
+ESTROGEN SIGNALING PATHWAY,1/10,0.99948792
+ERBB SIGNALING PATHWAY,1/7,0.99948792
+HUMAN CYTOMEGALOVIRUS INFECTION,1/15,0.99948792
+HORMONE SIGNALING,2/8,0.99948792
+HOMOLOGOUS RECOMBINATION,1/3,0.99948792
+HIPPO SIGNALING PATHWAY,3/7,0.99948792
+HIF-1 SIGNALING PATHWAY,1/9,0.99948792
+EFFEROCYTOSIS,1/11,0.99948792
+ECM-RECEPTOR INTERACTION,1/3,0.99948792
+DRUG METABOLISM - OTHER ENZYMES,1/4,0.99948792
+DOPAMINERGIC SYNAPSE,2/8,0.99948792
+DNA REPLICATION,2/10,0.99948792
+DILATED CARDIOMYOPATHY,1/3,0.99948792
+DIABETIC CARDIOMYOPATHY,2/10,0.99948792
+CYTOSKELETON IN MUSCLE CELLS,1/7,0.99948792
+CYSTEINE AND METHIONINE METABOLISM,1/2,0.99948792
+CUSHING SYNDROME,2/5,0.99948792
+CORTISOL SYNTHESIS AND SECRETION,1/3,0.99948792
+GLYCOLYSIS / GLUCONEOGENESIS,2/2,0.99948792
+GLYCEROPHOSPHOLIPID METABOLISM,2/5,0.99948792
+GLUTATHIONE METABOLISM,1/3,0.99948792
+GLUTAMATERGIC SYNAPSE,4/9,0.99948792
+GLIOMA,1/8,0.99948792
+CHRONIC MYELOID LEUKEMIA,1/5,0.99948792
+CHOLINERGIC SYNAPSE,2/5,0.99948792
+CHOLINE METABOLISM IN CANCER,1/11,0.99948792
+CHEMOKINE SIGNALING PATHWAY,1/8,0.99948792
+CHEMICAL CARCINOGENESIS - RECEPTOR ACTIVATION,2/10,0.99948792
+CHEMICAL CARCINOGENESIS - REACTIVE OXYGEN SPECIES,2/12,0.99948792
+CGMP-PKG SIGNALING PATHWAY,3/10,0.99948792
+CENTRAL CARBON METABOLISM IN CANCER,1/7,0.99948792
+CELLULAR SENESCENCE,4/18,0.99948792
+CELL CYCLE,5/22,0.99948792
+CARDIAC MUSCLE CONTRACTION,2/4,0.99948792
+EPSTEIN-BARR VIRUS INFECTION,1/14,0.99948792
+EPITHELIAL CELL SIGNALING IN HELICOBACTER PYLORI INFECTION,2/5,0.99948792
+ENDOMETRIAL CANCER,1/5,0.99948792
+ENDOCYTOSIS,3/34,0.99948792
+ENDOCRINE AND OTHER FACTOR-REGULATED CALCIUM REABSORPTION,1/4,0.99948792
+BLADDER CANCER,1/2,0.99948792
+BASE EXCISION REPAIR,1/5,0.99948792
+BASAL TRANSCRIPTION FACTORS,4/11,0.99948792
+BASAL CELL CARCINOMA,1/1,0.99948792
+BACTERIAL INVASION OF EPITHELIAL CELLS,2/9,0.99948792
+B CELL RECEPTOR SIGNALING PATHWAY,1/4,0.99948792
+AXON GUIDANCE,3/8,0.99948792
+AUTOPHAGY - ANIMAL,3/21,0.99948792
+ATP-DEPENDENT CHROMATIN REMODELING,3/11,0.99948792
+ARRHYTHMOGENIC RIGHT VENTRICULAR CARDIOMYOPATHY,1/3,0.99948792
+APOPTOSIS,1/11,0.99948792
+CORONAVIRUS DISEASE - COVID-19,3/38,0.99948792
+COMPLEMENT AND COAGULATION CASCADES,1/1,0.99948792
+COLORECTAL CANCER,2/8,0.99948792
+COLLECTING DUCT ACID SECRETION,2/4,0.99948792
+CIRCADIAN ENTRAINMENT,1/7,0.99948792
+ALZHEIMER DISEASE,5/35,0.99948792
+ALDOSTERONE-REGULATED SODIUM REABSORPTION,1/3,0.99948792
+ALDOSTERONE SYNTHESIS AND SECRETION,1/5,0.99948792
+ALCOHOLISM,3/10,0.99948792
+AGE-RAGE SIGNALING PATHWAY IN DIABETIC COMPLICATIONS,1/5,0.99948792
+ADRENERGIC SIGNALING IN CARDIOMYOCYTES,2/8,0.99948792
+ADHERENS JUNCTION,1/8,0.99948792
+ACUTE MYELOID LEUKEMIA,2/7,0.99948792
+CARBOHYDRATE DIGESTION AND ABSORPTION,2/2,0.99948792
+CAMP SIGNALING PATHWAY,2/10,0.99948792
+CALCIUM SIGNALING PATHWAY,2/9,0.99948792
+C-TYPE LECTIN RECEPTOR SIGNALING PATHWAY,1/6,0.99948792
+BREAST CANCER,4/10,0.99948792
+APELIN SIGNALING PATHWAY,2/11,0.99948792
+AMYOTROPHIC LATERAL SCLEROSIS,2/36,0.99948792
+AMPHETAMINE ADDICTION,2/5,0.99948792
+AMOEBIASIS,1/6,0.99948792
+AMINOACYL-TRNA BIOSYNTHESIS,1/4,0.99948792
+VEGF SIGNALING PATHWAY,1/5,0.99948792
+VASOPRESSIN-REGULATED WATER REABSORPTION,2/11,0.99948792
+VASCULAR SMOOTH MUSCLE CONTRACTION,3/9,0.99948792
+VARIOUS TYPES OF N-GLYCAN BIOSYNTHESIS,3/6,0.99948792
+"VALINE, LEUCINE AND ISOLEUCINE DEGRADATION",1/2,0.99948792
+UBIQUITIN MEDIATED PROTEOLYSIS,1/16,0.99948792
+UBIQUINONE AND OTHER TERPENOID-QUINONE BIOSYNTHESIS,2/2,0.99948792
+TYPE II DIABETES MELLITUS,1/5,0.99948792
+TUBERCULOSIS,2/17,0.99948792
+TRANSCRIPTIONAL MISREGULATION IN CANCER,2/10,0.99948792
+TOXOPLASMOSIS,1/10,0.99948792
+THERMOGENESIS,6/20,0.99948792
+TH17 CELL DIFFERENTIATION,1/7,0.99948792
+TH1 AND TH2 CELL DIFFERENTIATION,1/5,0.99948792
+T CELL RECEPTOR SIGNALING PATHWAY,1/8,0.99948792
+SYSTEMIC LUPUS ERYTHEMATOSUS,1/4,0.99948792
+SYNAPTIC VESICLE CYCLE,3/9,0.99948792
+SULFUR RELAY SYSTEM,1/3,0.99948792
+STARCH AND SUCROSE METABOLISM,1/1,0.99948792
+SPLICEOSOME,3/37,0.99948792
+SPINOCEREBELLAR ATAXIA,1/19,0.99948792
+SPHINGOLIPID SIGNALING PATHWAY,2/9,0.99948792
+ABC Transporter Disorders R-HSA-5619084,1/12,0.99999556
+ABC-family Proteins Mediated Transport R-HSA-382556,2/15,0.99999556
+APOBEC3G Mediated Resistance To HIV-1 R-HSA-180689,1/1,0.99999556
+AURKA Activation By TPX2 R-HSA-8854518,1/9,0.99999556
+Acetylcholine Neurotransmitter Release Cycle R-HSA-264642,1/2,0.99999556
+Aggrephagy R-HSA-9646399,1/12,0.99999556
+Amino Acid Transport Across Plasma Membrane R-HSA-352230,1/1,0.99999556
+Amino Acids Regulate mTORC1 R-HSA-9639288,1/10,0.99999556
+Anchoring Of Basal Body To Plasma Membrane R-HSA-5620912,2/10,0.99999556
+Antigen Activates B Cell Receptor Leading To Second Messenger Generation R-HSA-983695,1/6,0.99999556
+GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706,3/41,0.99999556
+"Gamma Carboxylation, Hypusine Formation And Arylsulfatase Activation R-HSA-163841",2/3,0.99999556
+Gamma-carboxylation Of Protein Precursors R-HSA-159740,1/1,0.99999556
+"Gamma-carboxylation, Transport, And Amino-Terminal Cleavage Of Proteins R-HSA-159854",1/1,0.99999556
+Gap-filling DNA Repair Synthesis And Ligation In TC-NER R-HSA-6782210,2/21,0.99999556
+Fc Epsilon Receptor (FCERI) Signaling R-HSA-2454202,1/22,0.99999556
+Fcgamma Receptor (FCGR) Dependent Phagocytosis R-HSA-2029480,1/12,0.99999556
+Formation Of A Pool Of Free 40S Subunits R-HSA-72689,2/36,0.99999556
+Formation Of Early Elongation Complex R-HSA-113418,2/11,0.99999556
+Formation Of Fibrin Clot (Clotting Cascade) R-HSA-140877,2/2,0.99999556
+Formation Of HIV Elongation Complex In Absence Of HIV Tat R-HSA-167152,2/12,0.99999556
+Formation Of HIV-1 Elongation Complex Containing HIV-1 Tat R-HSA-167200,2/12,0.99999556
+Formation Of Incision Complex In GG-NER R-HSA-5696395,2/11,0.99999556
+Formation Of RNA Pol II Elongation Complex R-HSA-112382,3/13,0.99999556
+Formation Of Senescence-Associated Heterochromatin Foci (SAHF) R-HSA-2559584,2/2,0.99999556
+Formation Of TC-NER Pre-Incision Complex R-HSA-6781823,2/24,0.99999556
+Glycolysis R-HSA-70171,1/6,0.99999556
+Glycosaminoglycan Metabolism R-HSA-1630316,2/9,0.99999556
+Golgi Associated Vesicle Biogenesis R-HSA-432722,3/10,0.99999556
+Golgi-to-ER Retrograde Transport R-HSA-8856688,1/20,0.99999556
+HDACs Deacetylate Histones R-HSA-3214815,2/4,0.99999556
+G2/M Checkpoints R-HSA-69481,3/21,0.99999556
+G2/M DNA Damage Checkpoint R-HSA-69473,1/5,0.99999556
+G2/M Transition R-HSA-69275,2/30,0.99999556
+GABA Receptor Activation R-HSA-977443,2/3,0.99999556
+"GABA Synthesis, Release, Reuptake And Degradation R-HSA-888590",1/2,0.99999556
+GDP-fucose Biosynthesis R-HSA-6787639,1/1,0.99999556
+GPCR Downstream Signaling R-HSA-388396,4/22,0.99999556
+GPCR Ligand Binding R-HSA-500792,2/8,0.99999556
+GPVI-mediated Activation Cascade R-HSA-114604,1/3,0.99999556
+GRB2 Events In EGFR Signaling R-HSA-179812,1/2,0.99999556
+GRB2 Events In ERBB2 Signaling R-HSA-1963640,1/2,0.99999556
+Hh Mutants Abrogate Ligand Secretion R-HSA-5387390,1/13,0.99999556
+Hh Mutants Are Degraded By ERAD R-HSA-5362768,1/13,0.99999556
+Homologous DNA Pairing And Strand Exchange R-HSA-5693579,1/3,0.99999556
+Homology Directed Repair R-HSA-5693538,1/13,0.99999556
+Host Interactions Of HIV Factors R-HSA-162909,1/27,0.99999556
+Gastrin-CREB Signaling Pathway Via PKC And MAPK R-HSA-881907,1/3,0.99999556
+Gastrulation R-HSA-9758941,1/1,0.99999556
+Gene And Protein Expression By JAK-STAT Signaling After Interleukin-12 Stimulation R-HSA-8950505,1/4,0.99999556
+Gene Expression (Transcription) R-HSA-74160,25/137,0.99999556
+Gene Silencing By RNA R-HSA-211000,1/15,0.99999556
+Generic Transcription Pathway R-HSA-212436,17/88,0.99999556
+Global Genome Nucleotide Excision Repair (GG-NER) R-HSA-5696399,3/24,0.99999556
+Gluconeogenesis R-HSA-70263,1/1,0.99999556
+Glucose Metabolism R-HSA-70326,1/6,0.99999556
+Glutamate Neurotransmitter Release Cycle R-HSA-210500,2/3,0.99999556
+Glycerophospholipid Biosynthesis R-HSA-1483206,4/6,0.99999556
+Infection With Mycobacterium Tuberculosis R-HSA-9635486,2/11,0.99999556
+Infectious Disease R-HSA-5663205,18/140,0.99999556
+Influenza Infection R-HSA-168255,3/48,0.99999556
+Influenza Viral RNA Transcription And Replication R-HSA-168273,3/46,0.99999556
+Inhibition Of DNA Recombination At Telomere R-HSA-9670095,2/11,0.99999556
+HDR Thru Homologous Recombination (HRR) Or Single Strand Annealing (SSA) R-HSA-5693567,1/12,0.99999556
+HDR Thru Homologous Recombination (HRR) R-HSA-5685942,1/9,0.99999556
+HDR Thru Single Strand Annealing (SSA) R-HSA-5685938,1/3,0.99999556
+HIV Infection R-HSA-162906,5/52,0.99999556
+HIV Life Cycle R-HSA-162587,5/38,0.99999556
+HIV Transcription Initiation R-HSA-167161,3/17,0.99999556
+HSF1 Activation R-HSA-3371511,1/3,0.99999556
+HSF1-dependent Transactivation R-HSA-3371571,1/4,0.99999556
+Hedgehog Ligand Biogenesis R-HSA-5358346,2/14,0.99999556
+Heme Biosynthesis R-HSA-189451,1/4,0.99999556
+Hemostasis R-HSA-109582,8/29,0.99999556
+Interleukin-1 Family Signaling R-HSA-446652,2/19,0.99999556
+Interleukin-1 Processing R-HSA-448706,1/1,0.99999556
+Interleukin-1 Signaling R-HSA-9020702,1/18,0.99999556
+Interleukin-10 Signaling R-HSA-6783783,1/3,0.99999556
+Interleukin-12 Family Signaling R-HSA-447115,3/6,0.99999556
+IGF1R Signaling Cascade R-HSA-2428924,2/5,0.99999556
+IL-6-type Cytokine Receptor Ligand Interactions R-HSA-6788467,1/1,0.99999556
+IRAK4 Deficiency (TLR2/4) R-HSA-5603041,1/2,0.99999556
+IRS-mediated Signaling R-HSA-112399,2/5,0.99999556
+IRS-related Events Triggered By IGF1R R-HSA-2428928,2/5,0.99999556
+Immune System R-HSA-168256,22/149,0.99999556
+Impaired BRCA2 Binding To PALB2 R-HSA-9709603,1/2,0.99999556
+Impaired BRCA2 Binding To RAD51 R-HSA-9709570,1/3,0.99999556
+Inactivation Of CSF3 (G-CSF) Signaling R-HSA-9705462,1/8,0.99999556
+"Inactivation, Recovery And Regulation Of Phototransduction Cascade R-HSA-2514859",1/3,0.99999556
+"Incretin Synthesis, Secretion, And Inactivation R-HSA-400508",1/2,0.99999556
+Intrinsic Pathway For Apoptosis R-HSA-109606,1/6,0.99999556
+Intrinsic Pathway Of Fibrin Clot Formation R-HSA-140837,2/2,0.99999556
+Ion Channel Transport R-HSA-983712,3/9,0.99999556
+Ion Homeostasis R-HSA-5578775,1/4,0.99999556
+Iron Uptake And Transport R-HSA-917937,2/11,0.99999556
+Innate Immune System R-HSA-168249,12/92,0.99999556
+Insertion Of Tail-Anchored Proteins Into Endoplasmic Reticulum Membrane R-HSA-9609523,1/4,0.99999556
+Insulin Processing R-HSA-264876,3/4,0.99999556
+Insulin Receptor Recycling R-HSA-77387,2/4,0.99999556
+Insulin Receptor Signaling Cascade R-HSA-74751,2/6,0.99999556
+Integration Of Energy Metabolism R-HSA-163685,2/10,0.99999556
+Integration Of Provirus R-HSA-162592,1/1,0.99999556
+Integrin Cell Surface Interactions R-HSA-216083,1/3,0.99999556
+Interaction Between L1 And Ankyrins R-HSA-445095,1/2,0.99999556
+Interferon Alpha/Beta Signaling R-HSA-909733,1/5,0.99999556
+Interferon Signaling R-HSA-913531,1/18,0.99999556
+Loss Of Nlp From Mitotic Centrosomes R-HSA-380259,1/9,0.99999556
+Lysosome Vesicle Biogenesis R-HSA-432720,1/5,0.99999556
+M Phase R-HSA-68886,5/55,0.99999556
+MAP2K And MAPK Activation R-HSA-5674135,1/4,0.99999556
+MAPK Family Signaling Cascades R-HSA-5683057,4/26,0.99999556
+Interleukin-12 Signaling R-HSA-9020591,3/6,0.99999556
+Interleukin-20 Family Signaling R-HSA-8854691,1/2,0.99999556
+Interleukin-23 Signaling R-HSA-9020933,2/2,0.99999556
+Interleukin-27 Signaling R-HSA-9020956,1/1,0.99999556
+Interleukin-35 Signaling R-HSA-8984722,1/1,0.99999556
+Interleukin-4 And Interleukin-13 Signaling R-HSA-6785807,1/3,0.99999556
+Interleukin-6 Family Signaling R-HSA-6783589,1/1,0.99999556
+Interleukin-6 Signaling R-HSA-1059683,1/1,0.99999556
+Intra-Golgi And Retrograde Golgi-to-ER Traffic R-HSA-6811442,3/28,0.99999556
+Intra-Golgi Traffic R-HSA-6811438,2/8,0.99999556
+Intracellular Signaling By Second Messengers R-HSA-9006925,6/38,0.99999556
+Meiotic Synapsis R-HSA-1221632,2/7,0.99999556
+Membrane Trafficking R-HSA-199991,14/95,0.99999556
+Metabolic Disorders Of Biological Oxidation Enzymes R-HSA-5579029,1/1,0.99999556
+Metabolism Of Amino Acids And Derivatives R-HSA-71291,4/45,0.99999556
+Metabolism Of Angiotensinogen To Angiotensins R-HSA-2022377,1/1,0.99999556
+KEAP1-NFE2L2 Pathway R-HSA-9755511,1/14,0.99999556
+Keratan Sulfate Biosynthesis R-HSA-2022854,1/3,0.99999556
+Keratan Sulfate/Keratin Metabolism R-HSA-1638074,1/4,0.99999556
+Kinesins R-HSA-983189,1/3,0.99999556
+L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827,3/40,0.99999556
+L1CAM Interactions R-HSA-373760,2/10,0.99999556
+LDL Remodeling R-HSA-8964041,1/1,0.99999556
+Late Phase Of HIV Life Cycle R-HSA-162599,5/37,0.99999556
+Late SARS-CoV-2 Infection Events R-HSA-9772573,1/6,0.99999556
+Leishmania Infection R-HSA-9658195,2/16,0.99999556
+Leukotriene Receptors R-HSA-391906,1/1,0.99999556
+Mismatch Repair (MMR) Directed By MSH2:MSH3 (MutSbeta) R-HSA-5358606,1/2,0.99999556
+Mismatch Repair R-HSA-5358508,1/2,0.99999556
+Mitochondrial Biogenesis R-HSA-1592230,1/13,0.99999556
+Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,1/1,0.99999556
+Mitochondrial Translation Elongation R-HSA-5389840,2/6,0.99999556
+MAPK1 (ERK2) Activation R-HSA-112411,1/2,0.99999556
+MAPK1/MAPK3 Signaling R-HSA-5684996,4/23,0.99999556
+MAPK3 (ERK1) Activation R-HSA-110056,1/1,0.99999556
+MASTL Facilitates Mitotic Progression R-HSA-2465910,1/3,0.99999556
+MET Activates RAS Signaling R-HSA-8851805,1/2,0.99999556
+MET Receptor Recycling R-HSA-8875656,1/2,0.99999556
+MHC Class II Antigen Presentation R-HSA-2132295,2/19,0.99999556
+Macroautophagy R-HSA-1632852,2/28,0.99999556
+Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226,3/57,0.99999556
+Meiosis R-HSA-1500620,2/9,0.99999556
+Meiotic Recombination R-HSA-912446,1/3,0.99999556
+Mitotic Spindle Checkpoint R-HSA-69618,1/19,0.99999556
+Mitotic Telophase/Cytokinesis R-HSA-68884,1/5,0.99999556
+Muscle Contraction R-HSA-397014,3/9,0.99999556
+MyD88 Cascade Initiated On Plasma Membrane R-HSA-975871,1/14,0.99999556
+MyD88 Deficiency (TLR2/4) R-HSA-5602498,1/2,0.99999556
+Metabolism Of Carbohydrates R-HSA-71387,3/20,0.99999556
+Metabolism Of Cofactors R-HSA-8978934,1/2,0.99999556
+Metabolism Of Lipids R-HSA-556833,11/42,0.99999556
+Metabolism Of Nucleotides R-HSA-15869,1/7,0.99999556
+Metabolism Of Polyamines R-HSA-351202,2/9,0.99999556
+Metabolism Of Porphyrins R-HSA-189445,1/4,0.99999556
+Metabolism Of Proteins R-HSA-392499,40/234,0.99999556
+Metabolism Of RNA R-HSA-8953854,17/157,0.99999556
+Metabolism Of Steroids R-HSA-8957322,2/12,0.99999556
+Metabolism Of Vitamins And Cofactors R-HSA-196854,1/11,0.99999556
+Metalloprotease DUBs R-HSA-5689901,1/5,0.99999556
+NRAGE Signals Death Thru JNK R-HSA-193648,1/3,0.99999556
+Neddylation R-HSA-8951664,4/33,0.99999556
+Negative Epigenetic Regulation Of rRNA Expression R-HSA-5250941,4/12,0.99999556
+Negative Regulation Of FGFR1 Signaling R-HSA-5654726,1/8,0.99999556
+Negative Regulation Of FGFR2 Signaling R-HSA-5654727,1/8,0.99999556
+Mitochondrial Translation Initiation R-HSA-5368286,2/6,0.99999556
+Mitochondrial Translation R-HSA-5368287,2/6,0.99999556
+Mitochondrial Translation Termination R-HSA-5419276,2/6,0.99999556
+Mitochondrial tRNA Aminoacylation R-HSA-379726,1/2,0.99999556
+Mitophagy R-HSA-5205647,1/5,0.99999556
+Mitotic Anaphase R-HSA-68882,1/42,0.99999556
+Mitotic G1 Phase And G1/S Transition R-HSA-453279,3/33,0.99999556
+Mitotic G2-G2/M Phases R-HSA-453274,2/30,0.99999556
+Mitotic Metaphase And Anaphase R-HSA-2555396,1/42,0.99999556
+Mitotic Prometaphase R-HSA-68877,3/29,0.99999556
+Mitotic Prophase R-HSA-68875,1/10,0.99999556
+NoRC Negatively Regulates rRNA Expression R-HSA-427413,3/11,0.99999556
+Nonhomologous End-Joining (NHEJ) R-HSA-5693571,1/2,0.99999556
+Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) R-HSA-975957,2/35,0.99999556
+Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956,2/34,0.99999556
+Norepinephrine Neurotransmitter Release Cycle R-HSA-181430,1/2,0.99999556
+MyD88 Dependent Cascade Initiated On Endosome R-HSA-975155,1/15,0.99999556
+MyD88-independent TLR4 Cascade R-HSA-166166,1/16,0.99999556
+MyD88:MAL(TIRAP) Cascade Initiated On Plasma Membrane R-HSA-166058,1/16,0.99999556
+N-Glycan Antennae Elongation R-HSA-975577,1/2,0.99999556
+N-glycan Antennae Elongation In medial/trans-Golgi R-HSA-975576,1/2,0.99999556
+N-glycan Trimming In ER And Calnexin/Calreticulin Cycle R-HSA-532668,1/6,0.99999556
+NCAM Signaling For Neurite Out-Growth R-HSA-375165,3/8,0.99999556
+NCAM1 Interactions R-HSA-419037,2/4,0.99999556
+NEP/NS2 Interacts With Cellular Export Machinery R-HSA-168333,1/7,0.99999556
+NGF-stimulated Transcription R-HSA-9031628,1/2,0.99999556
+NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947,1/10,0.99999556
+P75 NTR Receptor-Mediated Signaling R-HSA-193704,1/9,0.99999556
+PCP/CE Pathway R-HSA-4086400,1/16,0.99999556
+PERK Regulates Gene Expression R-HSA-381042,1/10,0.99999556
+PI Metabolism R-HSA-1483255,1/5,0.99999556
+PI-3K cascade:FGFR1 R-HSA-5654689,1/3,0.99999556
+Negative Regulation Of FGFR3 Signaling R-HSA-5654732,1/8,0.99999556
+Negative Regulation Of FGFR4 Signaling R-HSA-5654733,1/8,0.99999556
+Negative Regulation Of MAPK Pathway R-HSA-5675221,1/6,0.99999556
+Negative Regulation Of PI3K/AKT Network R-HSA-199418,2/8,0.99999556
+Nervous System Development R-HSA-9675108,8/71,0.99999556
+Netrin-1 Signaling R-HSA-373752,1/3,0.99999556
+Neuronal System R-HSA-112316,5/19,0.99999556
+Neurotoxicity Of Clostridium Toxins R-HSA-168799,1/1,0.99999556
+Neurotransmitter Receptors And Postsynaptic Signal Transmission R-HSA-112314,3/12,0.99999556
+Neurotransmitter Release Cycle R-HSA-112310,2/3,0.99999556
+Neutrophil Degranulation R-HSA-6798695,9/42,0.99999556
+"PTK6 Regulates RHO GTPases, RAS GTPase And MAP Kinases R-HSA-8849471",1/2,0.99999556
+Packaging Of Telomere Ends R-HSA-171306,1/3,0.99999556
+Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955,1/3,0.99999556
+Peptide Chain Elongation R-HSA-156902,2/32,0.99999556
+Peptide Hormone Metabolism R-HSA-2980736,5/7,0.99999556
+Notch-HLH Transcription Pathway R-HSA-350054,1/5,0.99999556
+Nuclear Events (Kinase And Transcription Factor Activation) R-HSA-198725,1/4,0.99999556
+Nuclear Receptor Transcription Pathway R-HSA-383280,2/4,0.99999556
+Nucleotide Biosynthesis R-HSA-8956320,1/3,0.99999556
+Nucleotide Excision Repair R-HSA-5696398,3/34,0.99999556
+Oncogene Induced Senescence R-HSA-2559585,1/6,0.99999556
+Oncogenic MAPK Signaling R-HSA-6802957,1/3,0.99999556
+Opioid Signaling R-HSA-111885,1/8,0.99999556
+Orc1 Removal From Chromatin R-HSA-68949,2/16,0.99999556
+Organelle Biogenesis And Maintenance R-HSA-1852241,5/32,0.99999556
+Other Interleukin Signaling R-HSA-449836,2/5,0.99999556
+"Plasma Lipoprotein Assembly, Remodeling, And Clearance R-HSA-174824",1/8,0.99999556
+Plasma Lipoprotein Remodeling R-HSA-8963899,1/1,0.99999556
+"Platelet Activation, Signaling And Aggregation R-HSA-76002",5/20,0.99999556
+Platelet Degranulation R-HSA-114608,3/8,0.99999556
+Polymerase Switching On C-strand Of Telomere R-HSA-174411,1/7,0.99999556
+PI-3K cascade:FGFR2 R-HSA-5654695,1/3,0.99999556
+PI-3K cascade:FGFR3 R-HSA-5654710,1/3,0.99999556
+PI-3K cascade:FGFR4 R-HSA-5654720,1/3,0.99999556
+PI3K Cascade R-HSA-109704,1/4,0.99999556
+PI3K/AKT Signaling In Cancer R-HSA-2219528,3/10,0.99999556
+"PI5P, PP2A And IER3 Regulate PI3K/AKT Signaling R-HSA-6811558",2/7,0.99999556
+PIP3 Activates AKT Signaling R-HSA-1257604,6/35,0.99999556
+PKMTs Methylate Histone Lysines R-HSA-3214841,2/2,0.99999556
+PPARA Activates Gene Expression R-HSA-1989781,1/14,0.99999556
+PRC2 Methylates Histones And DNA R-HSA-212300,1/1,0.99999556
+PTEN Regulation R-HSA-6807070,3/26,0.99999556
+Programmed Cell Death R-HSA-5357801,2/28,0.99999556
+Protein Folding R-HSA-391251,4/15,0.99999556
+Protein Localization R-HSA-9609507,1/21,0.99999556
+Purine Ribonucleoside Monophosphate Biosynthesis R-HSA-73817,1/3,0.99999556
+Pyroptosis R-HSA-5620971,1/7,0.99999556
+Phase 0 - Rapid Depolarisation R-HSA-5576892,1/4,0.99999556
+Phase I - Functionalization Of Compounds R-HSA-211945,2/7,0.99999556
+Phase II - Conjugation Of Compounds R-HSA-156580,1/3,0.99999556
+Phospholipase C-mediated Cascade: FGFR1 R-HSA-5654219,1/2,0.99999556
+Phospholipase C-mediated Cascade; FGFR2 R-HSA-5654221,1/2,0.99999556
+Phospholipase C-mediated Cascade; FGFR3 R-HSA-5654227,1/2,0.99999556
+Phospholipase C-mediated Cascade; FGFR4 R-HSA-5654228,1/2,0.99999556
+Phospholipid Metabolism R-HSA-1483257,5/11,0.99999556
+Phototransduction Cascade R-HSA-2514856,1/3,0.99999556
+Physiological Factors R-HSA-5578768,1/1,0.99999556
+Plasma Lipoprotein Assembly R-HSA-8963898,1/1,0.99999556
+RHO GTPases Activate CIT R-HSA-5625900,1/3,0.99999556
+RHO GTPases Activate Formins R-HSA-5663220,1/21,0.99999556
+RHO GTPases Activate KTN1 R-HSA-5625970,1/2,0.99999556
+RHO GTPases Activate WASPs And WAVEs R-HSA-5663213,1/9,0.99999556
+RHOA GTPase Cycle R-HSA-8980692,2/8,0.99999556
+Positive Epigenetic Regulation Of rRNA Expression R-HSA-5250913,1/10,0.99999556
+Post NMDA Receptor Activation Events R-HSA-438064,1/4,0.99999556
+Post-chaperonin Tubulin Folding Pathway R-HSA-389977,1/2,0.99999556
+Post-translational Modification: Synthesis Of GPI-anchored Proteins R-HSA-163125,1/2,0.99999556
+Post-translational Protein Modification R-HSA-597592,22/150,0.99999556
+Post-translational Protein Phosphorylation R-HSA-8957275,1/4,0.99999556
+Potential Therapeutics For SARS R-HSA-9679191,4/11,0.99999556
+Presynaptic Phase Of Homologous DNA Pairing And Strand Exchange R-HSA-5693616,1/3,0.99999556
+Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203,7/66,0.99999556
+Processing Of DNA Double-Strand Break Ends R-HSA-5693607,1/9,0.99999556
+Processive Synthesis On C-strand Of Telomere R-HSA-174414,1/4,0.99999556
+RNA Polymerase I Transcription R-HSA-73864,3/14,0.99999556
+RNA Polymerase I Transcription Termination R-HSA-73863,2/10,0.99999556
+RNA Polymerase II Pre-transcription Events R-HSA-674695,4/20,0.99999556
+RNA Polymerase II Transcribes snRNA Genes R-HSA-6807505,3/24,0.99999556
+RNA Polymerase II Transcription R-HSA-73857,20/117,0.99999556
+RA Biosynthesis Pathway R-HSA-5365859,1/3,0.99999556
+RAB GEFs Exchange GTP For GDP On RABs R-HSA-8876198,1/8,0.99999556
+RAB Geranylgeranylation R-HSA-8873719,2/9,0.99999556
+RAC1 GTPase Cycle R-HSA-9013149,1/8,0.99999556
+RAF Activation R-HSA-5673000,1/3,0.99999556
+RAF-independent MAPK1/3 Activation R-HSA-112409,1/2,0.99999556
+RAF/MAP Kinase Cascade R-HSA-5673001,3/22,0.99999556
+RAS Processing R-HSA-9648002,2/3,0.99999556
+RAS Signaling Downstream Of NF1 Loss-Of-Function Variants R-HSA-6802953,1/1,0.99999556
+RHO GTPase Cycle R-HSA-9012999,7/32,0.99999556
+RHO GTPase Effectors R-HSA-195258,4/36,0.99999556
+RUNX2 Regulates Bone Development R-HSA-8941326,1/4,0.99999556
+RUNX2 Regulates Chondrocyte Maturation R-HSA-8941284,1/1,0.99999556
+RUNX3 Regulates p14-ARF R-HSA-8951936,2/2,0.99999556
+Rab Regulation Of Trafficking R-HSA-9007101,3/12,0.99999556
+Rap1 Signaling R-HSA-392517,1/1,0.99999556
+RHOBTB GTPase Cycle R-HSA-9706574,1/8,0.99999556
+RHOBTB2 GTPase Cycle R-HSA-9013418,1/4,0.99999556
+RHOC GTPase Cycle R-HSA-9013106,1/4,0.99999556
+RHOF GTPase Cycle R-HSA-9035034,1/3,0.99999556
+RHOG GTPase Cycle R-HSA-9013408,1/5,0.99999556
+RHOQ GTPase Cycle R-HSA-9013406,1/5,0.99999556
+RMTs Methylate Histone Arginines R-HSA-3214858,1/3,0.99999556
+RNA Pol II CTD Phosphorylation And Interaction With CE R-HSA-77075,2/10,0.99999556
+RNA Polymerase I Promoter Clearance R-HSA-73854,3/14,0.99999556
+RNA Polymerase I Promoter Escape R-HSA-73772,2/11,0.99999556
+RNA Polymerase I Transcription Initiation R-HSA-73762,3/14,0.99999556
+Regulation Of IFNA/IFNB Signaling R-HSA-912694,1/3,0.99999556
+Regulation Of IGF Transport And Uptake By IGFBPs R-HSA-381426,2/5,0.99999556
+Regulation Of Insulin Secretion R-HSA-422356,2/9,0.99999556
+Regulation Of Lipid Metabolism By PPARalpha R-HSA-400206,1/14,0.99999556
+Regulation Of Ornithine Decarboxylase (ODC) R-HSA-350562,1/8,0.99999556
+RNA Polymerase III Abortive And Retractive Initiation R-HSA-749476,3/12,0.99999556
+RNA Polymerase III Transcription Initiation From Type 1 Promoter R-HSA-76061,2/11,0.99999556
+RNA Polymerase III Transcription Initiation From Type 2 Promoter R-HSA-76066,2/11,0.99999556
+RNA Polymerase III Transcription Initiation From Type 3 Promoter R-HSA-76071,1/9,0.99999556
+RNA Polymerase III Transcription Initiation R-HSA-76046,3/12,0.99999556
+RND1 GTPase Cycle R-HSA-9696273,1/2,0.99999556
+RND2 GTPase Cycle R-HSA-9696270,1/2,0.99999556
+ROS And RNS Production In Phagocytes R-HSA-1222556,2/4,0.99999556
+RUNX1 Interacts With Co-Factors Whose Precise Effect On RUNX1 Targets Is Not Known R-HSA-8939243,2/3,0.99999556
+RUNX1 Regulates Genes Involved In Megakaryocyte Differentiation And Platelet Function R-HSA-8936459,1/2,0.99999556
+RUNX1 Regulates Transcription Of Genes Involved In Differentiation Of HSCs R-HSA-8939236,1/12,0.99999556
+Removal Of Aminoterminal Propeptides From Gamma-Carboxylated Proteins R-HSA-159782,1/1,0.99999556
+Removal Of Flap Intermediate From C-strand R-HSA-174437,1/4,0.99999556
+Reproduction R-HSA-1474165,2/11,0.99999556
+Resolution Of D-Loop Structures R-HSA-5693537,1/2,0.99999556
+Resolution Of D-loop Structures Thru Holliday Junction Intermediates R-HSA-5693568,1/2,0.99999556
+Ras Activation Upon Ca2+ Influx Thru NMDA Receptor R-HSA-442982,1/2,0.99999556
+Receptor Mediated Mitophagy R-HSA-8934903,1/1,0.99999556
+Recruitment And ATM-mediated Phosphorylation Of Repair And Signal Proteins At DNA Double Strand Breaks R-HSA-5693565,1/6,0.99999556
+Recruitment Of NuMA To Mitotic Centrosomes R-HSA-380320,1/10,0.99999556
+Recycling Of eIF2:GDP R-HSA-72731,3/6,0.99999556
+Regulated Necrosis R-HSA-5218859,1/13,0.99999556
+Regulation Of Actin Dynamics For Phagocytic Cup Formation R-HSA-2029482,1/10,0.99999556
+Regulation Of Cholesterol Biosynthesis By SREBP (SREBF) R-HSA-1655829,1/9,0.99999556
+Regulation Of Complement Cascade R-HSA-977606,1/1,0.99999556
+Regulation Of Expression Of SLITs And ROBOs R-HSA-9010553,2/44,0.99999556
+Regulation Of HSF1-mediated Heat Shock Response R-HSA-3371453,2/11,0.99999556
+S Phase R-HSA-69242,3/35,0.99999556
+SARS-CoV Infections R-HSA-9679506,7/50,0.99999556
+SARS-CoV-2 Activates/Modulates Innate And Adaptive Immune Responses R-HSA-9705671,2/10,0.99999556
+SARS-CoV-2 Infection R-HSA-9694516,4/40,0.99999556
+SARS-CoV-2 Modulates Host Translation Machinery R-HSA-9754678,1/18,0.99999556
+Regulation Of PLK1 Activity At G2/M Transition R-HSA-2565942,1/15,0.99999556
+Regulation Of PTEN Gene Transcription R-HSA-8943724,2/13,0.99999556
+Regulation Of PTEN Stability And Activity R-HSA-8948751,1/13,0.99999556
+Regulation Of RAS By GAPs R-HSA-5658442,1/11,0.99999556
+Regulation Of TLR By Endogenous Ligand R-HSA-5686938,1/2,0.99999556
+Regulation Of TP53 Activity R-HSA-5633007,5/19,0.99999556
+Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758,1/3,0.99999556
+Regulation Of TP53 Activity Thru Phosphorylation R-HSA-6804756,2/11,0.99999556
+Regulation Of TP53 Degradation R-HSA-6804757,2/8,0.99999556
+Regulation Of TP53 Expression And Degradation R-HSA-6806003,2/8,0.99999556
+Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements R-HSA-450531,1/19,0.99999556
+SLC-mediated Transmembrane Transport R-HSA-425407,5/10,0.99999556
+SOS-mediated Signaling R-HSA-112412,1/2,0.99999556
+SRP-dependent Cotranslational Protein Targeting To Membrane R-HSA-1799339,3/44,0.99999556
+SUMO E3 Ligases SUMOylate Target Proteins R-HSA-3108232,4/23,0.99999556
+SUMOylation Of Chromatin Organization Proteins R-HSA-4551638,1/6,0.99999556
+Resolution Of D-loop Structures Thru Synthesis-Dependent Strand Annealing (SDSA) R-HSA-5693554,1/2,0.99999556
+Resolution Of Sister Chromatid Cohesion R-HSA-2500257,1/22,0.99999556
+Respiratory Electron Transport R-HSA-611105,2/5,0.99999556
+"Respiratory Electron Transport, ATP Synthesis By Chemiosmotic Coupling, Heat Production By Uncoupling Proteins R-HSA-163200",2/7,0.99999556
+Response Of EIF2AK1 (HRI) To Heme Deficiency R-HSA-9648895,1/3,0.99999556
+Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012,3/35,0.99999556
+Response Of Mtb To Phagocytosis R-HSA-9637690,2/10,0.99999556
+Response To Elevated Platelet Cytosolic Ca2+ R-HSA-76005,4/9,0.99999556
+Retrograde Transport At Trans-Golgi-Network R-HSA-6811440,2/9,0.99999556
+Ribosomal Scanning And Start Codon Recognition R-HSA-72702,2/23,0.99999556
+Role Of Second Messengers In Netrin-1 Signaling R-HSA-418890,1/1,0.99999556
+Separation Of Sister Chromatids R-HSA-2467813,1/32,0.99999556
+Serotonin Neurotransmitter Release Cycle R-HSA-181429,1/2,0.99999556
+Signal Transduction By L1 R-HSA-445144,1/3,0.99999556
+Signaling By Activated Point Mutants Of FGFR1 R-HSA-1839122,1/2,0.99999556
+Signaling By Activin R-HSA-1502540,1/2,0.99999556
+SARS-CoV-2-host Interactions R-HSA-9705683,3/29,0.99999556
+SHC-mediated cascade:FGFR1 R-HSA-5654688,2/4,0.99999556
+SHC-mediated cascade:FGFR2 R-HSA-5654699,2/4,0.99999556
+SHC-mediated cascade:FGFR3 R-HSA-5654704,2/4,0.99999556
+SHC-mediated cascade:FGFR4 R-HSA-5654719,2/4,0.99999556
+SHC-related Events Triggered By IGF1R R-HSA-2428933,1/2,0.99999556
+SHC1 Events In EGFR Signaling R-HSA-180336,1/2,0.99999556
+SHC1 Events In ERBB2 Signaling R-HSA-1250196,1/2,0.99999556
+SHC1 Events In ERBB4 Signaling R-HSA-1250347,1/2,0.99999556
+SIRT1 Negatively Regulates rRNA Expression R-HSA-427359,1/3,0.99999556
+SLC Transporter Disorders R-HSA-5619102,1/7,0.99999556
+Signaling By Erythropoietin R-HSA-9006335,1/4,0.99999556
+Signaling By FGFR In Disease R-HSA-1226099,2/15,0.99999556
+Signaling By FGFR R-HSA-190236,2/18,0.99999556
+Signaling By FGFR1 In Disease R-HSA-5655302,2/7,0.99999556
+Signaling By FGFR1 R-HSA-5654736,2/9,0.99999556
+SUMOylation Of DNA Damage Response And Repair Proteins R-HSA-3108214,1/10,0.99999556
+SUMOylation Of DNA Methylation Proteins R-HSA-4655427,1/1,0.99999556
+SUMOylation Of Intracellular Receptors R-HSA-4090294,2/4,0.99999556
+SUMOylation R-HSA-2990846,4/23,0.99999556
+Selective Autophagy R-HSA-9663891,2/14,0.99999556
+Selenoamino Acid Metabolism R-HSA-2408522,2/32,0.99999556
+Selenocysteine Synthesis R-HSA-2408557,2/32,0.99999556
+Sensory Perception R-HSA-9709957,5/18,0.99999556
+Sensory Processing Of Sound By Inner Hair Cells Of Cochlea R-HSA-9662360,4/5,0.99999556
+Sensory Processing Of Sound By Outer Hair Cells Of Cochlea R-HSA-9662361,2/2,0.99999556
+Sensory Processing Of Sound R-HSA-9659379,4/5,0.99999556
+Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948,1/2,0.99999556
+Signaling By Insulin Receptor R-HSA-74752,4/10,0.99999556
+Signaling By Interleukins R-HSA-449147,6/40,0.99999556
+Signaling By KIT In Disease R-HSA-9669938,1/3,0.99999556
+Signaling By MET R-HSA-6806834,2/12,0.99999556
+Signaling By B Cell Receptor (BCR) R-HSA-983705,3/20,0.99999556
+Signaling By BRAF And RAF1 Fusions R-HSA-6802952,1/3,0.99999556
+Signaling By CSF3 (G-CSF) R-HSA-9674555,2/10,0.99999556
+Signaling By EGFR In Cancer R-HSA-1643713,1/5,0.99999556
+Signaling By EGFR R-HSA-177929,1/8,0.99999556
+Signaling By ERBB2 ECD Mutants R-HSA-9665348,1/2,0.99999556
+Signaling By ERBB2 In Cancer R-HSA-1227990,1/2,0.99999556
+Signaling By ERBB2 KD Mutants R-HSA-9664565,1/2,0.99999556
+Signaling By ERBB2 R-HSA-1227986,1/7,0.99999556
+Signaling By ERBB2 TMD/JMD Mutants R-HSA-9665686,1/2,0.99999556
+Signaling By ERBB4 R-HSA-1236394,1/9,0.99999556
+Signaling By PDGFRA Extracellular Domain Mutants R-HSA-9673770,1/3,0.99999556
+Signaling By RAF1 Mutants R-HSA-9656223,1/3,0.99999556
+Signaling By ROBO Receptors R-HSA-376176,2/47,0.99999556
+Signaling By Receptor Tyrosine Kinases R-HSA-9006934,8/52,0.99999556
+Signaling By Retinoic Acid R-HSA-5362517,1/5,0.99999556
+Signaling By FGFR2 IIIa TM R-HSA-8851708,1/9,0.99999556
+Signaling By FGFR2 In Disease R-HSA-5655253,2/12,0.99999556
+Signaling By FGFR2 R-HSA-5654738,2/18,0.99999556
+Signaling By FGFR3 In Disease R-HSA-5655332,2/4,0.99999556
+Signaling By FGFR3 R-HSA-5654741,2/9,0.99999556
+Signaling By FGFR4 In Disease R-HSA-5655291,1/2,0.99999556
+Signaling By FGFR4 R-HSA-5654743,2/9,0.99999556
+Signaling By FLT3 Fusion Proteins R-HSA-9703465,1/3,0.99999556
+Signaling By FLT3 ITD And TKD Mutants R-HSA-9703648,1/3,0.99999556
+Signaling By GPCR R-HSA-372790,5/23,0.99999556
+Signaling By Hedgehog R-HSA-5358351,2/15,0.99999556
+Sphingolipid Metabolism R-HSA-428157,1/4,0.99999556
+Stimuli-sensing Channels R-HSA-2672351,1/5,0.99999556
+Suppression Of Apoptosis R-HSA-9635465,1/2,0.99999556
+Surfactant Metabolism R-HSA-5683826,1/2,0.99999556
+Switching Of Origins To A Post-Replicative State R-HSA-69052,2/17,0.99999556
+Signaling By NODAL R-HSA-1181150,1/2,0.99999556
+Signaling By NOTCH R-HSA-157118,1/21,0.99999556
+Signaling By NOTCH1 R-HSA-1980143,1/10,0.99999556
+Signaling By NTRK1 (TRKA) R-HSA-187037,2/11,0.99999556
+Signaling By NTRK2 (TRKB) R-HSA-9006115,1/2,0.99999556
+Signaling By NTRK3 (TRKC) R-HSA-9034015,1/2,0.99999556
+Signaling By NTRKs R-HSA-166520,2/11,0.99999556
+Signaling By Non-Receptor Tyrosine Kinases R-HSA-9006927,1/5,0.99999556
+Signaling By Nuclear Receptors R-HSA-9006931,2/30,0.99999556
+Signaling By PDGF R-HSA-186797,2/6,0.99999556
+Signaling By PDGFR In Disease R-HSA-9671555,1/3,0.99999556
+TAK1-dependent IKK And NF-kappa-B Activation R-HSA-445989,1/9,0.99999556
+TBC/RABGAPs R-HSA-8854214,2/7,0.99999556
+TCF Dependent Signaling In Response To WNT R-HSA-201681,1/15,0.99999556
+TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,1/9,0.99999556
+TP53 Regulates Metabolic Genes R-HSA-5628897,2/13,0.99999556
+Signaling By Rho GTPases R-HSA-194315,9/59,0.99999556
+"Signaling By Rho GTPases, Miro GTPases And RHOBTB3 R-HSA-9716542",9/59,0.99999556
+Signaling By SCF-KIT R-HSA-1433557,1/4,0.99999556
+Signaling By TGF-beta Receptor Complex R-HSA-170834,2/15,0.99999556
+Signaling By TGFB Family Members R-HSA-9006936,3/16,0.99999556
+Signaling By Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R) R-HSA-2404192,2/5,0.99999556
+Signaling By VEGF R-HSA-194138,2/10,0.99999556
+Signaling By WNT R-HSA-195721,3/29,0.99999556
+Signaling To ERKs R-HSA-187687,1/4,0.99999556
+Signaling To RAS R-HSA-167044,1/2,0.99999556
+Sphingolipid De Novo Biosynthesis R-HSA-1660661,1/2,0.99999556
+Toll Like Receptor 7/8 (TLR7/8) Cascade R-HSA-168181,1/15,0.99999556
+Toll Like Receptor 9 (TLR9) Cascade R-HSA-168138,1/15,0.99999556
+Toll-like Receptor Cascades R-HSA-168898,1/19,0.99999556
+Toxicity Of Botulinum Toxin Type D (botD) R-HSA-5250955,1/1,0.99999556
+Toxicity Of Botulinum Toxin Type F (botF) R-HSA-5250981,1/1,0.99999556
+Synthesis Of Bile Acids And Bile Salts R-HSA-192105,1/4,0.99999556
+Synthesis Of DNA R-HSA-69239,2/27,0.99999556
+Synthesis Of PC R-HSA-1483191,1/2,0.99999556
+Synthesis Of PG R-HSA-1483148,1/1,0.99999556
+Synthesis Of PI R-HSA-1483226,1/1,0.99999556
+Synthesis Of PIPs At Plasma Membrane R-HSA-1660499,1/4,0.99999556
+Synthesis Of Substrates In N-glycan Biosythesis R-HSA-446219,1/6,0.99999556
+Synthesis Of diphthamide-EEF2 R-HSA-5358493,1/2,0.99999556
+"Synthesis, Secretion, And Deacylation Of Ghrelin R-HSA-422085",1/2,0.99999556
+"Synthesis, Secretion, And Inactivation Of Glucagon-like Peptide-1 (GLP-1) R-HSA-381771",1/2,0.99999556
+"Synthesis, Secretion, And Inactivation Of Glucose-dependent Insulinotropic Polypeptide (GIP) R-HSA-400511",1/2,0.99999556
+Translation Initiation Complex Formation R-HSA-72649,2/23,0.99999556
+Translation R-HSA-72766,9/67,0.99999556
+Translesion Synthesis By POLI R-HSA-5656121,1/6,0.99999556
+Translesion Synthesis By POLK R-HSA-5655862,1/6,0.99999556
+Translesion Synthesis By REV1 R-HSA-110312,1/6,0.99999556
+TP53 Regulates Transcription Of DNA Repair Genes R-HSA-6796648,3/13,0.99999556
+TRAF6 Mediated Induction Of NFkB And MAP Kinases Upon TLR7/8 Or 9 Activation R-HSA-975138,1/15,0.99999556
+TRAF6 Mediated NF-kB Activation R-HSA-933542,1/2,0.99999556
+TRP Channels R-HSA-3295583,1/1,0.99999556
+Telomere C-strand (Lagging Strand) Synthesis R-HSA-174417,1/8,0.99999556
+Telomere C-strand Synthesis Initiation R-HSA-174430,1/6,0.99999556
+Telomere Extension By Telomerase R-HSA-171319,1/3,0.99999556
+Telomere Maintenance R-HSA-157579,2/16,0.99999556
+Tie2 Signaling R-HSA-210993,1/2,0.99999556
+Toll Like Receptor 3 (TLR3) Cascade R-HSA-168164,1/17,0.99999556
+Toll Like Receptor 4 (TLR4) Cascade R-HSA-166016,1/18,0.99999556
+"Transport Of Vitamins, Nucleosides, And Related Molecules R-HSA-425397",3/3,0.99999556
+Transport To Golgi And Subsequent Modification R-HSA-948021,4/33,0.99999556
+Triglyceride Catabolism R-HSA-163560,1/1,0.99999556
+Triglyceride Metabolism R-HSA-8979227,1/1,0.99999556
+"Tristetraprolin (TTP, ZFP36) Binds And Destabilizes mRNA R-HSA-450513",1/5,0.99999556
+Transcription Of HIV Genome R-HSA-167172,3/19,0.99999556
+Transcription-Coupled Nucleotide Excision Repair (TC-NER) R-HSA-6781827,2/28,0.99999556
+Transcriptional Activation Of Mitochondrial Biogenesis R-HSA-2151201,1/9,0.99999556
+Transcriptional Activity Of SMAD2/SMAD3:SMAD4 Heterotrimer R-HSA-2173793,1/8,0.99999556
+Transcriptional Regulation By E2F6 R-HSA-8953750,1/3,0.99999556
+Transcriptional Regulation By RUNX1 R-HSA-8878171,4/19,0.99999556
+Transcriptional Regulation By RUNX2 R-HSA-8878166,1/17,0.99999556
+Transcriptional Regulation By RUNX3 R-HSA-8878159,2/14,0.99999556
+Transcriptional Regulation By TP53 R-HSA-3700989,9/52,0.99999556
+Transcriptional Regulation Of White Adipocyte Differentiation R-HSA-381340,3/14,0.99999556
+Transferrin Endocytosis And Recycling R-HSA-917977,2/4,0.99999556
+Viral Messenger RNA Synthesis R-HSA-168325,1/13,0.99999556
+Viral mRNA Translation R-HSA-192823,3/34,0.99999556
+Virus Assembly And Release R-HSA-168268,1/2,0.99999556
+Visual Phototransduction R-HSA-2187338,1/9,0.99999556
+Vitamins R-HSA-211916,1/1,0.99999556
+Translesion Synthesis By Y Family DNA Polymerases Bypasses Lesions On DNA Template R-HSA-110313,1/9,0.99999556
+Translocation Of SLC2A4 (GLUT4) To Plasma Membrane R-HSA-1445148,6/11,0.99999556
+Transmission Across Chemical Synapses R-HSA-112315,5/16,0.99999556
+Transport And Synthesis Of PAPS R-HSA-174362,1/1,0.99999556
+"Transport Of Bile Salts And Organic Acids, Metal Ions And Amine Compounds R-HSA-425366",1/2,0.99999556
+Transport Of Gamma-Carboxylated Protein Precursors From Endoplasmic Reticulum To Golgi Apparatus R-HSA-159763,1/1,0.99999556
+Transport Of Inorganic Cations/Anions And Amino Acids/Oligopeptides R-HSA-425393,1/3,0.99999556
+Transport Of Nucleosides And Free Purine And Pyrimidine Bases Across Plasma Membrane R-HSA-83936,1/1,0.99999556
+Transport Of Nucleotide Sugars R-HSA-727802,2/2,0.99999556
+Transport Of Ribonucleoproteins Into Host Nucleus R-HSA-168271,1/7,0.99999556
+Transport Of Small Molecules R-HSA-382551,12/43,0.99999556
+rRNA Processing R-HSA-72312,4/59,0.99999556
+tRNA Aminoacylation R-HSA-379724,1/4,0.99999556
+tRNA Modification In Nucleus And Cytosol R-HSA-6782315,2/7,0.99999556
+tRNA Processing In Mitochondrion R-HSA-6785470,1/1,0.99999556
+tRNA Processing In Nucleus R-HSA-6784531,1/6,0.99999556
+UCH Proteinases R-HSA-5689603,1/19,0.99999556
+Ubiquinol Biosynthesis R-HSA-2142789,1/1,0.99999556
+Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444,1/18,0.99999556
+Unfolded Protein Response (UPR) R-HSA-381119,1/17,0.99999556
+Unwinding Of DNA R-HSA-176974,2/6,0.99999556
+Uptake And Actions Of Bacterial Toxins R-HSA-5339562,1/4,0.99999556
+VEGFA-VEGFR2 Pathway R-HSA-4420097,2/10,0.99999556
+VEGFR2 Mediated Cell Proliferation R-HSA-5218921,1/5,0.99999556
+VEGFR2 Mediated Vascular Permeability R-HSA-5218920,1/4,0.99999556
+Vasopressin Regulates Renal Water Homeostasis Via Aquaporins R-HSA-432040,1/2,0.99999556
+Vesicle-mediated Transport R-HSA-5653656,14/97,0.99999556
+"Formation Of Ternary Complex, And Subsequently, 43S Complex R-HSA-72695",2/21,0.99999556
+G Alpha (12/13) Signaling Events R-HSA-416482,1/4,0.99999556
+G Alpha (I) Signaling Events R-HSA-418594,1/12,0.99999556
+G Alpha (Q) Signaling Events R-HSA-416476,2/7,0.99999556
+G1/S Transition R-HSA-69206,3/31,0.99999556
+FGFR2 Ligand Binding And Activation R-HSA-190241,1/2,0.99999556
+FGFR2 Mutant Receptor Activation R-HSA-1839126,1/10,0.99999556
+FGFR2b Ligand Binding And Activation R-HSA-190377,1/1,0.99999556
+FGFR2c Ligand Binding And Activation R-HSA-190375,1/2,0.99999556
+FGFR3 Ligand Binding And Activation R-HSA-190239,1/2,0.99999556
+FGFR3 Mutant Receptor Activation R-HSA-2033514,1/2,0.99999556
+FGFR3b Ligand Binding And Activation R-HSA-190371,1/1,0.99999556
+FGFR4 Ligand Binding And Activation R-HSA-190322,1/2,0.99999556
+FLT3 Signaling In Disease R-HSA-9682385,1/6,0.99999556
+FLT3 Signaling R-HSA-9607240,1/6,0.99999556
+FRS-mediated FGFR1 Signaling R-HSA-5654693,2/4,0.99999556
+VxPx Cargo-Targeting To Cilium R-HSA-5620916,3/4,0.99999556
+WNT Mediated Activation Of DVL R-HSA-201688,1/1,0.99999556
+"mRNA Activation Upon Binding Of Cap-Binding Complex And eIFs, Subsequent Binding To 43S R-HSA-72662",2/23,0.99999556
+mRNA Capping R-HSA-72086,2/11,0.99999556
+mRNA Decay By 5 To 3 Exoribonuclease R-HSA-430039,2/5,0.99999556
+mRNA Splicing - Major Pathway R-HSA-72163,6/56,0.99999556
+mRNA Splicing - Minor Pathway R-HSA-72165,2/20,0.99999556
+mRNA Splicing R-HSA-72172,6/58,0.99999556
+p38MAPK Events R-HSA-171007,1/1,0.99999556
+rRNA Processing In Mitochondrion R-HSA-8868766,1/2,0.99999556
+rRNA Processing In Nucleus And Cytosol R-HSA-8868773,3/57,0.99999556
+tRNA Processing R-HSA-72306,3/13,0.99999556
+trans-Golgi Network Vesicle Budding R-HSA-199992,3/12,0.99999556
+vRNP Assembly R-HSA-192905,1/2,0.99999556
+FRS-mediated FGFR2 Signaling R-HSA-5654700,2/4,0.99999556
+FRS-mediated FGFR3 Signaling R-HSA-5654706,2/4,0.99999556
+FRS-mediated FGFR4 Signaling R-HSA-5654712,2/4,0.99999556
+Factors Involved In Megakaryocyte Development And Platelet Production R-HSA-983231,1/4,0.99999556
+Fatty Acid Metabolism R-HSA-8978868,1/9,0.99999556
+Epigenetic Regulation Of Gene Expression R-HSA-212165,5/16,0.99999556
+Erythropoietin Activates RAS R-HSA-9027284,1/3,0.99999556
+Estrogen-stimulated Signaling Thru PRKCZ R-HSA-9634635,1/3,0.99999556
+Ethanol Oxidation R-HSA-71384,1/1,0.99999556
+Eukaryotic Translation Elongation R-HSA-156842,2/32,0.99999556
+Eukaryotic Translation Termination R-HSA-72764,2/32,0.99999556
+Export Of Viral Ribonucleoproteins From Nucleus R-HSA-168274,1/7,0.99999556
+Extension Of Telomeres R-HSA-180786,1/8,0.99999556
+Extra-nuclear Estrogen Signaling R-HSA-9009391,1/7,0.99999556
+Extracellular Matrix Organization R-HSA-1474244,3/14,0.99999556
+FCERI Mediated MAPK Activation R-HSA-2871796,1/4,0.99999556
+FCGR3A-mediated Phagocytosis R-HSA-9664422,1/9,0.99999556
+FGFR1 Ligand Binding And Activation R-HSA-190242,1/2,0.99999556
+FGFR1 Mutant Receptor Activation R-HSA-1839124,1/6,0.99999556
+FGFR1b Ligand Binding And Activation R-HSA-190370,1/1,0.99999556
+FGFR1c Ligand Binding And Activation R-HSA-190373,1/2,0.99999556
+Downstream Signaling Of Activated FGFR4 R-HSA-5654716,2/4,0.99999556
+Drug ADME R-HSA-9748784,1/2,0.99999556
+Dual Incision In GG-NER R-HSA-5696400,1/10,0.99999556
+Dual Incision In TC-NER R-HSA-6782135,2/21,0.99999556
+ECM Proteoglycans R-HSA-3000178,1/3,0.99999556
+EGFR Transactivation By Gastrin R-HSA-2179392,1/2,0.99999556
+EML4 And NUDC In Mitotic Spindle Formation R-HSA-9648025,1/18,0.99999556
+ER Quality Control Compartment (ERQC) R-HSA-901032,1/6,0.99999556
+ER To Golgi Anterograde Transport R-HSA-199977,3/31,0.99999556
+ER-Phagosome Pathway R-HSA-1236974,1/15,0.99999556
+ERCC6 (CSB) And EHMT2 (G9a) Positively Regulate rRNA Expression R-HSA-427389,1/3,0.99999556
+ESR-mediated Signaling R-HSA-8939211,1/24,0.99999556
+Early Phase Of HIV Life Cycle R-HSA-162594,1/2,0.99999556
+Eicosanoid Ligand-Binding Receptors R-HSA-391903,1/1,0.99999556
+Endosomal Sorting Complex Required For Transport (ESCRT) R-HSA-917729,1/11,0.99999556
+Entry Of Influenza Virion Into Host Cell Via Endocytosis R-HSA-168275,1/2,0.99999556
+Diseases Of DNA Repair R-HSA-9675135,2/4,0.99999556
+Diseases Of Metabolism R-HSA-5668914,1/16,0.99999556
+Diseases Of Mismatch Repair (MMR) R-HSA-5423599,1/1,0.99999556
+Diseases Of Mitotic Cell Cycle R-HSA-9675126,1/4,0.99999556
+Diseases Of Programmed Cell Death R-HSA-9645723,2/6,0.99999556
+Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202,6/49,0.99999556
+Disinhibition Of SNARE Formation R-HSA-114516,1/1,0.99999556
+Disorders Of Transmembrane Transporters R-HSA-5619115,2/19,0.99999556
+Dopamine Neurotransmitter Release Cycle R-HSA-212676,1/2,0.99999556
+Downregulation Of SMAD2/3:SMAD4 Transcriptional Activity R-HSA-2173795,1/7,0.99999556
+Downregulation Of TGF-beta Receptor Signaling R-HSA-2173788,1/6,0.99999556
+Downstream Signal Transduction R-HSA-186763,1/5,0.99999556
+Downstream Signaling Events Of B Cell Receptor (BCR) R-HSA-1168372,2/15,0.99999556
+Downstream Signaling Of Activated FGFR1 R-HSA-5654687,2/4,0.99999556
+Downstream Signaling Of Activated FGFR2 R-HSA-5654696,2/4,0.99999556
+Downstream Signaling Of Activated FGFR3 R-HSA-5654708,2/4,0.99999556
+Death Receptor Signaling R-HSA-73887,1/11,0.99999556
+Defective CFTR Causes Cystic Fibrosis R-HSA-5678895,1/12,0.99999556
+Defective HDR Thru Homologous Recombination (HRR) Due To BRCA1 Loss-Of-Function R-HSA-9701192,1/2,0.99999556
+Defective Homologous Recombination Repair (HRR) Due To BRCA2 Loss Of Function R-HSA-9701190,1/3,0.99999556
+Defective Intrinsic Pathway For Apoptosis R-HSA-9734009,1/2,0.99999556
+Defective Pyroptosis R-HSA-9710421,1/4,0.99999556
+Degradation Of Extracellular Matrix R-HSA-1474228,2/8,0.99999556
+Deposition Of New CENPA-containing Nucleosomes At Centromere R-HSA-606279,2/3,0.99999556
+Detoxification Of Reactive Oxygen Species R-HSA-3299685,2/2,0.99999556
+Deubiquitination R-HSA-5688426,2/31,0.99999556
+Developmental Biology R-HSA-1266738,13/108,0.99999556
+Digestion And Absorption R-HSA-8963743,1/1,0.99999556
+Digestion Of Dietary Carbohydrate R-HSA-189085,1/1,0.99999556
+Digestion R-HSA-8935690,1/1,0.99999556
+Disease R-HSA-1643685,32/196,0.99999556
+Diseases Associated With TLR Signaling Cascade R-HSA-5602358,1/4,0.99999556
+Cytosolic Sulfonation Of Small Molecules R-HSA-156584,1/1,0.99999556
+DAP12 Interactions R-HSA-2172127,1/3,0.99999556
+DAP12 Signaling R-HSA-2424491,1/2,0.99999556
+DARPP-32 Events R-HSA-180024,1/3,0.99999556
+DDX58/IFIH1-mediated Induction Of Interferon-Alpha/Beta R-HSA-168928,1/7,0.99999556
+DNA Damage Bypass R-HSA-73893,1/10,0.99999556
+DNA Damage Recognition In GG-NER R-HSA-5696394,1/15,0.99999556
+DNA Damage/Telomere Stress Induced Senescence R-HSA-2559586,3/5,0.99999556
+DNA Double Strand Break Response R-HSA-5693606,1/6,0.99999556
+DNA Double-Strand Break Repair R-HSA-5693532,1/14,0.99999556
+DNA Methylation R-HSA-5334118,1/2,0.99999556
+DNA Repair R-HSA-73894,7/49,0.99999556
+DNA Replication Pre-Initiation R-HSA-69002,2/24,0.99999556
+DNA Replication R-HSA-69306,2/28,0.99999556
+DNA Strand Elongation R-HSA-69190,2/10,0.99999556
+Deadenylation-dependent mRNA Decay R-HSA-429914,2/17,0.99999556
+Constitutive Signaling By AKT1 E17K In Cancer R-HSA-5674400,1/4,0.99999556
+Constitutive Signaling By Aberrant PI3K In Cancer R-HSA-2219530,2/5,0.99999556
+Constitutive Signaling By EGFRvIII R-HSA-5637810,1/2,0.99999556
+Constitutive Signaling By Ligand-Responsive EGFR Cancer Variants R-HSA-1236382,1/5,0.99999556
+Constitutive Signaling By NOTCH1 HD+PEST Domain Mutants R-HSA-2894862,1/10,0.99999556
+Constitutive Signaling By Overexpressed ERBB2 R-HSA-9634285,1/2,0.99999556
+Cooperation Of PDCL (PhLP1) And TRiC/CCT In G-protein Beta Folding R-HSA-6814122,1/7,0.99999556
+Costimulation By CD28 Family R-HSA-388841,1/6,0.99999556
+Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,1/6,0.99999556
+Cyclin A:Cdk2-associated Events At S Phase Entry R-HSA-69656,1/17,0.99999556
+Cyclin D Associated Events In G1 R-HSA-69231,1/9,0.99999556
+Cyclin E Associated Events During G1/S Transition R-HSA-69202,1/17,0.99999556
+Cytochrome P450 - Arranged By Substrate Type R-HSA-211897,1/6,0.99999556
+Cytokine Signaling In Immune System R-HSA-1280215,7/55,0.99999556
+Cytoprotection By HMOX1 R-HSA-9707564,2/8,0.99999556
+Cytosolic Iron-Sulfur Cluster Assembly R-HSA-2564830,2/2,0.99999556
+Cilium Assembly R-HSA-5617833,4/19,0.99999556
+Circadian Clock R-HSA-400253,1/11,0.99999556
+Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,2/12,0.99999556
+Class A/1 (Rhodopsin-like Receptors) R-HSA-373076,1/5,0.99999556
+Class B/2 (Secretin Family Receptors) R-HSA-373080,1/2,0.99999556
+Class I MHC Mediated Antigen Processing And Presentation R-HSA-983169,4/36,0.99999556
+Clathrin-mediated Endocytosis R-HSA-8856828,1/30,0.99999556
+Cleavage Of Damaged Purine R-HSA-110331,1/3,0.99999556
+Cleavage Of Damaged Pyrimidine R-HSA-110329,1/3,0.99999556
+Collagen Biosynthesis And Modifying Enzymes R-HSA-1650814,2/4,0.99999556
+Collagen Chain Trimerization R-HSA-8948216,1/2,0.99999556
+Collagen Degradation R-HSA-1442490,1/2,0.99999556
+Collagen Formation R-HSA-1474290,2/4,0.99999556
+Common Pathway Of Fibrin Clot Formation R-HSA-140875,1/1,0.99999556
+Complement Cascade R-HSA-166658,1/1,0.99999556
+Condensation Of Prometaphase Chromosomes R-HSA-2514853,1/2,0.99999556
+Cell Cycle R-HSA-1640170,12/96,0.99999556
+"Cell Cycle, Mitotic R-HSA-69278",8/80,0.99999556
+"Cell Death Signaling Via NRAGE, NRIF And NADE R-HSA-204998",1/7,0.99999556
+Cell Recruitment (Pro-Inflammatory Response) R-HSA-9664424,1/1,0.99999556
+Cell Surface Interactions At Vascular Wall R-HSA-202733,3/6,0.99999556
+Cellular Response To Chemical Stress R-HSA-9711123,5/23,0.99999556
+Cellular Response To Heat Stress R-HSA-3371556,2/15,0.99999556
+Cellular Response To Starvation R-HSA-9711097,4/45,0.99999556
+Cellular Responses To Stimuli R-HSA-8953897,15/114,0.99999556
+Cellular Responses To Stress R-HSA-2262752,15/113,0.99999556
+Cellular Senescence R-HSA-2559583,4/13,0.99999556
+Centrosome Maturation R-HSA-380287,1/10,0.99999556
+Chaperonin-mediated Protein Folding R-HSA-390466,3/14,0.99999556
+Chromatin Modifying Enzymes R-HSA-3247509,5/24,0.99999556
+Chromosome Maintenance R-HSA-73886,4/19,0.99999556
+Chylomicron Assembly R-HSA-8963888,1/1,0.99999556
+CD28 Co-Stimulation R-HSA-389356,1/4,0.99999556
+CD28 Dependent PI3K/Akt Signaling R-HSA-389357,1/3,0.99999556
+CDC42 GTPase Cycle R-HSA-9013148,2/6,0.99999556
+COPI-dependent Golgi-to-ER Retrograde Traffic R-HSA-6811434,1/9,0.99999556
+COPI-mediated Anterograde Transport R-HSA-6807878,1/23,0.99999556
+COPII-mediated Vesicle Transport R-HSA-204005,2/13,0.99999556
+CREB1 Phosphorylation Thru NMDA Receptor-Mediated Activation Of RAS Signaling R-HSA-442742,1/4,0.99999556
+Ca2+ Pathway R-HSA-4086398,2/6,0.99999556
+Calcineurin Activates NFAT R-HSA-2025928,1/2,0.99999556
+Calnexin/calreticulin Cycle R-HSA-901042,1/6,0.99999556
+Cap-dependent Translation Initiation R-HSA-72737,5/45,0.99999556
+Cardiac Conduction R-HSA-5576891,3/8,0.99999556
+Cargo Concentration In ER R-HSA-5694530,1/4,0.99999556
+Cargo Recognition For Clathrin-Mediated Endocytosis R-HSA-8856825,1/24,0.99999556
+Cargo Trafficking To Periciliary Membrane R-HSA-5620920,3/7,0.99999556
+Cell Cycle Checkpoints R-HSA-69620,4/40,0.99999556
+Attenuation Phase R-HSA-3371568,1/2,0.99999556
+Autophagy R-HSA-9612973,2/28,0.99999556
+Axon Guidance R-HSA-422475,8/69,0.99999556
+Azathioprine ADME R-HSA-9748787,1/1,0.99999556
+Base Excision Repair R-HSA-73884,1/8,0.99999556
+"Base-Excision Repair, AP Site Formation R-HSA-73929",1/3,0.99999556
+Basigin Interactions R-HSA-210991,1/2,0.99999556
+Beta-catenin Independent WNT Signaling R-HSA-3858494,2/21,0.99999556
+Bile Acid And Bile Salt Metabolism R-HSA-194068,1/4,0.99999556
+Binding And Entry Of HIV Virion R-HSA-173107,1/2,0.99999556
+Biological Oxidations R-HSA-211859,3/10,0.99999556
+Biosynthesis Of N-glycan Precursor (Dolichol LLO) And Transfer To Protein R-HSA-446193,1/7,0.99999556
+Budding And Maturation Of HIV Virion R-HSA-162588,2/10,0.99999556
+Butyrate Response Factor 1 Binds And Destabilizes mRNA R-HSA-450385,1/5,0.99999556
+C-type Lectin Receptors (CLRs) R-HSA-5621481,1/23,0.99999556
+CD209 (DC-SIGN) Signaling R-HSA-5621575,1/2,0.99999556
+"Antigen Presentation: Folding, Assembly, Peptide Loading Of Class I MHC R-HSA-983170",1/2,0.99999556
+Antigen Processing: Ubiquitination And Proteasome Degradation R-HSA-983168,2/28,0.99999556
+Antigen processing-Cross Presentation R-HSA-1236975,1/16,0.99999556
+Antimicrobial Peptides R-HSA-6803157,1/5,0.99999556
+Apoptosis Induced DNA Fragmentation R-HSA-140342,1/3,0.99999556
+Apoptosis R-HSA-109581,2/20,0.99999556
+Apoptotic Execution Phase R-HSA-75153,1/4,0.99999556
+Apoptotic Factor-Mediated Response R-HSA-111471,1/3,0.99999556
+Aquaporin-mediated Transport R-HSA-445717,1/3,0.99999556
+Asparagine N-linked Glycosylation R-HSA-446203,7/49,0.99999556
+Assembly Of Collagen Fibrils And Other Multimeric Structures R-HSA-2022090,1/2,0.99999556
+Assembly Of HIV Virion R-HSA-175474,1/4,0.99999556
+Assembly Of Pre-Replicative Complex R-HSA-68867,2/16,0.99999556
+Association Of TriC/CCT With Target Proteins During Biosynthesis R-HSA-390471,2/10,0.99999556
+Asymmetric Localization Of PCP Proteins R-HSA-4608870,1/11,0.99999556
+Attachment Of GPI Anchor To uPAR R-HSA-162791,1/1,0.99999556
+Activated NTRK2 Signals Thru FRS2 And FRS3 R-HSA-9028731,1/2,0.99999556
+Activated NTRK2 Signals Thru RAS R-HSA-9026519,1/2,0.99999556
+Activated NTRK3 Signals Thru RAS R-HSA-9034864,1/2,0.99999556
+Activated Point Mutants Of FGFR2 R-HSA-2033519,1/2,0.99999556
+Activation Of ATR In Response To Replication Stress R-HSA-176187,2/6,0.99999556
+Activation Of Matrix Metalloproteinases R-HSA-1592389,1/3,0.99999556
+Activation Of NMDA Receptors And Postsynaptic Events R-HSA-442755,1/6,0.99999556
+Activation Of Pre-Replicative Complex R-HSA-68962,2/12,0.99999556
+Adaptive Immune System R-HSA-1280218,10/71,0.99999556
+"Adrenaline,noradrenaline Inhibits Insulin Secretion R-HSA-400042",1/3,0.99999556
+Advanced Glycosylation Endproduct Receptor Signaling R-HSA-879415,1/4,0.99999556
