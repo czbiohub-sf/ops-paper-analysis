@@ -68,6 +68,9 @@ The structure of this repo is illustrated below.
 │   │   ├── reporter_mAP_histogram.ipynb
 │   │   ├── reporters_vs_essentiallity.ipynb
 │   │   └── reporter_titration_plots.ipynb
+│   ├── figure_4/
+│   │   └── cross_model_map/
+│   │       └── cross_model_map.ipynb
 │   ├── figure_5/
 │   │   ├── joint_heatmap.ipynb
 │   │   ├── mAP_complex_KO_scatter.ipynb
