@@ -1,6 +1,7 @@
 """Recompute the RNA embedding mAP scores and draw the two supplementary figures."""
 
 import argparse
+import os
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -12,8 +13,18 @@ from score_rna_embeddings import FIGURE_STEMS, VARIANTS, displayed_variants, sco
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / "data/figures/SI/RNA_embeddings_comparison"
-OUTPUT_DIR = ROOT / "output/SI/RNA_embeddings_comparison"
+SI_OUTPUT = ROOT / "output/SI/RNA_embeddings_comparison"
+
+
+def project_path(setting, default):
+    """Accept absolute paths and resolve relative notebook paths from the repo root."""
+    return ROOT / Path(os.environ.get(setting) or default).expanduser()
+
+
+RAW_COUNTS = os.environ.get("RNA_EMBEDDING_COUNTS")
+RUN_DIR = project_path("RNA_EMBEDDING_RUN_DIR", SI_OUTPUT / "from_raw_counts")
+DATA_DIR = RUN_DIR if RAW_COUNTS else project_path("RNA_EMBEDDING_DATA_DIR", "data/figures/SI/RNA_embeddings_comparison")
+OUTPUT_DIR = project_path("RNA_EMBEDDING_OUTPUT_DIR", RUN_DIR / "figures" if RAW_COUNTS else SI_OUTPUT)
 TITLES = {"raw": "No z-scoring", "zscore_ntc": "Z-scored to the control guides"}
 METRICS = {"geneKO": "gene KO mAP", "complex": "protein complex mAP"}
 COLORS = {
