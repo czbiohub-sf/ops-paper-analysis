@@ -60,6 +60,8 @@ The structure of this repo is illustrated below.
 │   │   │   └── training_data_scaling.ipynb
 │   │   ├── panel_D_embedding_map/
 │   │   │   └── embedding_map_violin.ipynb
+│   │   ├── panel_ribosome_40s_60s/
+│   │   │   └── ribosome_40s_60s_phase_panel.ipynb
 │   │   ├── panel_phase_only_vs_reporter/
 │   │   │   └── phase_only_vs_reporter.ipynb
 │   │   ├── panel_phase_reporter_pairs/

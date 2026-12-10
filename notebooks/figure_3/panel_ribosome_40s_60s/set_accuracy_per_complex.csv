@@ -1,0 +1,892 @@
+label_name,n_cells,top1_acc
+19S proteasome regulatory complex,10,0.62
+19S proteasome regulatory complex,20,0.7742857142857142
+19S proteasome regulatory complex,50,0.8942857142857142
+19S proteasome regulatory complex,100,0.9514285714285714
+19S proteasome regulatory complex,200,0.9885714285714285
+19S proteasome regulatory complex,500,0.9942857142857143
+19S proteasome regulatory complex,1000,1.0
+19S proteasome regulatory complex,2000,1.0
+19S proteasome regulatory complex,5000,1.0
+39S mitochondrial large ribosomal subunit,10,0.44
+39S mitochondrial large ribosomal subunit,20,0.6033333333333334
+39S mitochondrial large ribosomal subunit,50,0.8633333333333333
+39S mitochondrial large ribosomal subunit,100,0.9566666666666667
+39S mitochondrial large ribosomal subunit,200,0.9866666666666667
+39S mitochondrial large ribosomal subunit,500,1.0
+39S mitochondrial large ribosomal subunit,1000,1.0
+39S mitochondrial large ribosomal subunit,2000,1.0
+39S mitochondrial large ribosomal subunit,5000,1.0
+40S cytosolic small ribosomal subunit,10,0.6314285714285715
+40S cytosolic small ribosomal subunit,20,0.8342857142857143
+40S cytosolic small ribosomal subunit,50,0.9614285714285715
+40S cytosolic small ribosomal subunit,100,0.9828571428571429
+40S cytosolic small ribosomal subunit,200,0.9971428571428572
+40S cytosolic small ribosomal subunit,500,1.0
+40S cytosolic small ribosomal subunit,1000,1.0
+40S cytosolic small ribosomal subunit,2000,1.0
+40S cytosolic small ribosomal subunit,5000,1.0
+60S cytosolic large ribosomal subunit,10,0.6573333333333333
+60S cytosolic large ribosomal subunit,20,0.784
+60S cytosolic large ribosomal subunit,50,0.9266666666666666
+60S cytosolic large ribosomal subunit,100,0.9653333333333334
+60S cytosolic large ribosomal subunit,200,0.988
+60S cytosolic large ribosomal subunit,500,1.0
+60S cytosolic large ribosomal subunit,1000,1.0
+60S cytosolic large ribosomal subunit,2000,1.0
+60S cytosolic large ribosomal subunit,5000,1.0
+"AP-2 Adaptor complex, alpha1 variant",10,0.48666666666666664
+"AP-2 Adaptor complex, alpha1 variant",20,0.6866666666666666
+"AP-2 Adaptor complex, alpha1 variant",50,0.8733333333333334
+"AP-2 Adaptor complex, alpha1 variant",100,0.9533333333333333
+"AP-2 Adaptor complex, alpha1 variant",200,0.9866666666666667
+"AP-2 Adaptor complex, alpha1 variant",500,1.0
+"AP-2 Adaptor complex, alpha1 variant",1000,1.0
+"AP-2 Adaptor complex, alpha1 variant",2000,1.0
+"AP-2 Adaptor complex, alpha1 variant",5000,1.0
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",10,0.38666666666666666
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",20,0.7133333333333334
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",50,0.98
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",100,0.9933333333333333
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",200,1.0
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",500,1.0
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",1000,1.0
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",2000,1.0
+"Actin-related protein 2/3 complex, ARPC1A-ACTR3B-ARPC5 variant",5000,1.0
+BLOC-1 complex,10,0.0
+BLOC-1 complex,20,0.0
+BLOC-1 complex,50,0.01
+BLOC-1 complex,100,0.21
+BLOC-1 complex,200,0.33
+BLOC-1 complex,500,0.38
+BLOC-1 complex,1000,0.45000000000000007
+BLOC-1 complex,2000,0.44
+BLOC-1 complex,5000,0.45
+BORC complex,10,0.02
+BORC complex,20,0.06
+BORC complex,50,0.18
+BORC complex,100,0.35
+BORC complex,200,0.5800000000000001
+BORC complex,500,0.85
+BORC complex,1000,0.9299999999999999
+BORC complex,2000,1.0
+BORC complex,5000,1.0
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",10,0.35
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",20,0.69
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",50,0.95
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",100,1.0
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",200,1.0
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",500,1.0
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",1000,1.0
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",2000,1.0
+"Box C/D snoRNA-Guided RNP methyltransferase complex, FBLL1 variant",5000,1.0
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",10,0.484
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",20,0.76
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",50,0.9199999999999999
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",100,0.992
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",200,1.0
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",500,1.0
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",1000,1.0
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",2000,1.0
+"CCR4-NOT mRNA deadenylase complex, CNOT6L-CNOT7 variant",5000,1.0
+COG tethering complex,10,0.124
+COG tethering complex,20,0.27199999999999996
+COG tethering complex,50,0.45999999999999996
+COG tethering complex,100,0.616
+COG tethering complex,200,0.8240000000000001
+COG tethering complex,500,0.9480000000000001
+COG tethering complex,1000,0.968
+COG tethering complex,2000,0.992
+COG tethering complex,5000,0.9960000000000001
+COP9 signalosome variant 1,10,0.3628571428571429
+COP9 signalosome variant 1,20,0.5828571428571429
+COP9 signalosome variant 1,50,0.8457142857142858
+COP9 signalosome variant 1,100,0.9514285714285714
+COP9 signalosome variant 1,200,0.9828571428571429
+COP9 signalosome variant 1,500,1.0
+COP9 signalosome variant 1,1000,0.9971428571428572
+COP9 signalosome variant 1,2000,1.0
+COP9 signalosome variant 1,5000,1.0
+"COPI vesicle coat complex, COPG1-COPZ1 variant",10,0.865
+"COPI vesicle coat complex, COPG1-COPZ1 variant",20,0.96
+"COPI vesicle coat complex, COPG1-COPZ1 variant",50,1.0
+"COPI vesicle coat complex, COPG1-COPZ1 variant",100,1.0
+"COPI vesicle coat complex, COPG1-COPZ1 variant",200,1.0
+"COPI vesicle coat complex, COPG1-COPZ1 variant",500,1.0
+"COPI vesicle coat complex, COPG1-COPZ1 variant",1000,1.0
+"COPI vesicle coat complex, COPG1-COPZ1 variant",2000,1.0
+"COPI vesicle coat complex, COPG1-COPZ1 variant",5000,1.0
+Chaperonin-containing T-complex,10,0.732
+Chaperonin-containing T-complex,20,0.924
+Chaperonin-containing T-complex,50,1.0
+Chaperonin-containing T-complex,100,1.0
+Chaperonin-containing T-complex,200,1.0
+Chaperonin-containing T-complex,500,1.0
+Chaperonin-containing T-complex,1000,1.0
+Chaperonin-containing T-complex,2000,1.0
+Chaperonin-containing T-complex,5000,1.0
+"Chromosomal passenger complex, AURKB variant",10,0.24
+"Chromosomal passenger complex, AURKB variant",20,0.51
+"Chromosomal passenger complex, AURKB variant",50,0.8400000000000001
+"Chromosomal passenger complex, AURKB variant",100,0.98
+"Chromosomal passenger complex, AURKB variant",200,1.0
+"Chromosomal passenger complex, AURKB variant",500,1.0
+"Chromosomal passenger complex, AURKB variant",1000,1.0
+"Chromosomal passenger complex, AURKB variant",2000,1.0
+"Chromosomal passenger complex, AURKB variant",5000,1.0
+CoQ biosynthetic complex,10,0.01
+CoQ biosynthetic complex,20,0.0
+CoQ biosynthetic complex,50,0.09
+CoQ biosynthetic complex,100,0.24
+CoQ biosynthetic complex,200,0.55
+CoQ biosynthetic complex,500,0.76
+CoQ biosynthetic complex,1000,0.88
+CoQ biosynthetic complex,2000,0.9099999999999999
+CoQ biosynthetic complex,5000,0.98
+Commander complex,10,0.060000000000000005
+Commander complex,20,0.13
+Commander complex,50,0.37
+Commander complex,100,0.6
+Commander complex,200,0.67
+Commander complex,500,0.9199999999999999
+Commander complex,1000,0.97
+Commander complex,2000,0.99
+Commander complex,5000,1.0
+Core mediator complex,10,0.24666666666666667
+Core mediator complex,20,0.49333333333333335
+Core mediator complex,50,0.84
+Core mediator complex,100,0.9733333333333333
+Core mediator complex,200,1.0
+Core mediator complex,500,1.0
+Core mediator complex,1000,1.0
+Core mediator complex,2000,1.0
+Core mediator complex,5000,1.0
+Cyclin-dependent protein kinase-activating kinase complex,10,0.03
+Cyclin-dependent protein kinase-activating kinase complex,20,0.14
+Cyclin-dependent protein kinase-activating kinase complex,50,0.49
+Cyclin-dependent protein kinase-activating kinase complex,100,0.79
+Cyclin-dependent protein kinase-activating kinase complex,200,0.94
+Cyclin-dependent protein kinase-activating kinase complex,500,1.0
+Cyclin-dependent protein kinase-activating kinase complex,1000,1.0
+Cyclin-dependent protein kinase-activating kinase complex,2000,1.0
+Cyclin-dependent protein kinase-activating kinase complex,5000,1.0
+"DENR-MCTS1, translation reinitiation complex",10,0.0
+"DENR-MCTS1, translation reinitiation complex",20,0.03
+"DENR-MCTS1, translation reinitiation complex",50,0.19
+"DENR-MCTS1, translation reinitiation complex",100,0.48
+"DENR-MCTS1, translation reinitiation complex",200,0.6
+"DENR-MCTS1, translation reinitiation complex",500,0.89
+"DENR-MCTS1, translation reinitiation complex",1000,0.95
+"DENR-MCTS1, translation reinitiation complex",2000,0.99
+"DENR-MCTS1, translation reinitiation complex",5000,1.0
+DNA polymerase alpha:primase complex,10,0.38666666666666666
+DNA polymerase alpha:primase complex,20,0.6066666666666667
+DNA polymerase alpha:primase complex,50,0.82
+DNA polymerase alpha:primase complex,100,0.9333333333333332
+DNA polymerase alpha:primase complex,200,0.9866666666666667
+DNA polymerase alpha:primase complex,500,1.0
+DNA polymerase alpha:primase complex,1000,1.0
+DNA polymerase alpha:primase complex,2000,1.0
+DNA polymerase alpha:primase complex,5000,1.0
+DNA polymerase epsilon complex,10,0.24666666666666667
+DNA polymerase epsilon complex,20,0.3666666666666667
+DNA polymerase epsilon complex,50,0.5866666666666666
+DNA polymerase epsilon complex,100,0.6133333333333333
+DNA polymerase epsilon complex,200,0.7933333333333333
+DNA polymerase epsilon complex,500,0.94
+DNA polymerase epsilon complex,1000,0.9733333333333333
+DNA polymerase epsilon complex,2000,0.9866666666666667
+DNA polymerase epsilon complex,5000,1.0
+DNA-directed RNA polymerase I complex,10,0.74
+DNA-directed RNA polymerase I complex,20,0.852
+DNA-directed RNA polymerase I complex,50,0.976
+DNA-directed RNA polymerase I complex,100,1.0
+DNA-directed RNA polymerase I complex,200,1.0
+DNA-directed RNA polymerase I complex,500,1.0
+DNA-directed RNA polymerase I complex,1000,1.0
+DNA-directed RNA polymerase I complex,2000,1.0
+DNA-directed RNA polymerase I complex,5000,1.0
+DNA-directed RNA polymerase II complex,10,0.4166666666666667
+DNA-directed RNA polymerase II complex,20,0.6266666666666667
+DNA-directed RNA polymerase II complex,50,0.86
+DNA-directed RNA polymerase II complex,100,0.96
+DNA-directed RNA polymerase II complex,200,0.9899999999999999
+DNA-directed RNA polymerase II complex,500,1.0
+DNA-directed RNA polymerase II complex,1000,1.0
+DNA-directed RNA polymerase II complex,2000,1.0
+DNA-directed RNA polymerase II complex,5000,1.0
+"DNA-directed RNA polymerase III complex, POLR3G variant",10,0.6950000000000001
+"DNA-directed RNA polymerase III complex, POLR3G variant",20,0.895
+"DNA-directed RNA polymerase III complex, POLR3G variant",50,0.995
+"DNA-directed RNA polymerase III complex, POLR3G variant",100,0.995
+"DNA-directed RNA polymerase III complex, POLR3G variant",200,1.0
+"DNA-directed RNA polymerase III complex, POLR3G variant",500,1.0
+"DNA-directed RNA polymerase III complex, POLR3G variant",1000,1.0
+"DNA-directed RNA polymerase III complex, POLR3G variant",2000,1.0
+"DNA-directed RNA polymerase III complex, POLR3G variant",5000,1.0
+Dynactin complex,10,0.09
+Dynactin complex,20,0.24000000000000002
+Dynactin complex,50,0.65
+Dynactin complex,100,0.9299999999999999
+Dynactin complex,200,0.98
+Dynactin complex,500,1.0
+Dynactin complex,1000,1.0
+Dynactin complex,2000,1.0
+Dynactin complex,5000,1.0
+"Dynein-1 complex, variant 2",10,0.29000000000000004
+"Dynein-1 complex, variant 2",20,0.5
+"Dynein-1 complex, variant 2",50,0.8300000000000001
+"Dynein-1 complex, variant 2",100,0.925
+"Dynein-1 complex, variant 2",200,0.975
+"Dynein-1 complex, variant 2",500,0.995
+"Dynein-1 complex, variant 2",1000,1.0
+"Dynein-1 complex, variant 2",2000,1.0
+"Dynein-1 complex, variant 2",5000,1.0
+ESCRT-III complex,10,0.07714285714285715
+ESCRT-III complex,20,0.12571428571428572
+ESCRT-III complex,50,0.38571428571428573
+ESCRT-III complex,100,0.5742857142857142
+ESCRT-III complex,200,0.7228571428571428
+ESCRT-III complex,500,0.8485714285714286
+ESCRT-III complex,1000,0.9285714285714286
+ESCRT-III complex,2000,0.9400000000000001
+ESCRT-III complex,5000,0.9657142857142856
+Elongator holoenzyme complex,10,0.02
+Elongator holoenzyme complex,20,0.05
+Elongator holoenzyme complex,50,0.23
+Elongator holoenzyme complex,100,0.41000000000000003
+Elongator holoenzyme complex,200,0.71
+Elongator holoenzyme complex,500,0.87
+Elongator holoenzyme complex,1000,0.99
+Elongator holoenzyme complex,2000,0.99
+Elongator holoenzyme complex,5000,1.0
+"Endoplasmic reticulum membrane complex, EMC8 variant",10,0.7533333333333333
+"Endoplasmic reticulum membrane complex, EMC8 variant",20,0.9266666666666667
+"Endoplasmic reticulum membrane complex, EMC8 variant",50,0.9866666666666667
+"Endoplasmic reticulum membrane complex, EMC8 variant",100,1.0
+"Endoplasmic reticulum membrane complex, EMC8 variant",200,1.0
+"Endoplasmic reticulum membrane complex, EMC8 variant",500,1.0
+"Endoplasmic reticulum membrane complex, EMC8 variant",1000,1.0
+"Endoplasmic reticulum membrane complex, EMC8 variant",2000,1.0
+"Endoplasmic reticulum membrane complex, EMC8 variant",5000,1.0
+Eukaryotic translation initiation factor 2 complex,10,0.26
+Eukaryotic translation initiation factor 2 complex,20,0.5800000000000001
+Eukaryotic translation initiation factor 2 complex,50,0.96
+Eukaryotic translation initiation factor 2 complex,100,0.98
+Eukaryotic translation initiation factor 2 complex,200,1.0
+Eukaryotic translation initiation factor 2 complex,500,1.0
+Eukaryotic translation initiation factor 2 complex,1000,1.0
+Eukaryotic translation initiation factor 2 complex,2000,1.0
+Eukaryotic translation initiation factor 2 complex,5000,1.0
+Eukaryotic translation initiation factor 2B complex,10,0.2
+Eukaryotic translation initiation factor 2B complex,20,0.385
+Eukaryotic translation initiation factor 2B complex,50,0.75
+Eukaryotic translation initiation factor 2B complex,100,0.955
+Eukaryotic translation initiation factor 2B complex,200,1.0
+Eukaryotic translation initiation factor 2B complex,500,1.0
+Eukaryotic translation initiation factor 2B complex,1000,1.0
+Eukaryotic translation initiation factor 2B complex,2000,1.0
+Eukaryotic translation initiation factor 2B complex,5000,1.0
+Eukaryotic translation initiation factor 3 complex,10,0.315
+Eukaryotic translation initiation factor 3 complex,20,0.5800000000000001
+Eukaryotic translation initiation factor 3 complex,50,0.835
+Eukaryotic translation initiation factor 3 complex,100,0.9450000000000001
+Eukaryotic translation initiation factor 3 complex,200,0.99
+Eukaryotic translation initiation factor 3 complex,500,1.0
+Eukaryotic translation initiation factor 3 complex,1000,1.0
+Eukaryotic translation initiation factor 3 complex,2000,1.0
+Eukaryotic translation initiation factor 3 complex,5000,1.0
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",10,0.5800000000000001
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",20,0.8200000000000001
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",50,0.98
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",100,1.0
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",200,1.0
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",500,1.0
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",1000,1.0
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",2000,1.0
+"Eukaryotic translation initiation factor 4F, EIF4A1 and EIF4G1 variant",5000,1.0
+"Exocyst, EXOC6 variant",10,0.10666666666666667
+"Exocyst, EXOC6 variant",20,0.14666666666666667
+"Exocyst, EXOC6 variant",50,0.42
+"Exocyst, EXOC6 variant",100,0.6333333333333334
+"Exocyst, EXOC6 variant",200,0.8666666666666667
+"Exocyst, EXOC6 variant",500,0.98
+"Exocyst, EXOC6 variant",1000,0.9866666666666667
+"Exocyst, EXOC6 variant",2000,0.9933333333333333
+"Exocyst, EXOC6 variant",5000,1.0
+"FTH1-FTL, Ferritin complex",10,0.0
+"FTH1-FTL, Ferritin complex",20,0.05
+"FTH1-FTL, Ferritin complex",50,0.24
+"FTH1-FTL, Ferritin complex",100,0.54
+"FTH1-FTL, Ferritin complex",200,0.89
+"FTH1-FTL, Ferritin complex",500,0.97
+"FTH1-FTL, Ferritin complex",1000,1.0
+"FTH1-FTL, Ferritin complex",2000,1.0
+"FTH1-FTL, Ferritin complex",5000,1.0
+Fanconi anemia ubiquitin ligase complex,10,0.02
+Fanconi anemia ubiquitin ligase complex,20,0.01
+Fanconi anemia ubiquitin ligase complex,50,0.11
+Fanconi anemia ubiquitin ligase complex,100,0.23
+Fanconi anemia ubiquitin ligase complex,200,0.48
+Fanconi anemia ubiquitin ligase complex,500,0.6799999999999999
+Fanconi anemia ubiquitin ligase complex,1000,0.79
+Fanconi anemia ubiquitin ligase complex,2000,0.95
+Fanconi anemia ubiquitin ligase complex,5000,1.0
+GET complex,10,0.01
+GET complex,20,0.04
+GET complex,50,0.16
+GET complex,100,0.46
+GET complex,200,0.74
+GET complex,500,0.94
+GET complex,1000,0.99
+GET complex,2000,0.98
+GET complex,5000,1.0
+GINS complex,10,0.0
+GINS complex,20,0.08
+GINS complex,50,0.2
+GINS complex,100,0.38
+GINS complex,200,0.7
+GINS complex,500,0.95
+GINS complex,1000,0.98
+GINS complex,2000,1.0
+GINS complex,5000,1.0
+General transcription factor TFIIB-TBP complex,10,0.11
+General transcription factor TFIIB-TBP complex,20,0.39
+General transcription factor TFIIB-TBP complex,50,0.84
+General transcription factor TFIIB-TBP complex,100,0.99
+General transcription factor TFIIB-TBP complex,200,1.0
+General transcription factor TFIIB-TBP complex,500,1.0
+General transcription factor TFIIB-TBP complex,1000,1.0
+General transcription factor TFIIB-TBP complex,2000,1.0
+General transcription factor TFIIB-TBP complex,5000,1.0
+General transcription factor TFIIIC complex,10,0.006666666666666667
+General transcription factor TFIIIC complex,20,0.02
+General transcription factor TFIIIC complex,50,0.22
+General transcription factor TFIIIC complex,100,0.5266666666666667
+General transcription factor TFIIIC complex,200,0.6866666666666666
+General transcription factor TFIIIC complex,500,0.9266666666666666
+General transcription factor TFIIIC complex,1000,0.94
+General transcription factor TFIIIC complex,2000,0.9933333333333333
+General transcription factor TFIIIC complex,5000,1.0
+General transcription factor complex TFIIA,10,0.39
+General transcription factor complex TFIIA,20,0.64
+General transcription factor complex TFIIA,50,0.9099999999999999
+General transcription factor complex TFIIA,100,0.98
+General transcription factor complex TFIIA,200,1.0
+General transcription factor complex TFIIA,500,1.0
+General transcription factor complex TFIIA,1000,1.0
+General transcription factor complex TFIIA,2000,1.0
+General transcription factor complex TFIIA,5000,1.0
+HAUS complex,10,0.2333333333333333
+HAUS complex,20,0.36000000000000004
+HAUS complex,50,0.86
+HAUS complex,100,0.96
+HAUS complex,200,0.9866666666666667
+HAUS complex,500,1.0
+HAUS complex,1000,1.0
+HAUS complex,2000,1.0
+HAUS complex,5000,1.0
+"HIR histone chaperone complex, UBN1 variant",10,0.02
+"HIR histone chaperone complex, UBN1 variant",20,0.07
+"HIR histone chaperone complex, UBN1 variant",50,0.19
+"HIR histone chaperone complex, UBN1 variant",100,0.37
+"HIR histone chaperone complex, UBN1 variant",200,0.63
+"HIR histone chaperone complex, UBN1 variant",500,0.94
+"HIR histone chaperone complex, UBN1 variant",1000,0.96
+"HIR histone chaperone complex, UBN1 variant",2000,0.99
+"HIR histone chaperone complex, UBN1 variant",5000,1.0
+Histone pre-RNA core cleavage complex,10,0.1
+Histone pre-RNA core cleavage complex,20,0.25
+Histone pre-RNA core cleavage complex,50,0.52
+Histone pre-RNA core cleavage complex,100,0.78
+Histone pre-RNA core cleavage complex,200,0.87
+Histone pre-RNA core cleavage complex,500,0.9299999999999999
+Histone pre-RNA core cleavage complex,1000,0.98
+Histone pre-RNA core cleavage complex,2000,1.0
+Histone pre-RNA core cleavage complex,5000,1.0
+INO80 chromatin remodeling complex,10,0.01
+INO80 chromatin remodeling complex,20,0.05
+INO80 chromatin remodeling complex,50,0.26
+INO80 chromatin remodeling complex,100,0.54
+INO80 chromatin remodeling complex,200,0.75
+INO80 chromatin remodeling complex,500,1.0
+INO80 chromatin remodeling complex,1000,0.99
+INO80 chromatin remodeling complex,2000,1.0
+INO80 chromatin remodeling complex,5000,1.0
+Integrator core complex,10,0.51
+Integrator core complex,20,0.7366666666666667
+Integrator core complex,50,0.93
+Integrator core complex,100,0.9833333333333334
+Integrator core complex,200,1.0
+Integrator core complex,500,1.0
+Integrator core complex,1000,1.0
+Integrator core complex,2000,1.0
+Integrator core complex,5000,1.0
+"Intron Lariat Spliceosome, type 1 complex",10,0.73
+"Intron Lariat Spliceosome, type 1 complex",20,0.8300000000000001
+"Intron Lariat Spliceosome, type 1 complex",50,0.99
+"Intron Lariat Spliceosome, type 1 complex",100,1.0
+"Intron Lariat Spliceosome, type 1 complex",200,1.0
+"Intron Lariat Spliceosome, type 1 complex",500,1.0
+"Intron Lariat Spliceosome, type 1 complex",1000,1.0
+"Intron Lariat Spliceosome, type 1 complex",2000,1.0
+"Intron Lariat Spliceosome, type 1 complex",5000,1.0
+Intron-binding complex,10,0.38
+Intron-binding complex,20,0.56
+Intron-binding complex,50,0.8899999999999999
+Intron-binding complex,100,0.99
+Intron-binding complex,200,1.0
+Intron-binding complex,500,1.0
+Intron-binding complex,1000,1.0
+Intron-binding complex,2000,1.0
+Intron-binding complex,5000,1.0
+Keratin-8 - Keratin-18 dimer complex,10,0.09000000000000001
+Keratin-8 - Keratin-18 dimer complex,20,0.17
+Keratin-8 - Keratin-18 dimer complex,50,0.49
+Keratin-8 - Keratin-18 dimer complex,100,0.71
+Keratin-8 - Keratin-18 dimer complex,200,0.9099999999999999
+Keratin-8 - Keratin-18 dimer complex,500,0.99
+Keratin-8 - Keratin-18 dimer complex,1000,1.0
+Keratin-8 - Keratin-18 dimer complex,2000,1.0
+Keratin-8 - Keratin-18 dimer complex,5000,1.0
+Kinetochore CCAN complex,10,0.013333333333333334
+Kinetochore CCAN complex,20,0.10000000000000002
+Kinetochore CCAN complex,50,0.42
+Kinetochore CCAN complex,100,0.7133333333333334
+Kinetochore CCAN complex,200,0.8533333333333334
+Kinetochore CCAN complex,500,0.9666666666666667
+Kinetochore CCAN complex,1000,1.0
+Kinetochore CCAN complex,2000,1.0
+Kinetochore CCAN complex,5000,1.0
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,10,0.22
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,20,0.44
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,50,0.8899999999999999
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,100,0.97
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,200,1.0
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,500,1.0
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,1000,1.0
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,2000,1.0
+LRR1-Elongin C-Elongin B E3 ubiquitin ligase complex,5000,1.0
+LSM2-8 complex,10,0.4533333333333333
+LSM2-8 complex,20,0.7000000000000001
+LSM2-8 complex,50,0.9199999999999999
+LSM2-8 complex,100,0.98
+LSM2-8 complex,200,1.0
+LSM2-8 complex,500,1.0
+LSM2-8 complex,1000,1.0
+LSM2-8 complex,2000,1.0
+LSM2-8 complex,5000,1.0
+Luminal surveillance complex,10,0.07
+Luminal surveillance complex,20,0.2
+Luminal surveillance complex,50,0.39
+Luminal surveillance complex,100,0.6599999999999999
+Luminal surveillance complex,200,0.8200000000000001
+Luminal surveillance complex,500,0.94
+Luminal surveillance complex,1000,0.98
+Luminal surveillance complex,2000,0.99
+Luminal surveillance complex,5000,1.0
+MBD2/NuRD nucleosome remodeling and deacetylase complex,10,0.08
+MBD2/NuRD nucleosome remodeling and deacetylase complex,20,0.2
+MBD2/NuRD nucleosome remodeling and deacetylase complex,50,0.51
+MBD2/NuRD nucleosome remodeling and deacetylase complex,100,0.64
+MBD2/NuRD nucleosome remodeling and deacetylase complex,200,0.71
+MBD2/NuRD nucleosome remodeling and deacetylase complex,500,0.9299999999999999
+MBD2/NuRD nucleosome remodeling and deacetylase complex,1000,0.97
+MBD2/NuRD nucleosome remodeling and deacetylase complex,2000,0.99
+MBD2/NuRD nucleosome remodeling and deacetylase complex,5000,1.0
+MCM complex,10,0.11333333333333333
+MCM complex,20,0.3
+MCM complex,50,0.5933333333333334
+MCM complex,100,0.8333333333333334
+MCM complex,200,0.9533333333333333
+MCM complex,500,1.0
+MCM complex,1000,1.0
+MCM complex,2000,1.0
+MCM complex,5000,1.0
+Mitochondrial isocitrate dehydrogenase complex (NAD+),10,0.0
+Mitochondrial isocitrate dehydrogenase complex (NAD+),20,0.0
+Mitochondrial isocitrate dehydrogenase complex (NAD+),50,0.0
+Mitochondrial isocitrate dehydrogenase complex (NAD+),100,0.07
+Mitochondrial isocitrate dehydrogenase complex (NAD+),200,0.25
+Mitochondrial isocitrate dehydrogenase complex (NAD+),500,0.58
+Mitochondrial isocitrate dehydrogenase complex (NAD+),1000,0.73
+Mitochondrial isocitrate dehydrogenase complex (NAD+),2000,0.78
+Mitochondrial isocitrate dehydrogenase complex (NAD+),5000,0.8
+Mitochondrial proton-transporting ATP synthase complex,10,0.33
+Mitochondrial proton-transporting ATP synthase complex,20,0.44999999999999996
+Mitochondrial proton-transporting ATP synthase complex,50,0.8200000000000001
+Mitochondrial proton-transporting ATP synthase complex,100,0.99
+Mitochondrial proton-transporting ATP synthase complex,200,1.0
+Mitochondrial proton-transporting ATP synthase complex,500,1.0
+Mitochondrial proton-transporting ATP synthase complex,1000,1.0
+Mitochondrial proton-transporting ATP synthase complex,2000,1.0
+Mitochondrial proton-transporting ATP synthase complex,5000,1.0
+Mitochondrial respiratory chain complex IV,10,0.13
+Mitochondrial respiratory chain complex IV,20,0.18
+Mitochondrial respiratory chain complex IV,50,0.72
+Mitochondrial respiratory chain complex IV,100,0.87
+Mitochondrial respiratory chain complex IV,200,0.98
+Mitochondrial respiratory chain complex IV,500,1.0
+Mitochondrial respiratory chain complex IV,1000,1.0
+Mitochondrial respiratory chain complex IV,2000,1.0
+Mitochondrial respiratory chain complex IV,5000,1.0
+Multiaminoacyl-tRNA synthetase complex,10,0.18
+Multiaminoacyl-tRNA synthetase complex,20,0.388
+Multiaminoacyl-tRNA synthetase complex,50,0.732
+Multiaminoacyl-tRNA synthetase complex,100,0.9400000000000001
+Multiaminoacyl-tRNA synthetase complex,200,0.9960000000000001
+Multiaminoacyl-tRNA synthetase complex,500,1.0
+Multiaminoacyl-tRNA synthetase complex,1000,1.0
+Multiaminoacyl-tRNA synthetase complex,2000,1.0
+Multiaminoacyl-tRNA synthetase complex,5000,1.0
+Myb-MuvB transcriptional activation complex,10,0.01
+Myb-MuvB transcriptional activation complex,20,0.05
+Myb-MuvB transcriptional activation complex,50,0.30000000000000004
+Myb-MuvB transcriptional activation complex,100,0.45999999999999996
+Myb-MuvB transcriptional activation complex,200,0.68
+Myb-MuvB transcriptional activation complex,500,0.86
+Myb-MuvB transcriptional activation complex,1000,0.99
+Myb-MuvB transcriptional activation complex,2000,1.0
+Myb-MuvB transcriptional activation complex,5000,1.0
+NSL histone acetyltransferase complex,10,0.24
+NSL histone acetyltransferase complex,20,0.5066666666666667
+NSL histone acetyltransferase complex,50,0.8066666666666666
+NSL histone acetyltransferase complex,100,0.94
+NSL histone acetyltransferase complex,200,1.0
+NSL histone acetyltransferase complex,500,1.0
+NSL histone acetyltransferase complex,1000,1.0
+NSL histone acetyltransferase complex,2000,1.0
+NSL histone acetyltransferase complex,5000,1.0
+NTC,10,0.04
+NTC,20,0.22
+NTC,50,0.58
+NTC,100,0.84
+NTC,200,0.92
+NTC,500,0.98
+NTC,1000,1.0
+NTC,2000,1.0
+NTC,5000,1.0
+NuA4 histone acetyltransferase complex,10,0.04
+NuA4 histone acetyltransferase complex,20,0.14
+NuA4 histone acetyltransferase complex,50,0.4266666666666667
+NuA4 histone acetyltransferase complex,100,0.6333333333333333
+NuA4 histone acetyltransferase complex,200,0.8333333333333334
+NuA4 histone acetyltransferase complex,500,0.9533333333333333
+NuA4 histone acetyltransferase complex,1000,0.98
+NuA4 histone acetyltransferase complex,2000,1.0
+NuA4 histone acetyltransferase complex,5000,1.0
+"Nuclear mitotic cohesin complex, STAG1 variant",10,0.6733333333333333
+"Nuclear mitotic cohesin complex, STAG1 variant",20,0.8466666666666667
+"Nuclear mitotic cohesin complex, STAG1 variant",50,0.9933333333333333
+"Nuclear mitotic cohesin complex, STAG1 variant",100,1.0
+"Nuclear mitotic cohesin complex, STAG1 variant",200,1.0
+"Nuclear mitotic cohesin complex, STAG1 variant",500,1.0
+"Nuclear mitotic cohesin complex, STAG1 variant",1000,1.0
+"Nuclear mitotic cohesin complex, STAG1 variant",2000,1.0
+"Nuclear mitotic cohesin complex, STAG1 variant",5000,1.0
+Nuclear pore complex,10,0.252
+Nuclear pore complex,20,0.44399999999999995
+Nuclear pore complex,50,0.744
+Nuclear pore complex,100,0.836
+Nuclear pore complex,200,0.932
+Nuclear pore complex,500,0.992
+Nuclear pore complex,1000,1.0
+Nuclear pore complex,2000,1.0
+Nuclear pore complex,5000,1.0
+"Nucleolar exosome complex, EXOSC10 variant",10,0.20500000000000002
+"Nucleolar exosome complex, EXOSC10 variant",20,0.44
+"Nucleolar exosome complex, EXOSC10 variant",50,0.6799999999999999
+"Nucleolar exosome complex, EXOSC10 variant",100,0.87
+"Nucleolar exosome complex, EXOSC10 variant",200,0.97
+"Nucleolar exosome complex, EXOSC10 variant",500,1.0
+"Nucleolar exosome complex, EXOSC10 variant",1000,1.0
+"Nucleolar exosome complex, EXOSC10 variant",2000,1.0
+"Nucleolar exosome complex, EXOSC10 variant",5000,1.0
+"Oligosaccharyltransferase complex B, MAGT1 variant",10,0.16
+"Oligosaccharyltransferase complex B, MAGT1 variant",20,0.245
+"Oligosaccharyltransferase complex B, MAGT1 variant",50,0.5
+"Oligosaccharyltransferase complex B, MAGT1 variant",100,0.6699999999999999
+"Oligosaccharyltransferase complex B, MAGT1 variant",200,0.8049999999999999
+"Oligosaccharyltransferase complex B, MAGT1 variant",500,0.965
+"Oligosaccharyltransferase complex B, MAGT1 variant",1000,1.0
+"Oligosaccharyltransferase complex B, MAGT1 variant",2000,1.0
+"Oligosaccharyltransferase complex B, MAGT1 variant",5000,1.0
+Phenylalanyl-tRNA synthetase complex,10,0.02
+Phenylalanyl-tRNA synthetase complex,20,0.03
+Phenylalanyl-tRNA synthetase complex,50,0.19
+Phenylalanyl-tRNA synthetase complex,100,0.6
+Phenylalanyl-tRNA synthetase complex,200,0.76
+Phenylalanyl-tRNA synthetase complex,500,0.97
+Phenylalanyl-tRNA synthetase complex,1000,1.0
+Phenylalanyl-tRNA synthetase complex,2000,1.0
+Phenylalanyl-tRNA synthetase complex,5000,1.0
+Prohibitin complex,10,0.43000000000000005
+Prohibitin complex,20,0.56
+Prohibitin complex,50,0.79
+Prohibitin complex,100,0.8999999999999999
+Prohibitin complex,200,1.0
+Prohibitin complex,500,1.0
+Prohibitin complex,1000,1.0
+Prohibitin complex,2000,1.0
+Prohibitin complex,5000,1.0
+Ragulator complex,10,0.10500000000000001
+Ragulator complex,20,0.2
+Ragulator complex,50,0.44
+Ragulator complex,100,0.655
+Ragulator complex,200,0.835
+Ragulator complex,500,0.97
+Ragulator complex,1000,0.995
+Ragulator complex,2000,0.995
+Ragulator complex,5000,1.0
+Replication fork protection complex,10,0.11000000000000001
+Replication fork protection complex,20,0.26
+Replication fork protection complex,50,0.57
+Replication fork protection complex,100,0.84
+Replication fork protection complex,200,0.99
+Replication fork protection complex,500,1.0
+Replication fork protection complex,1000,1.0
+Replication fork protection complex,2000,1.0
+Replication fork protection complex,5000,1.0
+"Retromer complex, VPS26A variant",10,0.17
+"Retromer complex, VPS26A variant",20,0.3
+"Retromer complex, VPS26A variant",50,0.65
+"Retromer complex, VPS26A variant",100,0.78
+"Retromer complex, VPS26A variant",200,0.9299999999999999
+"Retromer complex, VPS26A variant",500,0.97
+"Retromer complex, VPS26A variant",1000,1.0
+"Retromer complex, VPS26A variant",2000,1.0
+"Retromer complex, VPS26A variant",5000,1.0
+"SEC61 protein-conducting channel complex, SEC1A1 variant",10,0.44
+"SEC61 protein-conducting channel complex, SEC1A1 variant",20,0.7133333333333334
+"SEC61 protein-conducting channel complex, SEC1A1 variant",50,0.94
+"SEC61 protein-conducting channel complex, SEC1A1 variant",100,0.9866666666666667
+"SEC61 protein-conducting channel complex, SEC1A1 variant",200,1.0
+"SEC61 protein-conducting channel complex, SEC1A1 variant",500,1.0
+"SEC61 protein-conducting channel complex, SEC1A1 variant",1000,1.0
+"SEC61 protein-conducting channel complex, SEC1A1 variant",2000,1.0
+"SEC61 protein-conducting channel complex, SEC1A1 variant",5000,1.0
+SF3B complex,10,0.54
+SF3B complex,20,0.8400000000000001
+SF3B complex,50,0.98
+SF3B complex,100,1.0
+SF3B complex,200,1.0
+SF3B complex,500,1.0
+SF3B complex,1000,1.0
+SF3B complex,2000,1.0
+SF3B complex,5000,1.0
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",10,0.1
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",20,0.21
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",50,0.58
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",100,0.75
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",200,0.94
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",500,1.0
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",1000,1.0
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",2000,1.0
+"SWI/SNF ATP-dependent chromatin remodeling complex, ACTL6A-ARID1A-SMARCA2 variant",5000,1.0
+Shelterin complex,10,0.0
+Shelterin complex,20,0.01
+Shelterin complex,50,0.06999999999999999
+Shelterin complex,100,0.18
+Shelterin complex,200,0.3
+Shelterin complex,500,0.6
+Shelterin complex,1000,0.62
+Shelterin complex,2000,0.62
+Shelterin complex,5000,0.59
+"Signal peptidase complex, SEC11A variant",10,0.05
+"Signal peptidase complex, SEC11A variant",20,0.12000000000000001
+"Signal peptidase complex, SEC11A variant",50,0.47000000000000003
+"Signal peptidase complex, SEC11A variant",100,0.69
+"Signal peptidase complex, SEC11A variant",200,0.9199999999999999
+"Signal peptidase complex, SEC11A variant",500,1.0
+"Signal peptidase complex, SEC11A variant",1000,1.0
+"Signal peptidase complex, SEC11A variant",2000,1.0
+"Signal peptidase complex, SEC11A variant",5000,1.0
+Signal recognition particle,10,0.22999999999999998
+Signal recognition particle,20,0.38
+Signal recognition particle,50,0.59
+Signal recognition particle,100,0.785
+Signal recognition particle,200,0.88
+Signal recognition particle,500,0.96
+Signal recognition particle,1000,1.0
+Signal recognition particle,2000,0.995
+Signal recognition particle,5000,1.0
+Signal recognition particle receptor complex,10,0.16
+Signal recognition particle receptor complex,20,0.33999999999999997
+Signal recognition particle receptor complex,50,0.61
+Signal recognition particle receptor complex,100,0.6599999999999999
+Signal recognition particle receptor complex,200,0.85
+Signal recognition particle receptor complex,500,0.98
+Signal recognition particle receptor complex,1000,0.99
+Signal recognition particle receptor complex,2000,1.0
+Signal recognition particle receptor complex,5000,1.0
+Sm complex,10,0.35
+Sm complex,20,0.45999999999999996
+Sm complex,50,0.9099999999999999
+Sm complex,100,0.99
+Sm complex,200,1.0
+Sm complex,500,1.0
+Sm complex,1000,1.0
+Sm complex,2000,1.0
+Sm complex,5000,1.0
+Small ribosomal subunit processome,10,0.11666666666666665
+Small ribosomal subunit processome,20,0.39999999999999997
+Small ribosomal subunit processome,50,0.8099999999999999
+Small ribosomal subunit processome,100,0.9700000000000001
+Small ribosomal subunit processome,200,0.9966666666666667
+Small ribosomal subunit processome,500,1.0
+Small ribosomal subunit processome,1000,1.0
+Small ribosomal subunit processome,2000,1.0
+Small ribosomal subunit processome,5000,1.0
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",10,0.42799999999999994
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",20,0.6439999999999999
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",50,0.836
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",100,0.96
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",200,1.0
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",500,1.0
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",1000,1.0
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",2000,1.0
+"TIM23 mitochondrial inner membrane pre-sequence translocase complex, TIM17A variant",5000,1.0
+"TRAPP II complex, TRAPPC2 variant",10,0.01
+"TRAPP II complex, TRAPPC2 variant",20,0.14
+"TRAPP II complex, TRAPPC2 variant",50,0.39
+"TRAPP II complex, TRAPPC2 variant",100,0.56
+"TRAPP II complex, TRAPPC2 variant",200,0.76
+"TRAPP II complex, TRAPPC2 variant",500,0.9199999999999999
+"TRAPP II complex, TRAPPC2 variant",1000,0.9
+"TRAPP II complex, TRAPPC2 variant",2000,0.99
+"TRAPP II complex, TRAPPC2 variant",5000,1.0
+"TREX transcription-export complex, DX39B variant",10,0.18666666666666668
+"TREX transcription-export complex, DX39B variant",20,0.4133333333333334
+"TREX transcription-export complex, DX39B variant",50,0.7333333333333334
+"TREX transcription-export complex, DX39B variant",100,0.88
+"TREX transcription-export complex, DX39B variant",200,0.9866666666666667
+"TREX transcription-export complex, DX39B variant",500,1.0
+"TREX transcription-export complex, DX39B variant",1000,1.0
+"TREX transcription-export complex, DX39B variant",2000,1.0
+"TREX transcription-export complex, DX39B variant",5000,1.0
+TSC1-TSC2 complex,10,0.18
+TSC1-TSC2 complex,20,0.29000000000000004
+TSC1-TSC2 complex,50,0.67
+TSC1-TSC2 complex,100,0.96
+TSC1-TSC2 complex,200,0.99
+TSC1-TSC2 complex,500,1.0
+TSC1-TSC2 complex,1000,1.0
+TSC1-TSC2 complex,2000,1.0
+TSC1-TSC2 complex,5000,1.0
+TTT complex,10,0.0
+TTT complex,20,0.013333333333333334
+TTT complex,50,0.16
+TTT complex,100,0.39999999999999997
+TTT complex,200,0.5533333333333333
+TTT complex,500,0.84
+TTT complex,1000,0.9133333333333332
+TTT complex,2000,0.9866666666666667
+TTT complex,5000,1.0
+U1 small nuclear ribonucleoprotein complex,10,0.24
+U1 small nuclear ribonucleoprotein complex,20,0.5
+U1 small nuclear ribonucleoprotein complex,50,0.89
+U1 small nuclear ribonucleoprotein complex,100,0.99
+U1 small nuclear ribonucleoprotein complex,200,1.0
+U1 small nuclear ribonucleoprotein complex,500,1.0
+U1 small nuclear ribonucleoprotein complex,1000,1.0
+U1 small nuclear ribonucleoprotein complex,2000,1.0
+U1 small nuclear ribonucleoprotein complex,5000,1.0
+U2 small nuclear ribonucleoprotein complex,10,0.09
+U2 small nuclear ribonucleoprotein complex,20,0.19
+U2 small nuclear ribonucleoprotein complex,50,0.47
+U2 small nuclear ribonucleoprotein complex,100,0.77
+U2 small nuclear ribonucleoprotein complex,200,0.86
+U2 small nuclear ribonucleoprotein complex,500,0.98
+U2 small nuclear ribonucleoprotein complex,1000,0.99
+U2 small nuclear ribonucleoprotein complex,2000,1.0
+U2 small nuclear ribonucleoprotein complex,5000,1.0
+U5 small nuclear ribonucleoprotein complete complex,10,0.013333333333333334
+U5 small nuclear ribonucleoprotein complete complex,20,0.11333333333333333
+U5 small nuclear ribonucleoprotein complete complex,50,0.49333333333333335
+U5 small nuclear ribonucleoprotein complete complex,100,0.6666666666666666
+U5 small nuclear ribonucleoprotein complete complex,200,0.8333333333333334
+U5 small nuclear ribonucleoprotein complete complex,500,0.9466666666666667
+U5 small nuclear ribonucleoprotein complete complex,1000,0.9933333333333333
+U5 small nuclear ribonucleoprotein complete complex,2000,1.0
+U5 small nuclear ribonucleoprotein complete complex,5000,1.0
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",10,0.2
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",20,0.41000000000000003
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",50,0.92
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",100,0.99
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",200,1.0
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",500,1.0
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",1000,1.0
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",2000,1.0
+"U5 small nuclear ribonucleoprotein complex, AAR2 variant",5000,1.0
+U7 small nuclear ribonucleoprotein complex,10,0.6799999999999999
+U7 small nuclear ribonucleoprotein complex,20,0.8799999999999999
+U7 small nuclear ribonucleoprotein complex,50,0.99
+U7 small nuclear ribonucleoprotein complex,100,0.99
+U7 small nuclear ribonucleoprotein complex,200,1.0
+U7 small nuclear ribonucleoprotein complex,500,1.0
+U7 small nuclear ribonucleoprotein complex,1000,1.0
+U7 small nuclear ribonucleoprotein complex,2000,1.0
+U7 small nuclear ribonucleoprotein complex,5000,1.0
+UFM1 ribosome E3 ligase complex,10,0.01
+UFM1 ribosome E3 ligase complex,20,0.08
+UFM1 ribosome E3 ligase complex,50,0.24
+UFM1 ribosome E3 ligase complex,100,0.31
+UFM1 ribosome E3 ligase complex,200,0.52
+UFM1 ribosome E3 ligase complex,500,0.69
+UFM1 ribosome E3 ligase complex,1000,0.78
+UFM1 ribosome E3 ligase complex,2000,0.8200000000000001
+UFM1 ribosome E3 ligase complex,5000,0.9099999999999999
+UTP-B complex,10,0.46
+UTP-B complex,20,0.79
+UTP-B complex,50,0.9099999999999999
+UTP-B complex,100,0.98
+UTP-B complex,200,0.99
+UTP-B complex,500,1.0
+UTP-B complex,1000,1.0
+UTP-B complex,2000,1.0
+UTP-B complex,5000,1.0
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",10,0.05
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",20,0.1
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",50,0.30000000000000004
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",100,0.41
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",200,0.6699999999999999
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",500,0.9199999999999999
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",1000,0.96
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",2000,1.0
+"Ubiquitous AP-1 Adaptor complex, sigma1a variant",5000,1.0
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",10,0.0
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",20,0.0
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",50,0.15
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",100,0.37
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",200,0.64
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",500,0.8999999999999999
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",1000,0.99
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",2000,1.0
+"Ubiquitous AP-3 Adaptor complex, sigma3a variant",5000,1.0
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",10,0.28
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",20,0.51
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",50,0.79
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",100,0.94
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",200,1.0
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",500,1.0
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",1000,1.0
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",2000,1.0
+"Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",5000,1.0
+"mRNA cleavage factor I(m) complex, CPSF6 variant",10,0.27
+"mRNA cleavage factor I(m) complex, CPSF6 variant",20,0.5900000000000001
+"mRNA cleavage factor I(m) complex, CPSF6 variant",50,0.94
+"mRNA cleavage factor I(m) complex, CPSF6 variant",100,0.98
+"mRNA cleavage factor I(m) complex, CPSF6 variant",200,1.0
+"mRNA cleavage factor I(m) complex, CPSF6 variant",500,1.0
+"mRNA cleavage factor I(m) complex, CPSF6 variant",1000,1.0
+"mRNA cleavage factor I(m) complex, CPSF6 variant",2000,1.0
+"mRNA cleavage factor I(m) complex, CPSF6 variant",5000,1.0
+mTORC1 complex,10,0.8400000000000001
+mTORC1 complex,20,0.89
+mTORC1 complex,50,0.99
+mTORC1 complex,100,1.0
+mTORC1 complex,200,1.0
+mTORC1 complex,500,1.0
+mTORC1 complex,1000,1.0
+mTORC1 complex,2000,1.0
+mTORC1 complex,5000,1.0
