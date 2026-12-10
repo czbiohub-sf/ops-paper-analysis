@@ -56,10 +56,18 @@ The structure of this repo is illustrated below.
 │   │   │   └── atlas_construction_schematic.py
 │   │   ├── panel_B_accuracy/
 │   │   │   └── eval_accuracy_curves.ipynb
+│   │   ├── panel_B_accuracy_fov_split/
+│   │   │   └── eval_accuracy_curves_fov_split.ipynb
 │   │   ├── panel_C_scaling/
 │   │   │   └── training_data_scaling.ipynb
+│   │   ├── panel_C_scaling_fov_split/
+│   │   │   └── training_data_scaling_fov_split.ipynb
 │   │   ├── panel_D_embedding_map/
 │   │   │   └── embedding_map_violin.ipynb
+│   │   ├── panel_D_heldout_violin/
+│   │   │   └── heldout20_violin.ipynb
+│   │   ├── ntc_pseudogene/
+│   │   │   └── ntc_pseudogene_accuracy.ipynb
 │   │   └── panel_L-N_traversals/
 │   │       └── counterfactual_traversal_violins.ipynb
 │   ├── figure_4/
