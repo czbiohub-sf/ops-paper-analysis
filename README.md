@@ -71,8 +71,10 @@ The structure of this repo is illustrated below.
 │   ├── figure_5/
 │   │   ├── joint_heatmap.ipynb
 │   │   ├── mAP_complex_KO_scatter.ipynb
+│   │   ├── rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── rna_image_confusion_matrix.ipynb
-│   │   └── rna_ops_metrics.ipynb
+│   │   ├── rna_ops_metrics.ipynb
+│   │   └── supp_fig9_cluster_comparison.py
 │   └── target_gene_selection/   # gene-panel selection (no figure output)
 │       └── gene_panel_selection.ipynb
 ├── scripts/
