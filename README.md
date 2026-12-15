@@ -67,15 +67,19 @@ The structure of this repo is illustrated below.
 │   │   ├── marker_similarity_clustermap.ipynb
 │   │   ├── reporter_mAP_histogram.ipynb
 │   │   ├── reporters_vs_essentiallity.ipynb
-│   │   └── reporter_titration_plots.ipynb
-│   ├── figure_4/
-│   │   └── cross_model_map/
-│   │       └── cross_model_map.ipynb
+│   │   ├── reporter_titration_plots.ipynb
+│   │   ├── cross_model_map/
+│   │   │   └── cross_model_map.ipynb
+│   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
+│   │       ├── rank_vs_real_ko.ipynb
+│   │       └── distance_and_negative_phi.ipynb
 │   ├── figure_5/
 │   │   ├── joint_heatmap.ipynb
 │   │   ├── mAP_complex_KO_scatter.ipynb
+│   │   ├── rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── rna_image_confusion_matrix.ipynb
-│   │   └── rna_ops_metrics.ipynb
+│   │   ├── rna_ops_metrics.ipynb
+│   │   └── supp_fig9_cluster_comparison.py
 │   └── target_gene_selection/   # gene-panel selection (no figure output)
 │       └── gene_panel_selection.ipynb
 ├── scripts/
