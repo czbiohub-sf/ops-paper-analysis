@@ -63,13 +63,21 @@ The structure of this repo is illustrated below.
 │   │   │   └── training_data_scaling.ipynb
 │   │   ├── panel_C_scaling_fov_split/
 │   │   │   └── training_data_scaling_fov_split.ipynb
-│   │   └── ntc_pseudogene/
-│   │       └── ntc_pseudogene_accuracy.ipynb
+│   │   ├── ntc_pseudogene/
+│   │   │   └── ntc_pseudogene_accuracy.ipynb
+│   │   ├── panel_phase_only_vs_reporter/
+│   │   │   └── phase_only_vs_reporter.ipynb
+│   │   ├── panel_phase_reporter_pairs/
+│   │   │   └── phase_reporter_pairs.ipynb
+│   │   └── panel_ribosome_40s_60s/
+│   │       └── ribosome_40s_60s_phase_panel.ipynb
 │   ├── figure_4/
 │   │   ├── BCD_traversals/
 │   │   │   ├── counterfactual_traversal_violins.ipynb
 │   │   │   ├── phase_pixel_stability.ipynb
 │   │   │   └── supp_seeds_combined.ipynb
+│   │   ├── cross_model_map/
+│   │   │   └── cross_model_map.ipynb
 │   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
 │   │       ├── rank_vs_real_ko.ipynb
 │   │       └── distance_and_negative_phi.ipynb
@@ -78,7 +86,8 @@ The structure of this repo is illustrated below.
 │   │   ├── 5HI_live_vs_fixed.ipynb
 │   │   ├── A_gene_x_marker.ipynb
 │   │   ├── C_marker_similarity_clustermap.ipynb
-│   │   └── EF_reporter_titration_plots.ipynb
+│   │   ├── EF_reporter_titration_plots.ipynb
+│   │   └── nucleoli_circularity_violin.ipynb
 │   ├── figure_6/
 │   │   ├── 6B_rna_ops_metrics.ipynb
 │   │   ├── 6C_mAP_complex_KO_scatter.ipynb
