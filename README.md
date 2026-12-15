@@ -75,6 +75,7 @@ The structure of this repo is illustrated below.
 │   │       ├── rank_vs_real_ko.ipynb
 │   │       └── distance_and_negative_phi.ipynb
 │   ├── figure_5/
+│   │   ├── 5B_fitness_correlations.ipynb
 │   │   ├── C_marker_similarity_clustermap.ipynb
 │   │   └── EF_reporter_titration_plots.ipynb
 │   ├── figure_6/
