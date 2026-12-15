@@ -61,7 +61,9 @@ The structure of this repo is illustrated below.
 │   │   ├── panel_D_embedding_map/
 │   │   │   └── embedding_map_violin.ipynb
 │   │   └── panel_L-N_traversals/
-│   │       └── counterfactual_traversal_violins.ipynb
+│   │       ├── counterfactual_traversal_violins.ipynb
+│   │       ├── phase_pixel_stability.ipynb
+│   │       └── supp_seeds_combined.ipynb
 │   ├── figure_4/
 │   │   ├── combined_reporter_titration.ipynb
 │   │   ├── marker_similarity_clustermap.ipynb
