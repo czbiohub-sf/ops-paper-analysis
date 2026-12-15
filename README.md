@@ -66,7 +66,6 @@ The structure of this repo is illustrated below.
 │   │   └── ntc_pseudogene/
 │   │       └── ntc_pseudogene_accuracy.ipynb
 │   ├── figure_4/
-│   │   ├── reporter_mAP_histogram.ipynb
 │   │   ├── BCD_traversals/
 │   │   │   ├── counterfactual_traversal_violins.ipynb
 │   │   │   ├── phase_pixel_stability.ipynb
@@ -77,6 +76,7 @@ The structure of this repo is illustrated below.
 │   ├── figure_5/
 │   │   ├── 5B_fitness_correlations.ipynb
 │   │   ├── 5HI_live_vs_fixed.ipynb
+│   │   ├── A_gene_x_marker.ipynb
 │   │   ├── C_marker_similarity_clustermap.ipynb
 │   │   └── EF_reporter_titration_plots.ipynb
 │   ├── figure_6/
