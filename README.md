@@ -56,29 +56,38 @@ The structure of this repo is illustrated below.
 │   │   │   └── atlas_construction_schematic.py
 │   │   ├── panel_B_accuracy/
 │   │   │   └── eval_accuracy_curves.ipynb
+│   │   ├── panel_B_accuracy_fov_split/
+│   │   │   └── eval_accuracy_curves_fov_split.ipynb
 │   │   ├── panel_C_scaling/
 │   │   │   └── training_data_scaling.ipynb
+│   │   ├── panel_C_scaling_fov_split/
+│   │   │   └── training_data_scaling_fov_split.ipynb
 │   │   ├── panel_D_embedding_map/
 │   │   │   └── embedding_map_violin.ipynb
-│   │   ├── panel_ribosome_40s_60s/
-│   │   │   └── ribosome_40s_60s_phase_panel.ipynb
-│   │   ├── panel_phase_only_vs_reporter/
-│   │   │   └── phase_only_vs_reporter.ipynb
-│   │   ├── panel_phase_reporter_pairs/
-│   │   │   └── phase_reporter_pairs.ipynb
+│   │   ├── panel_D_heldout_violin/
+│   │   │   └── heldout20_violin.ipynb
+│   │   ├── ntc_pseudogene/
+│   │   │   └── ntc_pseudogene_accuracy.ipynb
 │   │   └── panel_L-N_traversals/
-│   │       └── counterfactual_traversal_violins.ipynb
+│   │       ├── counterfactual_traversal_violins.ipynb
+│   │       ├── phase_pixel_stability.ipynb
+│   │       └── supp_seeds_combined.ipynb
 │   ├── figure_4/
 │   │   ├── combined_reporter_titration.ipynb
 │   │   ├── marker_similarity_clustermap.ipynb
 │   │   ├── reporter_mAP_histogram.ipynb
 │   │   ├── reporters_vs_essentiallity.ipynb
-│   │   └── reporter_titration_plots.ipynb
+│   │   ├── reporter_titration_plots.ipynb
+│   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
+│   │       ├── rank_vs_real_ko.ipynb
+│   │       └── distance_and_negative_phi.ipynb
 │   ├── figure_5/
 │   │   ├── joint_heatmap.ipynb
 │   │   ├── mAP_complex_KO_scatter.ipynb
+│   │   ├── rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── rna_image_confusion_matrix.ipynb
-│   │   └── rna_ops_metrics.ipynb
+│   │   ├── rna_ops_metrics.ipynb
+│   │   └── supp_fig9_cluster_comparison.py
 │   └── target_gene_selection/   # gene-panel selection (no figure output)
 │       └── gene_panel_selection.ipynb
 ├── scripts/
