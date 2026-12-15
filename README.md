@@ -68,10 +68,16 @@ The structure of this repo is illustrated below.
 │   │   │   └── heldout20_violin.ipynb
 │   │   ├── ntc_pseudogene/
 │   │   │   └── ntc_pseudogene_accuracy.ipynb
-│   │   └── panel_L-N_traversals/
-│   │       ├── counterfactual_traversal_violins.ipynb
-│   │       ├── phase_pixel_stability.ipynb
-│   │       └── supp_seeds_combined.ipynb
+│   │   ├── panel_L-N_traversals/
+│   │   │   ├── counterfactual_traversal_violins.ipynb
+│   │   │   ├── phase_pixel_stability.ipynb
+│   │   │   └── supp_seeds_combined.ipynb
+│   │   ├── panel_phase_only_vs_reporter/
+│   │   │   └── phase_only_vs_reporter.ipynb
+│   │   ├── panel_phase_reporter_pairs/
+│   │   │   └── phase_reporter_pairs.ipynb
+│   │   └── panel_ribosome_40s_60s/
+│   │       └── ribosome_40s_60s_phase_panel.ipynb
 │   ├── figure_4/
 │   │   ├── combined_reporter_titration.ipynb
 │   │   ├── marker_similarity_clustermap.ipynb
