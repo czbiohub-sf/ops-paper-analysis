@@ -47,9 +47,7 @@ The structure of this repo is illustrated below.
 ```
 ├── notebooks/
 │   ├── figure_1/
-│   │   ├── experiment_correlations.ipynb
-│   │   └── plate_size_correlation/
-│   │       └── plate_size_correlation.ipynb
+│   │   └── experiment_correlations.ipynb
 │   ├── figure_2/
 │   │   └── model_comparison.ipynb
 │   ├── figure_3/                   # one folder per panel
@@ -94,6 +92,7 @@ The structure of this repo is illustrated below.
 │   │   └── 6D_joint_heatmap.ipynb
 │   ├── SI/
 │   │   ├── 1D_fitness_correlation_heatmap.ipynb
+│   │   ├── 1F_size_correlation.ipynb
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── 14D.ipynb
