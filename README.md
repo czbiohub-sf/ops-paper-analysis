@@ -67,7 +67,7 @@ The structure of this repo is illustrated below.
 │   │       └── ntc_pseudogene_accuracy.ipynb
 │   ├── figure_4/
 │   │   ├── reporter_mAP_histogram.ipynb
-│   │   ├── panel_L-N_traversals/
+│   │   ├── BCD_traversals/
 │   │   │   ├── counterfactual_traversal_violins.ipynb
 │   │   │   ├── phase_pixel_stability.ipynb
 │   │   │   └── supp_seeds_combined.ipynb
