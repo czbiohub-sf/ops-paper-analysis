@@ -76,6 +76,7 @@ The structure of this repo is illustrated below.
 │   │       └── distance_and_negative_phi.ipynb
 │   ├── figure_5/
 │   │   ├── 5B_fitness_correlations.ipynb
+│   │   ├── 5HI_live_vs_fixed.ipynb
 │   │   ├── C_marker_similarity_clustermap.ipynb
 │   │   └── EF_reporter_titration_plots.ipynb
 │   ├── figure_6/
@@ -85,7 +86,6 @@ The structure of this repo is illustrated below.
 │   ├── SI/
 │   │   ├── 1D_fitness_correlation_heatmap.ipynb
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
-│   │   ├── 12B_combined_reporter_titration.ipynb
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── 14D.ipynb
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
