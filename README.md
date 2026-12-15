@@ -48,7 +48,6 @@ The structure of this repo is illustrated below.
 ├── notebooks/
 │   ├── figure_1/
 │   │   ├── experiment_correlations.ipynb
-│   │   ├── iss_correlation_heatmap.ipynb
 │   │   └── plate_size_correlation/
 │   │       └── plate_size_correlation.ipynb
 │   ├── figure_2/
@@ -64,32 +63,38 @@ The structure of this repo is illustrated below.
 │   │   │   └── training_data_scaling.ipynb
 │   │   ├── panel_C_scaling_fov_split/
 │   │   │   └── training_data_scaling_fov_split.ipynb
-│   │   ├── panel_D_embedding_map/
-│   │   │   └── embedding_map_violin.ipynb
-│   │   ├── panel_D_heldout_violin/
-│   │   │   └── heldout20_violin.ipynb
-│   │   ├── ntc_pseudogene/
-│   │   │   └── ntc_pseudogene_accuracy.ipynb
-│   │   └── panel_L-N_traversals/
-│   │       ├── counterfactual_traversal_violins.ipynb
-│   │       ├── phase_pixel_stability.ipynb
-│   │       └── supp_seeds_combined.ipynb
+│   │   └── ntc_pseudogene/
+│   │       └── ntc_pseudogene_accuracy.ipynb
 │   ├── figure_4/
-│   │   ├── combined_reporter_titration.ipynb
-│   │   ├── marker_similarity_clustermap.ipynb
 │   │   ├── reporter_mAP_histogram.ipynb
-│   │   ├── reporters_vs_essentiallity.ipynb
-│   │   ├── reporter_titration_plots.ipynb
+│   │   ├── panel_L-N_traversals/
+│   │   │   ├── counterfactual_traversal_violins.ipynb
+│   │   │   ├── phase_pixel_stability.ipynb
+│   │   │   └── supp_seeds_combined.ipynb
 │   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
 │   │       ├── rank_vs_real_ko.ipynb
 │   │       └── distance_and_negative_phi.ipynb
 │   ├── figure_5/
-│   │   ├── joint_heatmap.ipynb
-│   │   ├── mAP_complex_KO_scatter.ipynb
-│   │   ├── rna_image_ari_max_stat_permutation.ipynb
-│   │   ├── rna_image_confusion_matrix.ipynb
-│   │   ├── rna_ops_metrics.ipynb
-│   │   └── supp_fig9_cluster_comparison.py
+│   │   ├── C_marker_similarity_clustermap.ipynb
+│   │   └── EF_reporter_titration_plots.ipynb
+│   ├── figure_6/
+│   │   ├── 6B_rna_ops_metrics.ipynb
+│   │   ├── 6C_mAP_complex_KO_scatter.ipynb
+│   │   └── 6D_joint_heatmap.ipynb
+│   ├── SI/
+│   │   ├── 1D_fitness_correlation_heatmap.ipynb
+│   │   ├── 11A_reporters_vs_essentiallity.ipynb
+│   │   ├── 12B_combined_reporter_titration.ipynb
+│   │   ├── 12C_combination_marker_selection.ipynb
+│   │   ├── 14D.ipynb
+│   │   ├── 15A_rna_image_confusion_matrix.ipynb
+│   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb
+│   │   ├── analysis_plots_co_cultureQC.ipynb
+│   │   ├── figure_S1.ipynb
+│   │   └── RNA_embeddings_comparison/
+│   │       ├── 00_prepare_embeddings.ipynb
+│   │       ├── mAP_no_zscoring_violins.ipynb
+│   │       └── mAP_zscoring_violins.ipynb
 │   └── target_gene_selection/   # gene-panel selection (no figure output)
 │       └── gene_panel_selection.ipynb
 ├── scripts/
