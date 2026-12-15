@@ -80,7 +80,9 @@ The structure of this repo is illustrated below.
 │   │   ├── reporter_mAP_histogram.ipynb
 │   │   ├── reporters_vs_essentiallity.ipynb
 │   │   ├── reporter_titration_plots.ipynb
-│   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
+│   │   ├── cross_model_map/
+│   │   │   └── cross_model_map.ipynb
+│   │   └── traversal_validation/   # traversal validation figures + small input CSVs
 │   │       ├── rank_vs_real_ko.ipynb
 │   │       └── distance_and_negative_phi.ipynb
 │   ├── figure_5/
