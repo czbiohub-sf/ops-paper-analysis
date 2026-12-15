@@ -70,7 +70,7 @@ The structure of this repo is illustrated below.
 │   │   ├── reporter_titration_plots.ipynb
 │   │   ├── cross_model_map/
 │   │   │   └── cross_model_map.ipynb
-│   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
+│   │   └── traversal_validation/   # traversal validation figures + small input CSVs
 │   │       ├── rank_vs_real_ko.ipynb
 │   │       └── distance_and_negative_phi.ipynb
 │   ├── figure_5/
