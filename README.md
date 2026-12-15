@@ -48,7 +48,9 @@ The structure of this repo is illustrated below.
 ├── notebooks/
 │   ├── figure_1/
 │   │   ├── experiment_correlations.ipynb
-│   │   └── iss_correlation_heatmap.ipynb
+│   │   ├── iss_correlation_heatmap.ipynb
+│   │   └── plate_size_correlation/
+│   │       └── plate_size_correlation.ipynb
 │   ├── figure_2/
 │   │   └── model_comparison.ipynb
 │   ├── figure_3/                   # one folder per panel
