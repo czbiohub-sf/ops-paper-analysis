@@ -53,30 +53,19 @@ The structure of this repo is illustrated below.
 │   ├── figure_3/                   # one folder per panel
 │   │   ├── panel_A_schematic/
 │   │   │   └── atlas_construction_schematic.py
-│   │   ├── panel_B_accuracy/
-│   │   │   └── eval_accuracy_curves.ipynb
 │   │   ├── panel_B_accuracy_fov_split/
 │   │   │   └── eval_accuracy_curves_fov_split.ipynb
 │   │   ├── panel_C_scaling_fov_split/
 │   │   │   └── training_data_scaling_fov_split.ipynb
-│   │   ├── ntc_pseudogene/
-│   │   │   └── ntc_pseudogene_accuracy.ipynb
 │   │   ├── panel_phase_only_vs_reporter/
 │   │   │   └── phase_only_vs_reporter.ipynb
-│   │   ├── panel_phase_reporter_pairs/
-│   │   │   └── phase_reporter_pairs.ipynb
-│   │   └── panel_ribosome_40s_60s/
-│   │       └── ribosome_40s_60s_phase_panel.ipynb
+│   │   └── panel_phase_reporter_pairs/
+│   │       └── phase_reporter_pairs.ipynb
 │   ├── figure_4/
-│   │   ├── BCD_traversals/
-│   │   │   ├── counterfactual_traversal_violins.ipynb
-│   │   │   ├── phase_pixel_stability.ipynb
-│   │   │   └── supp_seeds_combined.ipynb
-│   │   ├── cross_model_map/
-│   │   │   └── cross_model_map.ipynb
-│   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
-│   │       ├── rank_vs_real_ko.ipynb
-│   │       └── distance_and_negative_phi.ipynb
+│   │   └── BCD_traversals/
+│   │       ├── counterfactual_traversal_violins.ipynb
+│   │       ├── phase_pixel_stability.ipynb
+│   │       └── supp_seeds_combined.ipynb
 │   ├── figure_5/
 │   │   ├── 5B_fitness_correlations.ipynb
 │   │   ├── 5HI_live_vs_fixed.ipynb
@@ -91,7 +80,14 @@ The structure of this repo is illustrated below.
 │   ├── SI/
 │   │   ├── 1D_fitness_correlation_heatmap.ipynb
 │   │   ├── 1F_size_correlation.ipynb
+│   │   ├── 8A_ntc_pseudogene_accuracy.ipynb   # + 8A_ntc_pseudogene_accuracy_summary.csv
+│   │   ├── 8B_rank_agreement_spearman.ipynb   # + 8B_rank_agreement_spearman_per_gene.csv
 │   │   ├── 8C_heldout_fov_violin.ipynb   # + 8C_heldout_fov_map.csv
+│   │   ├── 9AB_traversal_validation/   # + small input CSVs
+│   │   │   ├── rank_vs_real_ko.ipynb
+│   │   │   └── distance_and_negative_phi.ipynb
+│   │   ├── 10ABCD_ribosome_40s_60s/
+│   │   │   └── 10ABCD_ribosome_40s_60s_phase_panel.ipynb
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── 14D.ipynb
