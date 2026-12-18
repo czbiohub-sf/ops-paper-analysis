@@ -64,7 +64,6 @@ The structure of this repo is illustrated below.
 │   ├── figure_4/
 │   │   └── BCD_traversals/
 │   │       ├── counterfactual_traversal_violins.ipynb
-│   │       ├── phase_pixel_stability.ipynb
 │   │       └── supp_seeds_combined.ipynb
 │   ├── figure_5/
 │   │   ├── 5B_fitness_correlations.ipynb
@@ -84,7 +83,8 @@ The structure of this repo is illustrated below.
 │   │   ├── 8B_rank_agreement_spearman.ipynb   # + 8B_rank_agreement_spearman_per_gene.csv
 │   │   ├── 8C_heldout_fov_violin.ipynb   # + 8C_heldout_fov_map.csv
 │   │   ├── 9AB_traversal_validation/   # + small input CSVs
-│   │   │   ├── rank_vs_real_ko.ipynb
+│   │   │   ├── rank_vs_real_ko.ipynb   # 9A, rank among all real cells
+│   │   │   ├── phase_pixel_stability.ipynb   # 9B, TAF1B, nucleoli removed
 │   │   │   └── distance_and_negative_phi.ipynb
 │   │   ├── 10ABCD_ribosome_40s_60s/
 │   │   │   └── 10ABCD_ribosome_40s_60s_phase_panel.ipynb
