@@ -55,6 +55,8 @@ The structure of this repo is illustrated below.
 │   │   │   └── atlas_construction_schematic.py
 │   │   ├── panel_B_accuracy_fov_split/
 │   │   │   └── eval_accuracy_curves_fov_split.ipynb
+│   │   ├── panel_G_lipid_droplets/
+│   │   │   └── lipid_droplets.ipynb   # + per-cell CSV
 │   │   ├── panel_C_scaling_fov_split/
 │   │   │   └── training_data_scaling_fov_split.ipynb
 │   │   ├── panel_phase_only_vs_reporter/
