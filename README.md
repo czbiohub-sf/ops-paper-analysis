@@ -42,6 +42,14 @@ scripts/run_notebooks.sh figure_5
 scripts/run_notebooks.sh target_gene_selection
 ```
 
+Supp. Figure 13E reads saved CROP-seq embeddings from `RNA_embeddings_comparison_inputs_v2.zip` (252 MB, SHA-256 `de52137ea12374c4034705c97b30dc5730188445da6bb8d28acc0b94898864d5`). Put it in `data/`, then run:
+
+```bash
+unzip -oq data/RNA_embeddings_comparison_inputs_v2.zip -d data
+(cd data/figures/SI/RNA_embeddings_comparison && sha256sum -c SHA256SUMS)
+scripts/run_notebooks.sh SI/RNA_embeddings_comparison
+```
+
 ## Organization
 The structure of this repo is illustrated below.
 ```
@@ -106,7 +114,6 @@ The structure of this repo is illustrated below.
 │   │   ├── 11D_single_cell_feature_histograms.ipynb   # + CSV
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── RNA_embeddings_comparison/   # 13E; folder name used by its data paths
-│   │   │   ├── 00_prepare_embeddings.ipynb
 │   │   │   └── mAP_zscoring_violins.ipynb   # 13E (six embeddings, z-scored to NTC)
 │   │   ├── 14D_pairwise_correlation_boxplots.ipynb
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb

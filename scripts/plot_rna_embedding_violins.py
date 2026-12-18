@@ -20,10 +20,8 @@ def project_path(setting, default):
     return ROOT / Path(os.environ.get(setting) or default).expanduser()
 
 
-RAW_COUNTS = os.environ.get("RNA_EMBEDDING_COUNTS")
-RUN_DIR = project_path("RNA_EMBEDDING_RUN_DIR", SI_OUTPUT / "from_raw_counts")
-DATA_DIR = RUN_DIR if RAW_COUNTS else project_path("RNA_EMBEDDING_DATA_DIR", "data/figures/SI/RNA_embeddings_comparison")
-OUTPUT_DIR = project_path("RNA_EMBEDDING_OUTPUT_DIR", RUN_DIR / "figures" if RAW_COUNTS else SI_OUTPUT)
+DATA_DIR = project_path("RNA_EMBEDDING_DATA_DIR", "data/figures/SI/RNA_embeddings_comparison")
+OUTPUT_DIR = project_path("RNA_EMBEDDING_OUTPUT_DIR", SI_OUTPUT)
 METRICS = {"geneKO": "gene KO mAP", "complex": "protein complex mAP"}
 COLORS = {
     "sVAE+": "#7ea5d3", "Pseudobulk PCA": "#fcd3b9",
