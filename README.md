@@ -72,8 +72,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 6B_rna_ops_metrics.ipynb
 │   │   ├── 6C_mAP_complex_KO_scatter.ipynb
 │   │   ├── 6D_joint_heatmap.ipynb
-│   │   ├── 6F_npm3_circularity.ipynb   # + CSV
-│   │   └── 6F_npm3_circularity_pooled_controls_earlier.ipynb   # earlier pooled-control version
+│   │   └── 6F_npm3_circularity.ipynb   # + CSV
 │   ├── SI/
 │   │   ├── 1A_go_coverage.ipynb   # + CSV
 │   │   ├── 1C_cells_per_gene_histogram.ipynb   # + CSVs
