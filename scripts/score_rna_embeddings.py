@@ -10,7 +10,6 @@ import yaml
 # Candidate order breaks ties in mean mAP within a display item.
 VARIANTS = {
     "sVAE+": ("svaeplus", "svaeplus_guide_latents"),
-    "Cell-avg PCA": ("pca_cell",),
     "Pseudobulk PCA": ("pca_pseudobulk",),
     "ContrastiveVI": ("contrastivevi",),
     "ContrastiveVI+": ("contrastivevi_plus",),
@@ -19,7 +18,7 @@ VARIANTS = {
 }
 CONTROL = "Nontargeting"
 COMPLEX_FILE = "EBI_complexes_v1_old_gene_names.yaml"
-FIGURE_STEMS = {"raw": "mAP_no_zscoring", "zscore_ntc": "mAP_zscoring"}
+FIGURE_STEMS = {"zscore_ntc": "mAP_zscoring"}
 
 
 def group_map(vectors, groups):

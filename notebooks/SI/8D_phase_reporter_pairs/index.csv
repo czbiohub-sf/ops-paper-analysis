@@ -1,0 +1,5 @@
+group,gene,marker,i,key,exp,well,fluor,rank,x,y
+MICOS13,MICOS13,"mitochondria, ChromaLIVE 561 excitation",0,MICOS13_0,ops0122_20260211,A1,mCherry,2,83219,18055
+KIF23,KIF23,"chromatin, H2BC21",7,KIF23_7,ops0130_20260304,A1,mCherry,85,23067,58036
+RAB7A,RAB7A,"lysosome, LysoTracker live-cell dye",4,RAB7A_4,ops0113_20251219,A3,GFP,42,46045,44821
+TSC1|NPM3,TSC1,"nucleolus-GC, NPM3",1,TSC1__NPM3_1,ops0117_20260128,A3,GFP,22,16946,46594

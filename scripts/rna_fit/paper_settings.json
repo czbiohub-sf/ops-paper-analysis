@@ -1,5 +1,4 @@
 {
-  "pca_cell": {"components": 50, "seed": 0},
   "pseudobulk": {"components": 50, "seed": 0},
   "svaeplus": {"latent": 50, "hidden": 256, "layers": 2, "dropout": 0.05, "mask_penalty": 1.0, "kl_warmup": 200, "phase1_epochs": 300, "phase2_epochs": 100, "phase1_batch": 4096, "phase2_batch": 1024, "seed": 1024},
   "contrastivevi": {"salient": 50, "background": 30, "hidden": 256, "layers": 1, "epochs": 100, "batch_size": 128, "seed": 0},

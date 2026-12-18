@@ -1,23 +1,14 @@
-"""Fit the selected PCA and pseudobulk baselines from the unnormalized count matrix."""
+"""Fit the pseudobulk and pseudobulk PCA baselines from the unnormalized count matrix."""
 
 import anndata as ad
 import numpy as np
 import scanpy as sc
 
-from common import CONTROL, cell_embedding, guide_embedding, sum_counts
+from common import CONTROL, guide_embedding, sum_counts
 
 
 def fit(method, counts, settings, work, threads):
     adata = ad.read_h5ad(counts)
-    if method == "pca_cell":
-        adata.obs["total_counts"] = np.asarray(adata.X.sum(axis=1)).ravel()
-        sc.pp.normalize_total(adata, target_sum=1e4)
-        sc.pp.log1p(adata)
-        sc.pp.regress_out(adata, ["total_counts"], n_jobs=threads)
-        sc.pp.scale(adata)
-        sc.pp.pca(adata, n_comps=settings["components"], svd_solver="arpack", random_state=settings["seed"])
-        return {"pca_cell": cell_embedding(adata.obsm["X_pca"], adata.obs)}
-
     sums, obs = sum_counts(adata, adata.obs["sgRNA"])
     pb = ad.AnnData(sums.astype(np.float64), obs=obs, var=adata.var[[]].copy())
     del sums, adata

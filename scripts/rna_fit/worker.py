@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 
-MODULES = {"pca_cell": "baselines", "pseudobulk": "baselines", "contrastivevi": "contrastive",
+MODULES = {"pseudobulk": "baselines", "contrastivevi": "contrastive",
            "contrastivevi_plus": "contrastive", "svaeplus": "spike_slab",
            "cnmf": "factorization", "cnmf_single_cell": "factorization"}
 

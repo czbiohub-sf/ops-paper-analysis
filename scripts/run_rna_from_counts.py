@@ -22,7 +22,6 @@ YAML = "EBI_complexes_v1_old_gene_names.yaml"
 # Training happens once per method. Two methods each produce two representations.
 METHODS = {
     "pseudobulk": ("cpu", "baselines", ("pca_pseudobulk", "pseudobulk")),
-    "pca_cell": ("cpu", "baselines", ("pca_cell",)),
     "contrastivevi": ("contrastivevi", "contrastive", ("contrastivevi",)),
     "contrastivevi_plus": ("contrastivevi_plus", "contrastive", ("contrastivevi_plus",)),
     "svaeplus": ("svaeplus", "spike_slab", ("svaeplus", "svaeplus_guide_latents")),
@@ -114,8 +113,7 @@ def fit_method(method, args):
         sources = {name: digest(FIT / name) for name in files}
         if marker.exists():
             saved = json.loads(marker.read_text())
-            same_pca_threads = method != "pca_cell" or saved.get("threads") == args.threads
-            if (saved["source_sha256"] == sources and same_pca_threads and
+            if (saved["source_sha256"] == sources and
                 all((run / "embeddings" / (s + ".npz")).is_file() and
                     digest(run / "embeddings" / (s + ".npz")) == saved["outputs"][s] for s in stems)):
                 print("Reusing verified fit:", method, flush=True)
