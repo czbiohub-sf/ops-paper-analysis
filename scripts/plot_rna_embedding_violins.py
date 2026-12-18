@@ -1,4 +1,4 @@
-"""Recompute the RNA embedding mAP scores and draw the two supplementary figures."""
+"""Recompute the RNA embedding mAP scores and draw Supp. Figure 13E."""
 
 import argparse
 import os
@@ -87,7 +87,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
     parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR)
-    parser.add_argument("--normalization", choices=FIGURE_STEMS, help="Default: run both figures.")
+    parser.add_argument("--normalization", choices=FIGURE_STEMS, help="Default: all normalizations in FIGURE_STEMS.")
     args = parser.parse_args()
     for normalization in ([args.normalization] if args.normalization else FIGURE_STEMS):
         scores = score_embeddings(args.data_dir, normalization)

@@ -42,22 +42,7 @@ scripts/run_notebooks.sh figure_5
 scripts/run_notebooks.sh target_gene_selection
 ```
 
-Supp. Figure 13E reads saved CROP-seq embeddings from `RNA_embeddings_comparison_inputs_v2.zip` (252 MB, SHA-256 `de52137ea12374c4034705c97b30dc5730188445da6bb8d28acc0b94898864d5`). Put it in `data/`, then run:
-
-```bash
-unzip -oq data/RNA_embeddings_comparison_inputs_v2.zip -d data
-(cd data/figures/SI/RNA_embeddings_comparison && sha256sum -c SHA256SUMS)
-scripts/run_notebooks.sh SI/RNA_embeddings_comparison
-```
-
-To refit the embeddings from raw counts instead (optional), use `RNA_embeddings_comparison_raw_inputs.zip` (1.8 GB: the 561,951-cell × 6,526-gene count matrix and the EBI YAML). `setup_envs.sh` builds four pinned Linux x86-64 environments (CPU: Scanpy, PyDESeq2, cNMF; ContrastiveVI 1.2.0; ContrastiveVI+ 0.20.3; sVAE+ 0.18.0). Fit settings are in `scripts/rna_fit/paper_settings.json`.
-
-```bash
-unzip -oq data/RNA_embeddings_comparison_raw_inputs.zip -d data
-(cd data/figures/SI/RNA_embeddings_comparison && sha256sum -c SHA256SUMS.raw)
-scripts/rna_fit/setup_envs.sh
-uv run --locked python scripts/run_rna_from_counts.py --counts data/figures/SI/RNA_embeddings_comparison/raw_counts.h5ad --threads 32
-```
+Supp. Figure 13E needs a separate input bundle; see [its README](notebooks/SI/RNA_embeddings_comparison/README.md).
 
 ## Organization
 The structure of this repo is illustrated below.
