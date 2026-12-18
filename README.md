@@ -53,34 +53,20 @@ The structure of this repo is illustrated below.
 │   ├── figure_3/                   # one folder per panel
 │   │   ├── panel_A_schematic/
 │   │   │   └── atlas_construction_schematic.py
-│   │   ├── panel_B_accuracy/
-│   │   │   └── eval_accuracy_curves.ipynb
 │   │   ├── panel_B_accuracy_fov_split/
 │   │   │   └── eval_accuracy_curves_fov_split.ipynb
-│   │   ├── panel_C_scaling/
-│   │   │   └── training_data_scaling.ipynb
 │   │   ├── panel_C_scaling_fov_split/
 │   │   │   └── training_data_scaling_fov_split.ipynb
 │   │   ├── panel_H_emc_lipidomics/
 │   │   │   └── emc_tg_lipidomics.ipynb
-│   │   ├── ntc_pseudogene/
-│   │   │   └── ntc_pseudogene_accuracy.ipynb
 │   │   ├── panel_phase_only_vs_reporter/
 │   │   │   └── phase_only_vs_reporter.ipynb
-│   │   ├── panel_phase_reporter_pairs/
-│   │   │   └── phase_reporter_pairs.ipynb
-│   │   └── panel_ribosome_40s_60s/
-│   │       └── ribosome_40s_60s_phase_panel.ipynb
+│   │   └── panel_phase_reporter_pairs/
+│   │       └── phase_reporter_pairs.ipynb
 │   ├── figure_4/
-│   │   ├── BCD_traversals/
-│   │   │   ├── counterfactual_traversal_violins.ipynb
-│   │   │   ├── phase_pixel_stability.ipynb
-│   │   │   └── supp_seeds_combined.ipynb
-│   │   ├── cross_model_map/
-│   │   │   └── cross_model_map.ipynb
-│   │   └── traversal_validation/   # R1-7 / R2-6 rebuttal figures + small input CSVs
-│   │       ├── rank_vs_real_ko.ipynb
-│   │       └── distance_and_negative_phi.ipynb
+│   │   └── BCD_traversals/
+│   │       ├── counterfactual_traversal_violins.ipynb
+│   │       └── supp_seeds_combined.ipynb
 │   ├── figure_5/
 │   │   ├── 5B_fitness_correlations.ipynb
 │   │   ├── 5HI_live_vs_fixed.ipynb
@@ -95,13 +81,24 @@ The structure of this repo is illustrated below.
 │   ├── SI/
 │   │   ├── 1D_fitness_correlation_heatmap.ipynb
 │   │   ├── 1F_size_correlation.ipynb
+│   │   ├── 7D_pca_threshold_sweep.ipynb   # + 7D_pca_sweep_{first,second}_pca.csv
+│   │   ├── 8A_ntc_pseudogene_accuracy.ipynb   # + 8A_ntc_pseudogene_accuracy_summary.csv
+│   │   ├── 8B_rank_agreement_spearman.ipynb   # + 8B_rank_agreement_spearman_per_gene.csv
+│   │   ├── 8C_heldout_fov_violin.ipynb   # + 8C_heldout_fov_map.csv
+│   │   ├── 8G_phase_vs_reporter_map.ipynb   # + 8G_phase_vs_reporter_map.csv
+│   │   ├── 9AB_traversal_validation/   # + small input CSVs
+│   │   │   ├── rank_vs_real_ko.ipynb   # 9A, rank among all real cells
+│   │   │   ├── phase_pixel_stability.ipynb   # 9B, TAF1B, nucleoli removed
+│   │   │   └── distance_and_negative_phi.ipynb
+│   │   ├── 10ABCD_ribosome_40s_60s/
+│   │   │   └── 10ABCD_ribosome_40s_60s_phase_panel.ipynb
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── 14D.ipynb
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
 │   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── analysis_plots_co_cultureQC.ipynb
-│   │   ├── figure_S1.ipynb
+│   │   ├── 1C_cells_per_gene_histogram.ipynb   # + 1C_*.csv
 │   │   └── RNA_embeddings_comparison/
 │   │       ├── 00_prepare_embeddings.ipynb
 │   │       ├── mAP_no_zscoring_violins.ipynb
