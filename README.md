@@ -49,7 +49,7 @@ The structure of this repo is illustrated below.
 │   ├── figure_1/
 │   │   └── experiment_correlations.ipynb
 │   ├── figure_2/
-│   │   └── model_comparison.ipynb
+│   │   └── 2D_model_comparison.ipynb
 │   ├── figure_3/
 │   │   ├── 3A_schematic/
 │   │   │   └── atlas_construction_schematic.py
@@ -59,14 +59,13 @@ The structure of this repo is illustrated below.
 │   │   │   └── training_data_scaling_fov_split.ipynb
 │   │   ├── 3G_lipid_droplets/
 │   │   │   └── lipid_droplets.ipynb   # + per-cell CSV
-│   │   ├── panel_phase_only_vs_reporter/
+│   │   ├── 3LMN_traversals/
+│   │   │   ├── counterfactual_traversal_violins.ipynb
+│   │   │   └── supp_seeds_combined.ipynb
+│   │   ├── panel_phase_only_vs_reporter/   # older version of SI 8G
 │   │   │   └── phase_only_vs_reporter.ipynb
-│   │   └── panel_phase_reporter_pairs/
+│   │   └── panel_phase_reporter_pairs/   # older version of SI 8D
 │   │       └── phase_reporter_pairs.ipynb
-│   ├── figure_4/
-│   │   └── BCD_traversals/
-│   │       ├── counterfactual_traversal_violins.ipynb
-│   │       └── supp_seeds_combined.ipynb
 │   ├── figure_5/
 │   │   ├── 5A_gene_x_marker.ipynb
 │   │   ├── 5B_fitness_correlations.ipynb
