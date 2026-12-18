@@ -93,6 +93,7 @@ The structure of this repo is illustrated below.
 │   ├── SI/
 │   │   ├── 1D_fitness_correlation_heatmap.ipynb
 │   │   ├── 1F_size_correlation.ipynb
+│   │   ├── 8C_heldout_fov_violin.ipynb   # + 8C_heldout_fov_map.csv
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── 14D.ipynb
