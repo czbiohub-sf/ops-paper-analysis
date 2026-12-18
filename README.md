@@ -57,28 +57,23 @@ The structure of this repo is illustrated below.
 │   │   │   └── 3B_eval_accuracy_curves_fov_split.ipynb
 │   │   ├── 3C_scaling_fov_split/
 │   │   │   └── 3C_training_data_scaling_fov_split.ipynb
-│   │   ├── 3G_lipid_droplets/
-│   │   │   └── 3G_lipid_droplets.ipynb   # + per-cell CSV
-│   │   ├── 8D_phase_reporter_pairs_earlier/   # earlier 5-KO version of SI 8D
-│   │   │   └── 8D_phase_reporter_pairs_earlier.ipynb
-│   │   └── 8G_phase_only_vs_reporter_earlier/   # earlier version of SI 8G
-│   │       └── 8G_phase_only_vs_reporter_earlier.ipynb
+│   │   └── 3G_lipid_droplets/
+│   │       └── 3G_lipid_droplets.ipynb   # + per-cell CSV
 │   ├── figure_4/
 │   │   └── 4BCD_traversals/
-│   │       ├── 4BCD_counterfactual_traversal_violins.ipynb
-│   │       └── 9CDE_supp_seeds_combined.ipynb
+│   │       └── 4BCD_counterfactual_traversal_violins.ipynb
 │   ├── figure_5/
 │   │   ├── 5A_gene_x_marker.ipynb
 │   │   ├── 5B_fitness_correlations.ipynb
 │   │   ├── 5C_marker_similarity_clustermap.ipynb
 │   │   ├── 5EF_reporter_titration_plots.ipynb
-│   │   ├── 5HI_live_vs_fixed.ipynb
-│   │   └── 6F_npm3_circularity_pooled_controls_earlier.ipynb   # superseded by 6F
+│   │   └── 5HI_live_vs_fixed.ipynb
 │   ├── figure_6/
 │   │   ├── 6B_rna_ops_metrics.ipynb
 │   │   ├── 6C_mAP_complex_KO_scatter.ipynb
 │   │   ├── 6D_joint_heatmap.ipynb
-│   │   └── 6F_npm3_circularity.ipynb   # + CSV
+│   │   ├── 6F_npm3_circularity.ipynb   # + CSV
+│   │   └── 6F_npm3_circularity_pooled_controls_earlier.ipynb   # earlier pooled-control version
 │   ├── SI/
 │   │   ├── 1A_go_coverage.ipynb   # + CSV
 │   │   ├── 1C_cells_per_gene_histogram.ipynb   # + CSVs
@@ -91,14 +86,19 @@ The structure of this repo is illustrated below.
 │   │   ├── 8B_rank_agreement_spearman.ipynb   # + CSV
 │   │   ├── 8C_heldout_fov_violin.ipynb   # + CSV
 │   │   ├── 8D_phase_reporter_pairs.ipynb   # + crops folder
+│   │   ├── 8D_phase_reporter_pairs_earlier/   # earlier 5-KO version
+│   │   │   └── 8D_phase_reporter_pairs_earlier.ipynb
 │   │   ├── 8F_protein_depletion.ipynb   # + CSV
 │   │   ├── 8G_phase_vs_reporter_map.ipynb   # + CSV
+│   │   ├── 8G_phase_only_vs_reporter_earlier/   # earlier version
+│   │   │   └── 8G_phase_only_vs_reporter_earlier.ipynb
 │   │   ├── 9AB_traversal_validation/   # + CSVs
 │   │   │   ├── 9A_rank_vs_real_ko.ipynb
 │   │   │   ├── 9B_phase_pixel_stability.ipynb
 │   │   │   └── rebuttal_distance_and_negative_phi.ipynb   # rebuttal only
 │   │   ├── 9CDE_traversal_seeds/
-│   │   │   └── 9CDE_traversal_seeds.ipynb   # + seed tiles (npz)
+│   │   │   ├── 9CDE_traversal_seeds.ipynb   # + seed tiles (npz)
+│   │   │   └── 9CDE_supp_seeds_combined_earlier.ipynb   # earlier version
 │   │   ├── 10ABCD_ribosome_40s_60s/
 │   │   │   └── 10ABCD_ribosome_40s_60s_phase_panel.ipynb
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
