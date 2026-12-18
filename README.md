@@ -114,9 +114,6 @@ The structure of this repo is illustrated below.
 │   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── 16A_cct_npm1.ipynb   # + CSV, image tiles
 │   │   └── 16B_protein_depletion.ipynb   # + CSV
-│   ├── unassigned/              # analyses not matched to a figure legend
-│   │   ├── co_culture_growth_qc.ipynb
-│   │   └── experiment_correlations.ipynb
 │   └── target_gene_selection/   # gene-panel selection (no figure output)
 │       └── gene_panel_selection.ipynb
 ├── scripts/
