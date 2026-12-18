@@ -107,8 +107,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── RNA_embeddings_comparison/   # 13E; folder name used by its data paths
 │   │   │   ├── 00_prepare_embeddings.ipynb
-│   │   │   ├── mAP_no_zscoring_violins.ipynb
-│   │   │   └── mAP_zscoring_violins.ipynb
+│   │   │   └── mAP_zscoring_violins.ipynb   # 13E (six embeddings, z-scored to NTC)
 │   │   ├── 14D_pairwise_correlation_boxplots.ipynb
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
 │   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb

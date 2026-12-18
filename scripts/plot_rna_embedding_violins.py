@@ -5,7 +5,6 @@ import os
 from pathlib import Path
 
 import matplotlib.pyplot as plt
-from matplotlib.patches import Patch
 import numpy as np
 from scipy.stats import gaussian_kde
 
@@ -25,10 +24,9 @@ RAW_COUNTS = os.environ.get("RNA_EMBEDDING_COUNTS")
 RUN_DIR = project_path("RNA_EMBEDDING_RUN_DIR", SI_OUTPUT / "from_raw_counts")
 DATA_DIR = RUN_DIR if RAW_COUNTS else project_path("RNA_EMBEDDING_DATA_DIR", "data/figures/SI/RNA_embeddings_comparison")
 OUTPUT_DIR = project_path("RNA_EMBEDDING_OUTPUT_DIR", RUN_DIR / "figures" if RAW_COUNTS else SI_OUTPUT)
-TITLES = {"raw": "No z-scoring", "zscore_ntc": "Z-scored to the control guides"}
 METRICS = {"geneKO": "gene KO mAP", "complex": "protein complex mAP"}
 COLORS = {
-    "sVAE+": "#7ea5d3", "Cell-avg PCA": "#f8a167", "Pseudobulk PCA": "#fcd3b9",
+    "sVAE+": "#7ea5d3", "Pseudobulk PCA": "#fcd3b9",
     "ContrastiveVI": "#75c485", "ContrastiveVI+": "#bfe4c7", "cNMF": "#848384",
     "Pseudobulk": "#f7dc35",
 }
@@ -49,44 +47,28 @@ PAPER_STYLE = {
 
 
 def draw_violins(scores, displayed, normalization):
-    """Draw both metrics with equal violin widths and a black bar at each median."""
+    """One panel per metric, embeddings in ascending median order, black bar at each median."""
     selected = displayed.set_index(["metric", "embedding"])["variant"]
     distributions = scores.groupby(["metric", "variant"])["mean_average_precision"]
-    n_methods = len(VARIANTS)
-    gap = 1.5
-    x_min, x_max = -0.75, 2 * n_methods + gap - 0.25
-    # Dimensions in inches preserve the manuscript's panel and legend geometry.
-    ax_width, ax_height = (x_max - x_min) * 0.215, 1.15
-    legend_width = 0.062 * max(map(len, VARIANTS)) + 0.42
-    width, height = 0.36 + ax_width + 0.14 + legend_width, 0.27 + ax_height + 0.30
-    fig = plt.figure(figsize=(width, height))
-    ax = fig.add_axes([0.36 / width, 0.30 / height, ax_width / width, ax_height / height])
-    centers = []
-    for panel, metric in enumerate(METRICS):
-        start = panel * (n_methods + gap)
-        centers.append(start + (n_methods - 1) / 2)
-        for index, embedding in enumerate(VARIANTS):
-            x = start + index
-            variant = selected.loc[(metric, embedding)]
-            values = distributions.get_group((metric, variant)).to_numpy()
-            if values.min() < values.max():
-                grid = np.linspace(values.min(), values.max(), 256)
-                density = gaussian_kde(values)(grid)
+    fig, axes = plt.subplots(1, len(METRICS), figsize=(3.6, 2.6))
+    for ax, (metric, title) in zip(axes, METRICS.items()):
+        values = {name: distributions.get_group((metric, selected.loc[(metric, name)])).to_numpy()
+                  for name in VARIANTS}
+        order = sorted(values, key=lambda name: np.median(values[name]))
+        for x, name in enumerate(order):
+            v = values[name]
+            if v.min() < v.max():
+                grid = np.linspace(v.min(), v.max(), 256)
+                density = gaussian_kde(v)(grid)
                 half_width = 0.44 * density / density.max()
-                ax.fill_betweenx(grid, x - half_width, x + half_width, facecolor=COLORS[embedding],
+                ax.fill_betweenx(grid, x - half_width, x + half_width, facecolor=COLORS[name],
                                  edgecolor="none", linewidth=0, zorder=2)
-            ax.plot([x - 0.31, x + 0.31], [np.median(values)] * 2, color="black",
+            ax.plot([x - 0.31, x + 0.31], [np.median(v)] * 2, color="black",
                     linewidth=1.3, solid_capstyle="butt", zorder=3)
-
-    ax.set(xlim=(x_min, x_max), ylim=(0, 1))
-    ax.set_yticks(np.arange(0, 1.01, 0.2), labels=["0", "0.2", "0.4", "0.6", "0.8", "1.0"])
-    ax.set_xticks(centers, labels=list(METRICS.values()))
-    ax.tick_params(axis="x", length=0, pad=5)
-    ax.set_title(TITLES[normalization], loc="left", pad=6)
-    handles = [Patch(facecolor=COLORS[name], edgecolor="black", linewidth=0.4) for name in VARIANTS]
-    ax.legend(handles, list(VARIANTS), loc="center left", bbox_to_anchor=(1.0, 0.5),
-              bbox_transform=ax.transAxes, frameon=False, handlelength=0.95, handleheight=0.95,
-              handletextpad=0.5, labelspacing=0.3, borderaxespad=0.9, borderpad=0)
+        ax.set(xlim=(-0.6, len(order) - 0.4), ylim=(0, 1), ylabel="mAP", title=title)
+        ax.set_yticks(np.arange(0, 1.01, 0.2), labels=[f"{t:.1f}" for t in np.arange(0, 1.01, 0.2)])
+        ax.set_xticks(range(len(order)), labels=order, rotation=45, ha="right", rotation_mode="anchor")
+    fig.tight_layout()
     return fig
 
 
