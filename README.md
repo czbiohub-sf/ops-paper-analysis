@@ -85,6 +85,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 8B_rank_agreement_spearman.ipynb   # + 8B_rank_agreement_spearman_per_gene.csv
 │   │   ├── 8C_heldout_fov_violin.ipynb   # + 8C_heldout_fov_map.csv
 │   │   ├── 8D_phase_reporter_pairs.ipynb   # + 8D_phase_reporter_pairs/ (crops, index.csv)
+│   │   ├── 8F_protein_depletion.ipynb   # + CSV (MALE061 target intensities)
 │   │   ├── 8G_phase_vs_reporter_map.ipynb   # + 8G_phase_vs_reporter_map.csv
 │   │   ├── 9AB_traversal_validation/   # + small input CSVs
 │   │   │   ├── rank_vs_real_ko.ipynb   # 9A, rank among all real cells
@@ -102,6 +103,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
 │   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── 16A_cct_npm1.ipynb   # + circularity CSV, image tiles
+│   │   ├── 16B_protein_depletion.ipynb   # + CSV (MALE059 target intensities)
 │   │   ├── analysis_plots_co_cultureQC.ipynb
 │   │   ├── 1C_cells_per_gene_histogram.ipynb   # + 1C_*.csv
 │   │   ├── 1A_go_coverage.ipynb   # + CSV
