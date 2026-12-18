@@ -84,6 +84,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 8A_ntc_pseudogene_accuracy.ipynb   # + 8A_ntc_pseudogene_accuracy_summary.csv
 │   │   ├── 8B_rank_agreement_spearman.ipynb   # + 8B_rank_agreement_spearman_per_gene.csv
 │   │   ├── 8C_heldout_fov_violin.ipynb   # + 8C_heldout_fov_map.csv
+│   │   ├── 8D_phase_reporter_pairs.ipynb   # + 8D_phase_reporter_pairs/ (crops, index.csv)
 │   │   ├── 8G_phase_vs_reporter_map.ipynb   # + 8G_phase_vs_reporter_map.csv
 │   │   ├── 9AB_traversal_validation/   # + small input CSVs
 │   │   │   ├── rank_vs_real_ko.ipynb   # 9A, rank among all real cells
