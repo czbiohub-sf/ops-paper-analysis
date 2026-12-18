@@ -61,6 +61,8 @@ The structure of this repo is illustrated below.
 │   │   │   └── training_data_scaling.ipynb
 │   │   ├── panel_C_scaling_fov_split/
 │   │   │   └── training_data_scaling_fov_split.ipynb
+│   │   ├── panel_H_emc_lipidomics/
+│   │   │   └── emc_tg_lipidomics.ipynb
 │   │   ├── ntc_pseudogene/
 │   │   │   └── ntc_pseudogene_accuracy.ipynb
 │   │   ├── panel_phase_only_vs_reporter/
