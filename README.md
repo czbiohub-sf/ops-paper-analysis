@@ -57,8 +57,6 @@ The structure of this repo is illustrated below.
 │   │   │   └── eval_accuracy_curves.ipynb
 │   │   ├── panel_B_accuracy_fov_split/
 │   │   │   └── eval_accuracy_curves_fov_split.ipynb
-│   │   ├── panel_C_scaling/
-│   │   │   └── training_data_scaling.ipynb
 │   │   ├── panel_C_scaling_fov_split/
 │   │   │   └── training_data_scaling_fov_split.ipynb
 │   │   ├── ntc_pseudogene/
