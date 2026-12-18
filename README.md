@@ -75,7 +75,8 @@ The structure of this repo is illustrated below.
 │   ├── figure_6/
 │   │   ├── 6B_rna_ops_metrics.ipynb
 │   │   ├── 6C_mAP_complex_KO_scatter.ipynb
-│   │   └── 6D_joint_heatmap.ipynb
+│   │   ├── 6D_joint_heatmap.ipynb
+│   │   └── 6F_npm3_circularity.ipynb   # + circularity CSV
 │   ├── SI/
 │   │   ├── 1D_fitness_correlation_heatmap.ipynb
 │   │   ├── 1F_size_correlation.ipynb
