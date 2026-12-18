@@ -1,0 +1,388 @@
+metric,reporter,method,mean_map
+activity,5xUPRE,mean,0.551565795908498
+activity,ChromaLIVE 488 excitation,mean,0.49773458234066387
+activity,"ER, NCLN",mean,0.4998747479353443
+activity,"ER, SEC61B",mean,0.6393511513478027
+activity,"ER/Golgi COP-II, SEC23A",mean,0.47620765001066584
+activity,"ER/Golgi, COPE",mean,0.5587524545962553
+activity,"ER/golgi bridge, VAPA",mean,0.5123193403103563
+activity,"Fe2+, FeRhoNox live-cell dye",mean,0.5145656267177809
+activity,Phase,mean,0.9318415574113329
+activity,"actin filament, FastAct_SPY555 Live Cell Dye",mean,0.758892032827457
+activity,"autophagosome, ATG101",mean,0.4530549772717031
+activity,"autophagosome, MAP1LC3B",mean,0.6462270239543869
+activity,"caspase activity, CellEvent-Caspase live-cell dye",mean,0.39197414825075577
+activity,"cell proliferation marker, MKI67",mean,0.5572186226067611
+activity,"chaperones, HSPA1B",mean,0.4425953383213809
+activity,"chromatin, H2BC21",mean,0.6028211286266768
+activity,"cis-Golgi, mStayGold-CENPRaltORF",mean,0.5413771834744743
+activity,"clathrin vesicles, CLTA",mean,0.4169575715996926
+activity,"early endosome, EEA1",mean,0.40713856422793493
+activity,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",mean,0.5018954648816113
+activity,"endosome, VPS35",mean,0.320232219193623
+activity,"intermediate filaments, VIM",mean,0.5811008592330855
+activity,"laminin, LMNB1",mean,0.4969366064589648
+activity,"late endosome, RAB7A",mean,0.3043790938602348
+activity,"lipid droplet, BODIPY live cell dye",mean,0.5249868925209364
+activity,"lipid droplet, PLIN2",mean,0.29673521426989397
+activity,"lysosome, LAMP1",mean,0.33886434029672396
+activity,"lysosome, LysoTracker live-cell dye",mean,0.5971717144592278
+activity,"microtubules, MAP4",mean,0.3891356284494851
+activity,"mitochondria, ChromaLIVE 561 excitation",mean,0.6264375449922523
+activity,"mitochondria, TOMM70A",mean,0.33155859961741824
+activity,"nuclear speckles, SRRM2",mean,0.7339076164722447
+activity,"nucleolus-DFC, FBL",mean,0.49014561300132986
+activity,"nucleolus-GC, NPM3",mean,0.5710862929029255
+activity,"nucleus, NucleoLIVE Live Cell dye",mean,0.7722215426102101
+activity,"oxidative stress, CellROX live-cell dye",mean,0.5250051374559302
+activity,"peroxisome, Peroxi_SPY650 live cell dye",mean,0.5176684775973877
+activity,"plasma membrane, ATP1B3",mean,0.5684462596549326
+activity,"plasma membrane, SLC3A2",mean,0.3320829089508146
+activity,"proteasome, PSMB7",mean,0.5744346659069585
+activity,"recycling endosome, TFRC",mean,0.5112545804723192
+activity,"stress granule, G3BP1",mean,0.5172089982033082
+activity,"trans-Golgi, VAMP3",mean,0.4175958442108417
+activity,5xUPRE,median,0.5268628000654685
+activity,ChromaLIVE 488 excitation,median,0.44398961177525653
+activity,"ER, NCLN",median,0.4551967408755191
+activity,"ER, SEC61B",median,0.6171429133078731
+activity,"ER/Golgi COP-II, SEC23A",median,0.4329945262874858
+activity,"ER/Golgi, COPE",median,0.4855501500971928
+activity,"ER/golgi bridge, VAPA",median,0.4529251415441943
+activity,"Fe2+, FeRhoNox live-cell dye",median,0.47454854414572717
+activity,Phase,median,0.9294499133555556
+activity,"actin filament, FastAct_SPY555 Live Cell Dye",median,0.7019188892613634
+activity,"autophagosome, ATG101",median,0.39240864323099944
+activity,"autophagosome, MAP1LC3B",median,0.6238079780943981
+activity,"caspase activity, CellEvent-Caspase live-cell dye",median,0.3452504026803552
+activity,"cell proliferation marker, MKI67",median,0.5200180066233979
+activity,"chaperones, HSPA1B",median,0.3914373847063635
+activity,"chromatin, H2BC21",median,0.5552751433181844
+activity,"cis-Golgi, mStayGold-CENPRaltORF",median,0.49892763128590545
+activity,"clathrin vesicles, CLTA",median,0.37566708241369023
+activity,"early endosome, EEA1",median,0.37106890653955094
+activity,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",median,0.43362589327951356
+activity,"endosome, VPS35",median,0.2754404766563944
+activity,"intermediate filaments, VIM",median,0.5289069290153385
+activity,"laminin, LMNB1",median,0.4531967389741228
+activity,"late endosome, RAB7A",median,0.2595153979390275
+activity,"lipid droplet, BODIPY live cell dye",median,0.4841127296913797
+activity,"lipid droplet, PLIN2",median,0.24619309885702934
+activity,"lysosome, LAMP1",median,0.273979358433524
+activity,"lysosome, LysoTracker live-cell dye",median,0.5811406155165106
+activity,"microtubules, MAP4",median,0.34574848790357343
+activity,"mitochondria, ChromaLIVE 561 excitation",median,0.5739842421349213
+activity,"mitochondria, TOMM70A",median,0.2833042913396399
+activity,"nuclear speckles, SRRM2",median,0.715746018854307
+activity,"nucleolus-DFC, FBL",median,0.4435102472876339
+activity,"nucleolus-GC, NPM3",median,0.5128354011863241
+activity,"nucleus, NucleoLIVE Live Cell dye",median,0.7465208682642633
+activity,"oxidative stress, CellROX live-cell dye",median,0.46643190581697574
+activity,"peroxisome, Peroxi_SPY650 live cell dye",median,0.5036012969036523
+activity,"plasma membrane, ATP1B3",median,0.5288267368689819
+activity,"plasma membrane, SLC3A2",median,0.25909639034009696
+activity,"proteasome, PSMB7",median,0.5162935692659204
+activity,"recycling endosome, TFRC",median,0.4453381705883757
+activity,"stress granule, G3BP1",median,0.4772096745249805
+activity,"trans-Golgi, VAMP3",median,0.3796895796221489
+activity,5xUPRE,trimmed_mean,0.5554719979481443
+activity,ChromaLIVE 488 excitation,trimmed_mean,0.49198037740456463
+activity,"ER, NCLN",trimmed_mean,0.5007829523195493
+activity,"ER, SEC61B",trimmed_mean,0.6442717047275168
+activity,"ER/Golgi COP-II, SEC23A",trimmed_mean,0.4760005415490494
+activity,"ER/Golgi, COPE",trimmed_mean,0.5397715019497709
+activity,"ER/golgi bridge, VAPA",trimmed_mean,0.502617752002665
+activity,"Fe2+, FeRhoNox live-cell dye",trimmed_mean,0.516921734109092
+activity,Phase,trimmed_mean,0.9328459118582856
+activity,"actin filament, FastAct_SPY555 Live Cell Dye",trimmed_mean,0.7547541734301121
+activity,"autophagosome, ATG101",trimmed_mean,0.4558075771849139
+activity,"autophagosome, MAP1LC3B",trimmed_mean,0.6500319548102621
+activity,"caspase activity, CellEvent-Caspase live-cell dye",trimmed_mean,0.3882849407989618
+activity,"cell proliferation marker, MKI67",trimmed_mean,0.558255245106011
+activity,"chaperones, HSPA1B",trimmed_mean,0.44312742018571294
+activity,"chromatin, H2BC21",trimmed_mean,0.602587439935982
+activity,"cis-Golgi, mStayGold-CENPRaltORF",trimmed_mean,0.5434691019338288
+activity,"clathrin vesicles, CLTA",trimmed_mean,0.4132996944034682
+activity,"early endosome, EEA1",trimmed_mean,0.40604042838560067
+activity,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",trimmed_mean,0.49261198971210113
+activity,"endosome, VPS35",trimmed_mean,0.3165386233983862
+activity,"intermediate filaments, VIM",trimmed_mean,0.5735202760227766
+activity,"laminin, LMNB1",trimmed_mean,0.4957190110055089
+activity,"late endosome, RAB7A",trimmed_mean,0.30417670397487273
+activity,"lipid droplet, BODIPY live cell dye",trimmed_mean,0.5273514151140313
+activity,"lipid droplet, PLIN2",trimmed_mean,0.28660559627408383
+activity,"lysosome, LAMP1",trimmed_mean,0.3332398802335278
+activity,"lysosome, LysoTracker live-cell dye",trimmed_mean,0.6017910245709618
+activity,"microtubules, MAP4",trimmed_mean,0.3896747992319837
+activity,"mitochondria, ChromaLIVE 561 excitation",trimmed_mean,0.6201148630957951
+activity,"mitochondria, TOMM70A",trimmed_mean,0.33156481699097035
+activity,"nuclear speckles, SRRM2",trimmed_mean,0.7338254584330032
+activity,"nucleolus-DFC, FBL",trimmed_mean,0.484458416097581
+activity,"nucleolus-GC, NPM3",trimmed_mean,0.560157671794489
+activity,"nucleus, NucleoLIVE Live Cell dye",trimmed_mean,0.7729950152452393
+activity,"oxidative stress, CellROX live-cell dye",trimmed_mean,0.519708078838513
+activity,"peroxisome, Peroxi_SPY650 live cell dye",trimmed_mean,0.5271128479254227
+activity,"plasma membrane, ATP1B3",trimmed_mean,0.5740356225240935
+activity,"plasma membrane, SLC3A2",trimmed_mean,0.3147445540708366
+activity,"proteasome, PSMB7",trimmed_mean,0.575448009007813
+activity,"recycling endosome, TFRC",trimmed_mean,0.5021090275450181
+activity,"stress granule, G3BP1",trimmed_mean,0.5188366334336089
+activity,"trans-Golgi, VAMP3",trimmed_mean,0.4193988258579646
+distinctiveness,5xUPRE,mean,0.046576506793666456
+distinctiveness,ChromaLIVE 488 excitation,mean,0.07131796645730816
+distinctiveness,"ER, NCLN",mean,0.06304191471212177
+distinctiveness,"ER, SEC61B",mean,0.11655531902131842
+distinctiveness,"ER/Golgi COP-II, SEC23A",mean,0.08581568737107405
+distinctiveness,"ER/Golgi, COPE",mean,0.07717020976776039
+distinctiveness,"ER/golgi bridge, VAPA",mean,0.05256119182852752
+distinctiveness,"Fe2+, FeRhoNox live-cell dye",mean,0.07352734854621407
+distinctiveness,Phase,mean,0.48925023988594046
+distinctiveness,"actin filament, FastAct_SPY555 Live Cell Dye",mean,0.14175210482599065
+distinctiveness,"autophagosome, ATG101",mean,0.05763519571618302
+distinctiveness,"autophagosome, MAP1LC3B",mean,0.09658526144937486
+distinctiveness,"caspase activity, CellEvent-Caspase live-cell dye",mean,0.034179218498589764
+distinctiveness,"cell proliferation marker, MKI67",mean,0.07286835435035646
+distinctiveness,"chaperones, HSPA1B",mean,0.049930474872543464
+distinctiveness,"chromatin, H2BC21",mean,0.11640585530843649
+distinctiveness,"cis-Golgi, mStayGold-CENPRaltORF",mean,0.1299045070910056
+distinctiveness,"clathrin vesicles, CLTA",mean,0.054782191201598954
+distinctiveness,"early endosome, EEA1",mean,0.054877441280670056
+distinctiveness,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",mean,0.0667698474939708
+distinctiveness,"endosome, VPS35",mean,0.035803356711320754
+distinctiveness,"intermediate filaments, VIM",mean,0.10462046479949104
+distinctiveness,"laminin, LMNB1",mean,0.056431544676650146
+distinctiveness,"late endosome, RAB7A",mean,0.03220985766339253
+distinctiveness,"lipid droplet, BODIPY live cell dye",mean,0.09123113900829319
+distinctiveness,"lipid droplet, PLIN2",mean,0.025799826242202718
+distinctiveness,"lysosome, LAMP1",mean,0.03381100639110993
+distinctiveness,"lysosome, LysoTracker live-cell dye",mean,0.12246195826556641
+distinctiveness,"microtubules, MAP4",mean,0.04497468332791783
+distinctiveness,"mitochondria, ChromaLIVE 561 excitation",mean,0.11063921932855633
+distinctiveness,"mitochondria, TOMM70A",mean,0.03166679957897687
+distinctiveness,"nuclear speckles, SRRM2",mean,0.18152124791894794
+distinctiveness,"nucleolus-DFC, FBL",mean,0.08509238811086127
+distinctiveness,"nucleolus-GC, NPM3",mean,0.1069894241674818
+distinctiveness,"nucleus, NucleoLIVE Live Cell dye",mean,0.2110604943337619
+distinctiveness,"oxidative stress, CellROX live-cell dye",mean,0.07290381780077682
+distinctiveness,"peroxisome, Peroxi_SPY650 live cell dye",mean,0.04660320797588559
+distinctiveness,"plasma membrane, ATP1B3",mean,0.0884903275158716
+distinctiveness,"plasma membrane, SLC3A2",mean,0.03011085992761228
+distinctiveness,"proteasome, PSMB7",mean,0.11777132694290846
+distinctiveness,"recycling endosome, TFRC",mean,0.06439046600568553
+distinctiveness,"stress granule, G3BP1",mean,0.07326898731412314
+distinctiveness,"trans-Golgi, VAMP3",mean,0.05492751039468366
+distinctiveness,5xUPRE,median,0.03764290527153955
+distinctiveness,ChromaLIVE 488 excitation,median,0.06128980544173765
+distinctiveness,"ER, NCLN",median,0.05034612658827969
+distinctiveness,"ER, SEC61B",median,0.1018650621872241
+distinctiveness,"ER/Golgi COP-II, SEC23A",median,0.074939637040985
+distinctiveness,"ER/Golgi, COPE",median,0.06401412640369693
+distinctiveness,"ER/golgi bridge, VAPA",median,0.047554079567035994
+distinctiveness,"Fe2+, FeRhoNox live-cell dye",median,0.06100818112559174
+distinctiveness,Phase,median,0.46972562102136073
+distinctiveness,"actin filament, FastAct_SPY555 Live Cell Dye",median,0.12205933761899948
+distinctiveness,"autophagosome, ATG101",median,0.04732111805705049
+distinctiveness,"autophagosome, MAP1LC3B",median,0.0804478468587789
+distinctiveness,"caspase activity, CellEvent-Caspase live-cell dye",median,0.026388822609562913
+distinctiveness,"cell proliferation marker, MKI67",median,0.060961897904045804
+distinctiveness,"chaperones, HSPA1B",median,0.04130464360951027
+distinctiveness,"chromatin, H2BC21",median,0.10083867687025208
+distinctiveness,"cis-Golgi, mStayGold-CENPRaltORF",median,0.11271797869002528
+distinctiveness,"clathrin vesicles, CLTA",median,0.04594624627333366
+distinctiveness,"early endosome, EEA1",median,0.044914072463166935
+distinctiveness,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",median,0.05499196812767172
+distinctiveness,"endosome, VPS35",median,0.028890231635578176
+distinctiveness,"intermediate filaments, VIM",median,0.08942414510799919
+distinctiveness,"laminin, LMNB1",median,0.04775364435156352
+distinctiveness,"late endosome, RAB7A",median,0.025060794947478888
+distinctiveness,"lipid droplet, BODIPY live cell dye",median,0.07573885287862048
+distinctiveness,"lipid droplet, PLIN2",median,0.01946025157919886
+distinctiveness,"lysosome, LAMP1",median,0.024528724347620445
+distinctiveness,"lysosome, LysoTracker live-cell dye",median,0.10681824770543993
+distinctiveness,"microtubules, MAP4",median,0.035913434078719206
+distinctiveness,"mitochondria, ChromaLIVE 561 excitation",median,0.09457684280909585
+distinctiveness,"mitochondria, TOMM70A",median,0.025327937689936204
+distinctiveness,"nuclear speckles, SRRM2",median,0.16334658074968425
+distinctiveness,"nucleolus-DFC, FBL",median,0.074289520926707
+distinctiveness,"nucleolus-GC, NPM3",median,0.09124655522096028
+distinctiveness,"nucleus, NucleoLIVE Live Cell dye",median,0.1908148039604432
+distinctiveness,"oxidative stress, CellROX live-cell dye",median,0.05869654011615832
+distinctiveness,"peroxisome, Peroxi_SPY650 live cell dye",median,0.036368645980918254
+distinctiveness,"plasma membrane, ATP1B3",median,0.07327798398380392
+distinctiveness,"plasma membrane, SLC3A2",median,0.02363831123201547
+distinctiveness,"proteasome, PSMB7",median,0.10092772972462596
+distinctiveness,"recycling endosome, TFRC",median,0.053758834868041554
+distinctiveness,"stress granule, G3BP1",median,0.06209368873151607
+distinctiveness,"trans-Golgi, VAMP3",median,0.04503015018441156
+distinctiveness,5xUPRE,trimmed_mean,0.046463594599994
+distinctiveness,ChromaLIVE 488 excitation,trimmed_mean,0.07178389415976918
+distinctiveness,"ER, NCLN",trimmed_mean,0.06266321637608437
+distinctiveness,"ER, SEC61B",trimmed_mean,0.1172686664121853
+distinctiveness,"ER/Golgi COP-II, SEC23A",trimmed_mean,0.08570271927829308
+distinctiveness,"ER/Golgi, COPE",trimmed_mean,0.07677150412951846
+distinctiveness,"ER/golgi bridge, VAPA",trimmed_mean,0.05339396038367079
+distinctiveness,"Fe2+, FeRhoNox live-cell dye",trimmed_mean,0.0733231500603797
+distinctiveness,Phase,trimmed_mean,0.49007248450716107
+distinctiveness,"actin filament, FastAct_SPY555 Live Cell Dye",trimmed_mean,0.14177613690150295
+distinctiveness,"autophagosome, ATG101",trimmed_mean,0.05757299307241727
+distinctiveness,"autophagosome, MAP1LC3B",trimmed_mean,0.09476470338384202
+distinctiveness,"caspase activity, CellEvent-Caspase live-cell dye",trimmed_mean,0.03392404143827738
+distinctiveness,"cell proliferation marker, MKI67",trimmed_mean,0.0724532602178071
+distinctiveness,"chaperones, HSPA1B",trimmed_mean,0.05182036249732193
+distinctiveness,"chromatin, H2BC21",trimmed_mean,0.11759177244632664
+distinctiveness,"cis-Golgi, mStayGold-CENPRaltORF",trimmed_mean,0.1302617848341489
+distinctiveness,"clathrin vesicles, CLTA",trimmed_mean,0.054184443934708774
+distinctiveness,"early endosome, EEA1",trimmed_mean,0.05507147073469072
+distinctiveness,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",trimmed_mean,0.06621058674873172
+distinctiveness,"endosome, VPS35",trimmed_mean,0.03462297323170164
+distinctiveness,"intermediate filaments, VIM",trimmed_mean,0.10388822702551252
+distinctiveness,"laminin, LMNB1",trimmed_mean,0.05730284477086771
+distinctiveness,"late endosome, RAB7A",trimmed_mean,0.030771582230902886
+distinctiveness,"lipid droplet, BODIPY live cell dye",trimmed_mean,0.09170497100634571
+distinctiveness,"lipid droplet, PLIN2",trimmed_mean,0.024214277566521964
+distinctiveness,"lysosome, LAMP1",trimmed_mean,0.0326956393714779
+distinctiveness,"lysosome, LysoTracker live-cell dye",trimmed_mean,0.12254607358938491
+distinctiveness,"microtubules, MAP4",trimmed_mean,0.04390890395811733
+distinctiveness,"mitochondria, ChromaLIVE 561 excitation",trimmed_mean,0.11007049144200479
+distinctiveness,"mitochondria, TOMM70A",trimmed_mean,0.03075852650234386
+distinctiveness,"nuclear speckles, SRRM2",trimmed_mean,0.1830868531698981
+distinctiveness,"nucleolus-DFC, FBL",trimmed_mean,0.08762445198797633
+distinctiveness,"nucleolus-GC, NPM3",trimmed_mean,0.10755458430849607
+distinctiveness,"nucleus, NucleoLIVE Live Cell dye",trimmed_mean,0.21209315835142736
+distinctiveness,"oxidative stress, CellROX live-cell dye",trimmed_mean,0.0714794088847582
+distinctiveness,"peroxisome, Peroxi_SPY650 live cell dye",trimmed_mean,0.04563471857212093
+distinctiveness,"plasma membrane, ATP1B3",trimmed_mean,0.08708530954147611
+distinctiveness,"plasma membrane, SLC3A2",trimmed_mean,0.02907691377181396
+distinctiveness,"proteasome, PSMB7",trimmed_mean,0.11831245123532932
+distinctiveness,"recycling endosome, TFRC",trimmed_mean,0.0640553300589224
+distinctiveness,"stress granule, G3BP1",trimmed_mean,0.07441327312691136
+distinctiveness,"trans-Golgi, VAMP3",trimmed_mean,0.05591120332871075
+ebi_complex,5xUPRE,mean,0.159940605580636
+ebi_complex,ChromaLIVE 488 excitation,mean,0.300484226114045
+ebi_complex,"ER, NCLN",mean,0.23691703958591345
+ebi_complex,"ER, SEC61B",mean,0.2834911134874711
+ebi_complex,"ER/Golgi COP-II, SEC23A",mean,0.24516054715687763
+ebi_complex,"ER/Golgi, COPE",mean,0.2503782735821836
+ebi_complex,"ER/golgi bridge, VAPA",mean,0.21906820187809375
+ebi_complex,"Fe2+, FeRhoNox live-cell dye",mean,0.27919230449284316
+ebi_complex,Phase,mean,0.5121342087586022
+ebi_complex,"actin filament, FastAct_SPY555 Live Cell Dye",mean,0.27800986134455274
+ebi_complex,"autophagosome, ATG101",mean,0.25922917514728017
+ebi_complex,"autophagosome, MAP1LC3B",mean,0.2721344539339378
+ebi_complex,"caspase activity, CellEvent-Caspase live-cell dye",mean,0.19686207731811795
+ebi_complex,"cell proliferation marker, MKI67",mean,0.2562883552624755
+ebi_complex,"chaperones, HSPA1B",mean,0.2212196400580285
+ebi_complex,"chromatin, H2BC21",mean,0.30961635002178617
+ebi_complex,"cis-Golgi, mStayGold-CENPRaltORF",mean,0.36419805381697395
+ebi_complex,"clathrin vesicles, CLTA",mean,0.21319247559506802
+ebi_complex,"early endosome, EEA1",mean,0.2397553159815158
+ebi_complex,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",mean,0.2643409554045603
+ebi_complex,"endosome, VPS35",mean,0.16615739576196437
+ebi_complex,"intermediate filaments, VIM",mean,0.2858155699463509
+ebi_complex,"laminin, LMNB1",mean,0.21215360879079825
+ebi_complex,"late endosome, RAB7A",mean,0.17772393305476805
+ebi_complex,"lipid droplet, BODIPY live cell dye",mean,0.2846740427359075
+ebi_complex,"lipid droplet, PLIN2",mean,0.15907491895666437
+ebi_complex,"lysosome, LAMP1",mean,0.17320780315648607
+ebi_complex,"lysosome, LysoTracker live-cell dye",mean,0.32999210550324287
+ebi_complex,"microtubules, MAP4",mean,0.18323432856951008
+ebi_complex,"mitochondria, ChromaLIVE 561 excitation",mean,0.3271498460946788
+ebi_complex,"mitochondria, TOMM70A",mean,0.19884223435505158
+ebi_complex,"nuclear speckles, SRRM2",mean,0.32981303587721067
+ebi_complex,"nucleolus-DFC, FBL",mean,0.2456032164541552
+ebi_complex,"nucleolus-GC, NPM3",mean,0.28594384727421035
+ebi_complex,"nucleus, NucleoLIVE Live Cell dye",mean,0.40327730062705
+ebi_complex,"oxidative stress, CellROX live-cell dye",mean,0.29610977898599655
+ebi_complex,"peroxisome, Peroxi_SPY650 live cell dye",mean,0.17309731018982266
+ebi_complex,"plasma membrane, ATP1B3",mean,0.29026861245960495
+ebi_complex,"plasma membrane, SLC3A2",mean,0.16358936136016392
+ebi_complex,"proteasome, PSMB7",mean,0.2762465376834446
+ebi_complex,"recycling endosome, TFRC",mean,0.2467064049031831
+ebi_complex,"stress granule, G3BP1",mean,0.29425267988454085
+ebi_complex,"trans-Golgi, VAMP3",mean,0.2340522228428422
+ebi_complex,5xUPRE,median,0.1484205934126893
+ebi_complex,ChromaLIVE 488 excitation,median,0.27001730013271225
+ebi_complex,"ER, NCLN",median,0.20672049676553916
+ebi_complex,"ER, SEC61B",median,0.2676727562411925
+ebi_complex,"ER/Golgi COP-II, SEC23A",median,0.2546815422066958
+ebi_complex,"ER/Golgi, COPE",median,0.22281175924697816
+ebi_complex,"ER/golgi bridge, VAPA",median,0.19051211458909623
+ebi_complex,"Fe2+, FeRhoNox live-cell dye",median,0.242394517191086
+ebi_complex,Phase,median,0.5094103203919106
+ebi_complex,"actin filament, FastAct_SPY555 Live Cell Dye",median,0.2789013329981082
+ebi_complex,"autophagosome, ATG101",median,0.24812514749373127
+ebi_complex,"autophagosome, MAP1LC3B",median,0.25585082352915794
+ebi_complex,"caspase activity, CellEvent-Caspase live-cell dye",median,0.15858883254123346
+ebi_complex,"cell proliferation marker, MKI67",median,0.23246892080377118
+ebi_complex,"chaperones, HSPA1B",median,0.19031448357667485
+ebi_complex,"chromatin, H2BC21",median,0.2953988159917218
+ebi_complex,"cis-Golgi, mStayGold-CENPRaltORF",median,0.3510833885440754
+ebi_complex,"clathrin vesicles, CLTA",median,0.19538585783053738
+ebi_complex,"early endosome, EEA1",median,0.21655918135646227
+ebi_complex,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",median,0.2673493975753508
+ebi_complex,"endosome, VPS35",median,0.14742151760175976
+ebi_complex,"intermediate filaments, VIM",median,0.2547948773983385
+ebi_complex,"laminin, LMNB1",median,0.20899811860270678
+ebi_complex,"late endosome, RAB7A",median,0.14123543046210188
+ebi_complex,"lipid droplet, BODIPY live cell dye",median,0.2722723082902297
+ebi_complex,"lipid droplet, PLIN2",median,0.13659858579493547
+ebi_complex,"lysosome, LAMP1",median,0.15904929602836948
+ebi_complex,"lysosome, LysoTracker live-cell dye",median,0.31837657410297837
+ebi_complex,"microtubules, MAP4",median,0.16123677687523863
+ebi_complex,"mitochondria, ChromaLIVE 561 excitation",median,0.30446855301265635
+ebi_complex,"mitochondria, TOMM70A",median,0.15360674897622253
+ebi_complex,"nuclear speckles, SRRM2",median,0.3339638084606348
+ebi_complex,"nucleolus-DFC, FBL",median,0.22535601161887076
+ebi_complex,"nucleolus-GC, NPM3",median,0.2822893676915992
+ebi_complex,"nucleus, NucleoLIVE Live Cell dye",median,0.3893241274066372
+ebi_complex,"oxidative stress, CellROX live-cell dye",median,0.2558030691384203
+ebi_complex,"peroxisome, Peroxi_SPY650 live cell dye",median,0.1393742146245791
+ebi_complex,"plasma membrane, ATP1B3",median,0.2646428747360224
+ebi_complex,"plasma membrane, SLC3A2",median,0.14442514322626712
+ebi_complex,"proteasome, PSMB7",median,0.2651472857733123
+ebi_complex,"recycling endosome, TFRC",median,0.23787051916582014
+ebi_complex,"stress granule, G3BP1",median,0.2596213985727688
+ebi_complex,"trans-Golgi, VAMP3",median,0.21766754917524955
+ebi_complex,5xUPRE,trimmed_mean,0.1538734417017845
+ebi_complex,ChromaLIVE 488 excitation,trimmed_mean,0.3031834117231116
+ebi_complex,"ER, NCLN",trimmed_mean,0.23468851962717685
+ebi_complex,"ER, SEC61B",trimmed_mean,0.2964725799763967
+ebi_complex,"ER/Golgi COP-II, SEC23A",trimmed_mean,0.2515860100646823
+ebi_complex,"ER/Golgi, COPE",trimmed_mean,0.25069577185745556
+ebi_complex,"ER/golgi bridge, VAPA",trimmed_mean,0.22540832834910918
+ebi_complex,"Fe2+, FeRhoNox live-cell dye",trimmed_mean,0.28622941427838766
+ebi_complex,Phase,trimmed_mean,0.5128549886032431
+ebi_complex,"actin filament, FastAct_SPY555 Live Cell Dye",trimmed_mean,0.28915932331487343
+ebi_complex,"autophagosome, ATG101",trimmed_mean,0.2598395316069803
+ebi_complex,"autophagosome, MAP1LC3B",trimmed_mean,0.2683386984648187
+ebi_complex,"caspase activity, CellEvent-Caspase live-cell dye",trimmed_mean,0.18990371895998356
+ebi_complex,"cell proliferation marker, MKI67",trimmed_mean,0.25064904251325654
+ebi_complex,"chaperones, HSPA1B",trimmed_mean,0.21428874905253462
+ebi_complex,"chromatin, H2BC21",trimmed_mean,0.3035557491272038
+ebi_complex,"cis-Golgi, mStayGold-CENPRaltORF",trimmed_mean,0.36568662193458834
+ebi_complex,"clathrin vesicles, CLTA",trimmed_mean,0.2157703526097574
+ebi_complex,"early endosome, EEA1",trimmed_mean,0.2395814981823249
+ebi_complex,"endocytic vesicle pH, pHrodo-dextran Live Cell Dye",trimmed_mean,0.27367328073760827
+ebi_complex,"endosome, VPS35",trimmed_mean,0.16572966713696596
+ebi_complex,"intermediate filaments, VIM",trimmed_mean,0.2871987859017278
+ebi_complex,"laminin, LMNB1",trimmed_mean,0.21654313487684446
+ebi_complex,"late endosome, RAB7A",trimmed_mean,0.17006665573809268
+ebi_complex,"lipid droplet, BODIPY live cell dye",trimmed_mean,0.2982136697870547
+ebi_complex,"lipid droplet, PLIN2",trimmed_mean,0.16277175316841022
+ebi_complex,"lysosome, LAMP1",trimmed_mean,0.17474214153129267
+ebi_complex,"lysosome, LysoTracker live-cell dye",trimmed_mean,0.3398800160015159
+ebi_complex,"microtubules, MAP4",trimmed_mean,0.1765538401787746
+ebi_complex,"mitochondria, ChromaLIVE 561 excitation",trimmed_mean,0.3255612259461408
+ebi_complex,"mitochondria, TOMM70A",trimmed_mean,0.1950709934068591
+ebi_complex,"nuclear speckles, SRRM2",trimmed_mean,0.3387293019034319
+ebi_complex,"nucleolus-DFC, FBL",trimmed_mean,0.24732055137236758
+ebi_complex,"nucleolus-GC, NPM3",trimmed_mean,0.28700513585797655
+ebi_complex,"nucleus, NucleoLIVE Live Cell dye",trimmed_mean,0.39916505648992023
+ebi_complex,"oxidative stress, CellROX live-cell dye",trimmed_mean,0.282949598656284
+ebi_complex,"peroxisome, Peroxi_SPY650 live cell dye",trimmed_mean,0.16173383873249625
+ebi_complex,"plasma membrane, ATP1B3",trimmed_mean,0.2829071200085196
+ebi_complex,"plasma membrane, SLC3A2",trimmed_mean,0.16276713979115032
+ebi_complex,"proteasome, PSMB7",trimmed_mean,0.27810759063003593
+ebi_complex,"recycling endosome, TFRC",trimmed_mean,0.2576971997744508
+ebi_complex,"stress granule, G3BP1",trimmed_mean,0.2790155065388722
+ebi_complex,"trans-Golgi, VAMP3",trimmed_mean,0.23687903053074402

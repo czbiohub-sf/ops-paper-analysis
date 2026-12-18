@@ -88,13 +88,19 @@ The structure of this repo is illustrated below.
 │   │   │   ├── rank_vs_real_ko.ipynb   # 9A, rank among all real cells
 │   │   │   ├── phase_pixel_stability.ipynb   # 9B, TAF1B, nucleoli removed
 │   │   │   └── distance_and_negative_phi.ipynb
+│   │   ├── 9CDE_traversal_seeds/   # notebook + seed tiles (npz)
 │   │   ├── 10ABCD_ribosome_40s_60s/
 │   │   │   └── 10ABCD_ribosome_40s_60s_phase_panel.ipynb
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
+│   │   ├── 11B_penetrance_vs_marker_count.ipynb   # + CSV
+│   │   ├── 11C_aggregation_methods.ipynb   # + CSV
+│   │   ├── 11D_single_cell_feature_histograms.ipynb   # + CSV (binned counts)
+│   │   ├── 12B_live_vs_fixed.ipynb   # + titration and marker-table CSVs
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── 14D.ipynb
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
 │   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb
+│   │   ├── 16A_cct_npm1.ipynb   # + circularity CSV, image tiles
 │   │   ├── analysis_plots_co_cultureQC.ipynb
 │   │   ├── 1C_cells_per_gene_histogram.ipynb   # + 1C_*.csv
 │   │   └── RNA_embeddings_comparison/
