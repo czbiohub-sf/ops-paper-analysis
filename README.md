@@ -95,7 +95,6 @@ The structure of this repo is illustrated below.
 │   │   ├── 11B_penetrance_vs_marker_count.ipynb   # + CSV
 │   │   ├── 11C_aggregation_methods.ipynb   # + CSV
 │   │   ├── 11D_single_cell_feature_histograms.ipynb   # + CSV (binned counts)
-│   │   ├── 12B_live_vs_fixed.ipynb   # + titration and marker-table CSVs
 │   │   ├── 12C_combination_marker_selection.ipynb
 │   │   ├── 14D.ipynb
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
