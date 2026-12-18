@@ -21,7 +21,7 @@ plt.rcParams["svg.fonttype"] = "none"
 plt.rcParams["font.family"] = "sans-serif"
 plt.rcParams["font.sans-serif"] = ["Arial", "Helvetica", "DejaVu Sans"]
 
-# notebooks/figure_3/panel_A_schematic/ -> repo root is 3 levels up.
+# notebooks/figure_3/3A_schematic/ -> repo root is 3 levels up.
 REPO_ROOT = Path(__file__).resolve().parents[3]
 FIGURES_DIR = REPO_ROOT / "output" / "figure_3"
 
