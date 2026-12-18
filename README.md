@@ -45,35 +45,35 @@ scripts/run_notebooks.sh target_gene_selection
 ## Organization
 The structure of this repo is illustrated below.
 ```
-├── notebooks/                  # <figure><panel>_<name>; panels in figure order
+├── notebooks/                  # <figure><panel>_<name>, in panel order (submitted figure numbering)
 │   ├── figure_1/
-│   │   └── experiment_correlations.ipynb
+│   │   └── 1EFGH_volcano_plots.ipynb
 │   ├── figure_2/
 │   │   └── 2D_model_comparison.ipynb
 │   ├── figure_3/
 │   │   ├── 3A_schematic/
-│   │   │   └── atlas_construction_schematic.py
+│   │   │   └── 3A_atlas_construction_schematic.py
 │   │   ├── 3B_accuracy_fov_split/
-│   │   │   └── eval_accuracy_curves_fov_split.ipynb
+│   │   │   └── 3B_eval_accuracy_curves_fov_split.ipynb
 │   │   ├── 3C_scaling_fov_split/
-│   │   │   └── training_data_scaling_fov_split.ipynb
+│   │   │   └── 3C_training_data_scaling_fov_split.ipynb
 │   │   ├── 3G_lipid_droplets/
-│   │   │   └── lipid_droplets.ipynb   # + per-cell CSV
-│   │   ├── panel_phase_only_vs_reporter/   # older version of SI 8G
-│   │   │   └── phase_only_vs_reporter.ipynb
-│   │   └── panel_phase_reporter_pairs/   # older version of SI 8D
-│   │       └── phase_reporter_pairs.ipynb
+│   │   │   └── 3G_lipid_droplets.ipynb   # + per-cell CSV
+│   │   ├── 8D_phase_reporter_pairs_earlier/   # earlier 5-KO version of SI 8D
+│   │   │   └── 8D_phase_reporter_pairs_earlier.ipynb
+│   │   └── 8G_phase_only_vs_reporter_earlier/   # earlier version of SI 8G
+│   │       └── 8G_phase_only_vs_reporter_earlier.ipynb
 │   ├── figure_4/
 │   │   └── 4BCD_traversals/
-│   │       ├── counterfactual_traversal_violins.ipynb
-│   │       └── supp_seeds_combined.ipynb
+│   │       ├── 4BCD_counterfactual_traversal_violins.ipynb
+│   │       └── 9CDE_supp_seeds_combined.ipynb
 │   ├── figure_5/
 │   │   ├── 5A_gene_x_marker.ipynb
 │   │   ├── 5B_fitness_correlations.ipynb
 │   │   ├── 5C_marker_similarity_clustermap.ipynb
 │   │   ├── 5EF_reporter_titration_plots.ipynb
 │   │   ├── 5HI_live_vs_fixed.ipynb
-│   │   └── nucleoli_circularity_violin.ipynb   # older pooled-control NPM3 plot, see 6F
+│   │   └── 6F_npm3_circularity_pooled_controls_earlier.ipynb   # superseded by 6F
 │   ├── figure_6/
 │   │   ├── 6B_rna_ops_metrics.ipynb
 │   │   ├── 6C_mAP_complex_KO_scatter.ipynb
@@ -94,10 +94,11 @@ The structure of this repo is illustrated below.
 │   │   ├── 8F_protein_depletion.ipynb   # + CSV
 │   │   ├── 8G_phase_vs_reporter_map.ipynb   # + CSV
 │   │   ├── 9AB_traversal_validation/   # + CSVs
-│   │   │   ├── rank_vs_real_ko.ipynb   # 9A
-│   │   │   ├── phase_pixel_stability.ipynb   # 9B
-│   │   │   └── distance_and_negative_phi.ipynb
-│   │   ├── 9CDE_traversal_seeds/   # + seed tiles (npz)
+│   │   │   ├── 9A_rank_vs_real_ko.ipynb
+│   │   │   ├── 9B_phase_pixel_stability.ipynb
+│   │   │   └── rebuttal_distance_and_negative_phi.ipynb   # rebuttal only
+│   │   ├── 9CDE_traversal_seeds/
+│   │   │   └── 9CDE_traversal_seeds.ipynb   # + seed tiles (npz)
 │   │   ├── 10ABCD_ribosome_40s_60s/
 │   │   │   └── 10ABCD_ribosome_40s_60s_phase_panel.ipynb
 │   │   ├── 11A_reporters_vs_essentiallity.ipynb
@@ -105,7 +106,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 11C_aggregation_methods.ipynb   # + CSV
 │   │   ├── 11D_single_cell_feature_histograms.ipynb   # + CSV
 │   │   ├── 12C_combination_marker_selection.ipynb
-│   │   ├── RNA_embeddings_comparison/   # 13E
+│   │   ├── RNA_embeddings_comparison/   # 13E; folder name used by its data paths
 │   │   │   ├── 00_prepare_embeddings.ipynb
 │   │   │   ├── mAP_no_zscoring_violins.ipynb
 │   │   │   └── mAP_zscoring_violins.ipynb
@@ -113,8 +114,10 @@ The structure of this repo is illustrated below.
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
 │   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── 16A_cct_npm1.ipynb   # + CSV, image tiles
-│   │   ├── 16B_protein_depletion.ipynb   # + CSV
-│   │   └── analysis_plots_co_cultureQC.ipynb
+│   │   └── 16B_protein_depletion.ipynb   # + CSV
+│   ├── unassigned/              # analyses not matched to a figure legend
+│   │   ├── co_culture_growth_qc.ipynb
+│   │   └── experiment_correlations.ipynb
 │   └── target_gene_selection/   # gene-panel selection (no figure output)
 │       └── gene_panel_selection.ipynb
 ├── scripts/
