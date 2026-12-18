@@ -59,8 +59,10 @@ The structure of this repo is illustrated below.
 │   │   │   └── 3B_eval_accuracy_curves_fov_split.ipynb
 │   │   ├── 3C_scaling_fov_split/
 │   │   │   └── 3C_training_data_scaling_fov_split.ipynb
-│   │   └── 3G_lipid_droplets/
-│   │       └── 3G_lipid_droplets.ipynb   # + per-cell CSV
+│   │   ├── 3G_lipid_droplets/
+│   │   │   └── 3G_lipid_droplets.ipynb   # + per-cell CSV
+│   │   └── 3H_emc_lipidomics/
+│   │       └── 3H_emc_tg_lipidomics.ipynb
 │   ├── figure_4/
 │   │   └── 4BCD_traversals/
 │   │       └── 4BCD_counterfactual_traversal_violins.ipynb
