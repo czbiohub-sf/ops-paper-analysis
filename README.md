@@ -95,7 +95,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 15A_rna_image_confusion_matrix.ipynb
 │   │   ├── 15B_rna_image_ari_max_stat_permutation.ipynb
 │   │   ├── analysis_plots_co_cultureQC.ipynb
-│   │   ├── figure_S1.ipynb
+│   │   ├── 1C_cells_per_gene_histogram.ipynb   # + 1C_*.csv
 │   │   └── RNA_embeddings_comparison/
 │   │       ├── 00_prepare_embeddings.ipynb
 │   │       ├── mAP_no_zscoring_violins.ipynb
