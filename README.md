@@ -103,6 +103,7 @@ The structure of this repo is illustrated below.
 │   │   ├── 16A_cct_npm1.ipynb   # + circularity CSV, image tiles
 │   │   ├── analysis_plots_co_cultureQC.ipynb
 │   │   ├── 1C_cells_per_gene_histogram.ipynb   # + 1C_*.csv
+│   │   ├── 1A_go_coverage.ipynb   # + CSV
 │   │   └── RNA_embeddings_comparison/
 │   │       ├── 00_prepare_embeddings.ipynb
 │   │       ├── mAP_no_zscoring_violins.ipynb
