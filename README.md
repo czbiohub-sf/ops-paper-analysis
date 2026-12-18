@@ -83,6 +83,8 @@ The structure of this repo is illustrated below.
 │   │   ├── 1D_fitness_correlation_heatmap.ipynb
 │   │   ├── 1F_size_correlation.ipynb
 │   │   ├── 7D_pca_threshold_sweep.ipynb   # + 7D_pca_sweep_{first,second}_pca.csv
+│   │   ├── 7E_phase_map_over_time.ipynb   # + CSV
+│   │   ├── 7F_phase_map_plate_pair.ipynb   # + CSV
 │   │   ├── 8A_ntc_pseudogene_accuracy.ipynb   # + 8A_ntc_pseudogene_accuracy_summary.csv
 │   │   ├── 8B_rank_agreement_spearman.ipynb   # + 8B_rank_agreement_spearman_per_gene.csv
 │   │   ├── 8C_heldout_fov_violin.ipynb   # + 8C_heldout_fov_map.csv
